@@ -1,0 +1,461 @@
+campaign_id,sku_id,product_name,retailer_id,retailer_name,channel,region,mechanism,start_date,end_date,duration_days,trade_spend_investment,baseline_volume_units,incremental_volume_units,actual_volume_units,roi_ratio,breakeven_flag
+PROMO-00001,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,In-Store Display,2024-02-02,2024-02-16,14,253250.0,673,352,1025,1.585,Breakeven/Positive
+PROMO-00002,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,In-Store Display,2024-01-19,2024-01-26,7,313121.0,475,39,514,-0.29,Negative ROI
+PROMO-00003,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Cashback Rebate,2024-01-16,2024-01-23,7,640502.0,426,111,537,-0.012,Negative ROI
+PROMO-00004,SKU-006,Teh Kencana Original 350ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Bundling Multipack,2024-01-14,2024-01-28,14,537442.0,463,123,586,-0.622,Negative ROI
+PROMO-00005,SKU-008,Teh Kencana Melati 350ml Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Buy 1 Get 1,2023-09-14,2023-10-14,30,611106.0,392,357,749,0.016,Breakeven/Positive
+PROMO-00006,SKU-001,Kencana Cola 250ml Can,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,In-Store Display,2023-11-13,2023-11-27,14,164053.0,326,278,604,2.304,Breakeven/Positive
+PROMO-00007,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,In-Store Display,2023-05-20,2023-05-27,7,336138.0,355,85,440,0.441,Breakeven/Positive
+PROMO-00008,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,In-Store Display,2024-07-19,2024-07-26,7,303481.0,521,365,886,1.129,Breakeven/Positive
+PROMO-00009,SKU-002,Kencana Cola 1.5L Bottle,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Volume Rebate Tier,2024-02-05,2024-03-06,30,149845.0,143,39,182,0.444,Breakeven/Positive
+PROMO-00010,SKU-003,Kencana Cola 390ml Bottle,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Price-Off Discount,2023-09-13,2023-10-04,21,388820.0,395,77,472,-0.436,Negative ROI
+PROMO-00011,SKU-004,Kencana Orange Fizz 250ml Can,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,In-Store Display,2023-11-11,2023-12-11,30,591233.0,389,77,466,-0.746,Negative ROI
+PROMO-00012,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,In-Store Display,2023-09-03,2023-10-03,30,1029670.0,414,315,729,7.489,Breakeven/Positive
+PROMO-00013,SKU-001,Kencana Cola 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Volume Rebate Tier,2024-06-02,2024-06-23,21,406280.0,481,311,792,0.493,Breakeven/Positive
+PROMO-00014,SKU-004,Kencana Orange Fizz 250ml Can,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Volume Rebate Tier,2023-03-21,2023-03-28,7,228048.0,422,31,453,-0.735,Negative ROI
+PROMO-00015,SKU-013,Kencana Cola Zero 250ml Can,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Price-Off Discount,2023-08-07,2023-08-14,7,606889.0,565,0,565,-1.0,Negative ROI
+PROMO-00016,SKU-010,Kencana Energy Boost 250ml Can,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Buy 1 Get 1,2023-08-05,2023-09-04,30,285390.0,273,0,273,-1.0,Negative ROI
+PROMO-00017,SKU-011,Kencana Energy Boost 500ml Can,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Price-Off Discount,2024-07-07,2024-08-06,30,462733.0,395,0,395,-1.0,Negative ROI
+PROMO-00018,SKU-012,Kencana Energy Citrus 250ml Can,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Bundling Multipack,2023-12-06,2023-12-13,7,369727.0,532,45,577,-0.682,Negative ROI
+PROMO-00019,SKU-013,Kencana Cola Zero 250ml Can,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Buy 1 Get 1,2023-10-04,2023-10-11,7,200466.0,229,37,266,-0.623,Negative ROI
+PROMO-00020,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Bundling Multipack,2024-07-13,2024-08-12,30,541369.0,488,0,488,-1.0,Negative ROI
+PROMO-00021,SKU-012,Kencana Energy Citrus 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Buy 1 Get 1,2023-03-19,2023-04-02,14,402778.0,162,48,210,-0.689,Negative ROI
+PROMO-00022,SKU-002,Kencana Cola 1.5L Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-10-20,2023-10-27,7,411007.0,663,162,825,1.188,Breakeven/Positive
+PROMO-00023,SKU-013,Kencana Cola Zero 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Cashback Rebate,2023-02-12,2023-03-14,30,370018.0,272,57,329,-0.686,Negative ROI
+PROMO-00024,SKU-011,Kencana Energy Boost 500ml Can,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Bundling Multipack,2023-03-17,2023-04-07,21,962250.0,771,97,868,-0.577,Negative ROI
+PROMO-00025,SKU-001,Kencana Cola 250ml Can,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,In-Store Display,2024-04-04,2024-05-04,30,895980.0,319,86,405,-0.813,Negative ROI
+PROMO-00026,SKU-006,Teh Kencana Original 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2024-03-05,2024-04-04,30,623477.0,221,0,221,-1.0,Negative ROI
+PROMO-00027,SKU-003,Kencana Cola 390ml Bottle,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Volume Rebate Tier,2024-05-21,2024-06-11,21,296713.0,376,266,642,1.555,Breakeven/Positive
+PROMO-00028,SKU-010,Kencana Energy Boost 250ml Can,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Cashback Rebate,2024-04-15,2024-05-15,30,780544.0,1022,277,1299,-0.095,Negative ROI
+PROMO-00029,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Volume Rebate Tier,2024-07-09,2024-07-30,21,478028.0,478,134,612,0.598,Breakeven/Positive
+PROMO-00030,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Buy 1 Get 1,2023-03-09,2023-04-08,30,448743.0,286,0,286,-1.0,Negative ROI
+PROMO-00031,SKU-004,Kencana Orange Fizz 250ml Can,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,In-Store Display,2024-07-20,2024-08-19,30,569195.0,239,69,308,-0.764,Negative ROI
+PROMO-00032,SKU-006,Teh Kencana Original 350ml Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Price-Off Discount,2024-04-11,2024-04-25,14,312015.0,322,73,395,-0.614,Negative ROI
+PROMO-00033,SKU-008,Teh Kencana Melati 350ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2023-12-09,2023-12-30,21,506193.0,865,0,865,-1.0,Negative ROI
+PROMO-00034,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Cashback Rebate,2024-11-09,2024-11-16,7,461985.0,190,9,199,-0.892,Negative ROI
+PROMO-00035,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Buy 1 Get 1,2023-03-08,2023-04-07,30,186796.0,491,145,636,0.444,Breakeven/Positive
+PROMO-00036,SKU-008,Teh Kencana Melati 350ml Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Cashback Rebate,2023-08-16,2023-09-15,30,327498.0,471,27,498,-0.857,Negative ROI
+PROMO-00037,SKU-008,Teh Kencana Melati 350ml Bottle,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Price-Off Discount,2023-03-10,2023-03-24,14,502173.0,224,56,280,-0.806,Negative ROI
+PROMO-00038,SKU-007,Teh Kencana Original 1L Carton,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Volume Rebate Tier,2023-08-10,2023-08-31,21,430887.0,549,126,675,0.097,Breakeven/Positive
+PROMO-00039,SKU-008,Teh Kencana Melati 350ml Bottle,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Cashback Rebate,2024-05-12,2024-06-11,30,134810.0,649,492,1141,5.35,Breakeven/Positive
+PROMO-00040,SKU-012,Kencana Energy Citrus 250ml Can,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Cashback Rebate,2023-11-12,2023-12-12,30,367357.0,225,15,240,-0.893,Negative ROI
+PROMO-00041,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Bundling Multipack,2023-09-08,2023-09-15,7,390847.0,570,225,795,2.195,Breakeven/Positive
+PROMO-00042,SKU-012,Kencana Energy Citrus 250ml Can,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2023-11-04,2023-11-18,14,921429.0,780,52,832,-0.853,Negative ROI
+PROMO-00043,SKU-004,Kencana Orange Fizz 250ml Can,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Buy 1 Get 1,2024-12-16,2025-01-06,21,353467.0,121,19,140,-0.895,Negative ROI
+PROMO-00044,SKU-012,Kencana Energy Citrus 250ml Can,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Cashback Rebate,2024-05-20,2024-06-10,21,413232.0,270,0,270,-1.0,Negative ROI
+PROMO-00045,SKU-002,Kencana Cola 1.5L Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Buy 1 Get 1,2023-10-08,2023-10-29,21,312091.0,403,0,403,-1.0,Negative ROI
+PROMO-00046,SKU-003,Kencana Cola 390ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Bundling Multipack,2023-01-18,2023-02-01,14,543189.0,323,85,408,-0.554,Negative ROI
+PROMO-00047,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Price-Off Discount,2023-02-18,2023-03-11,21,122744.0,224,2,226,-0.91,Negative ROI
+PROMO-00048,SKU-012,Kencana Energy Citrus 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Buy 1 Get 1,2024-09-16,2024-09-23,7,364485.0,461,270,731,0.933,Breakeven/Positive
+PROMO-00049,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Price-Off Discount,2024-07-10,2024-08-09,30,482730.0,276,0,276,-1.0,Negative ROI
+PROMO-00050,SKU-008,Teh Kencana Melati 350ml Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,In-Store Display,2023-11-06,2023-11-13,7,366562.0,594,57,651,-0.729,Negative ROI
+PROMO-00051,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,In-Store Display,2023-04-03,2023-05-03,30,269296.0,330,27,357,-0.444,Negative ROI
+PROMO-00052,SKU-008,Teh Kencana Melati 350ml Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Price-Off Discount,2024-07-21,2024-07-28,7,892259.0,424,39,463,-0.924,Negative ROI
+PROMO-00053,SKU-003,Kencana Cola 390ml Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Buy 1 Get 1,2024-07-10,2024-07-17,7,633303.0,158,14,172,-0.937,Negative ROI
+PROMO-00054,SKU-004,Kencana Orange Fizz 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Price-Off Discount,2024-06-14,2024-06-28,14,301277.0,288,9,297,-0.942,Negative ROI
+PROMO-00055,SKU-013,Kencana Cola Zero 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Cashback Rebate,2024-01-15,2024-02-14,30,642596.0,297,35,332,-0.889,Negative ROI
+PROMO-00056,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Cashback Rebate,2024-02-10,2024-02-17,7,387722.0,243,24,267,-0.656,Negative ROI
+PROMO-00057,SKU-010,Kencana Energy Boost 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Volume Rebate Tier,2023-04-07,2023-04-21,14,730947.0,211,40,251,-0.86,Negative ROI
+PROMO-00058,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Volume Rebate Tier,2023-03-06,2023-03-20,14,633293.0,430,7,437,-0.939,Negative ROI
+PROMO-00059,SKU-003,Kencana Cola 390ml Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Cashback Rebate,2023-03-06,2023-03-13,7,797596.0,481,40,521,-0.857,Negative ROI
+PROMO-00060,SKU-007,Teh Kencana Original 1L Carton,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,In-Store Display,2024-11-20,2024-12-20,30,249892.0,221,0,221,-1.0,Negative ROI
+PROMO-00061,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Price-Off Discount,2023-08-10,2023-08-31,21,268412.0,1161,192,1353,2.97,Breakeven/Positive
+PROMO-00062,SKU-012,Kencana Energy Citrus 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-03-08,2023-03-29,21,452125.0,594,504,1098,1.909,Breakeven/Positive
+PROMO-00063,SKU-013,Kencana Cola Zero 250ml Can,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Volume Rebate Tier,2024-07-07,2024-08-06,30,313238.0,268,75,343,-0.512,Negative ROI
+PROMO-00064,SKU-002,Kencana Cola 1.5L Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Cashback Rebate,2023-08-21,2023-09-04,14,474655.0,379,63,442,-0.263,Negative ROI
+PROMO-00065,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Bundling Multipack,2023-05-03,2023-05-10,7,378690.0,269,46,315,-0.785,Negative ROI
+PROMO-00066,SKU-003,Kencana Cola 390ml Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Bundling Multipack,2024-08-19,2024-09-09,21,275675.0,924,66,990,-0.318,Negative ROI
+PROMO-00067,SKU-008,Teh Kencana Melati 350ml Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Price-Off Discount,2024-03-10,2024-04-09,30,356204.0,576,0,576,-1.0,Negative ROI
+PROMO-00068,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Cashback Rebate,2024-06-16,2024-07-16,30,362431.0,1398,53,1451,-0.188,Negative ROI
+PROMO-00069,SKU-002,Kencana Cola 1.5L Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Cashback Rebate,2023-02-14,2023-03-07,21,281191.0,443,93,536,0.836,Breakeven/Positive
+PROMO-00070,SKU-010,Kencana Energy Boost 250ml Can,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Bundling Multipack,2023-01-03,2023-01-17,14,370448.0,320,65,385,-0.553,Negative ROI
+PROMO-00071,SKU-011,Kencana Energy Boost 500ml Can,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Cashback Rebate,2024-07-01,2024-07-22,21,428254.0,1295,266,1561,1.609,Breakeven/Positive
+PROMO-00072,SKU-010,Kencana Energy Boost 250ml Can,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Price-Off Discount,2023-06-16,2023-07-16,30,1089273.0,547,84,631,-0.803,Negative ROI
+PROMO-00073,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Bundling Multipack,2023-06-19,2023-07-19,30,519010.0,208,22,230,-0.925,Negative ROI
+PROMO-00074,SKU-011,Kencana Energy Boost 500ml Can,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,In-Store Display,2023-03-16,2023-04-06,21,796057.0,317,216,533,0.14,Breakeven/Positive
+PROMO-00075,SKU-007,Teh Kencana Original 1L Carton,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Bundling Multipack,2023-11-04,2023-11-18,14,186066.0,351,0,351,-1.0,Negative ROI
+PROMO-00076,SKU-006,Teh Kencana Original 350ml Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,In-Store Display,2024-11-16,2024-12-07,21,1030500.0,158,20,178,-0.968,Negative ROI
+PROMO-00077,SKU-011,Kencana Energy Boost 500ml Can,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,In-Store Display,2024-06-02,2024-07-02,30,973150.0,294,34,328,-0.853,Negative ROI
+PROMO-00078,SKU-002,Kencana Cola 1.5L Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Bundling Multipack,2023-09-11,2023-09-18,7,455310.0,355,79,434,-0.037,Negative ROI
+PROMO-00079,SKU-013,Kencana Cola Zero 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,In-Store Display,2024-05-01,2024-05-31,30,812717.0,428,213,641,-0.465,Negative ROI
+PROMO-00080,SKU-007,Teh Kencana Original 1L Carton,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Price-Off Discount,2023-07-17,2023-08-07,21,567592.0,731,72,803,-0.524,Negative ROI
+PROMO-00081,SKU-010,Kencana Energy Boost 250ml Can,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,In-Store Display,2024-09-15,2024-09-22,7,,1378,84,1462,-0.759,Negative ROI
+PROMO-00082,SKU-004,Kencana Orange Fizz 250ml Can,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Bundling Multipack,2024-06-05,2024-06-26,21,343749.0,787,232,1019,0.316,Breakeven/Positive
+PROMO-00083,SKU-008,Teh Kencana Melati 350ml Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2024-04-04,2024-04-11,7,680214.0,284,1,285,-0.997,Negative ROI
+PROMO-00084,SKU-011,Kencana Energy Boost 500ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Cashback Rebate,2023-08-06,2023-08-27,21,350577.0,383,106,489,0.27,Breakeven/Positive
+PROMO-00085,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Price-Off Discount,2024-06-14,2024-06-21,7,217104.0,297,76,373,-0.349,Negative ROI
+PROMO-00086,SKU-004,Kencana Orange Fizz 250ml Can,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Price-Off Discount,2024-03-04,2024-03-18,14,354716.0,1022,542,1564,1.98,Breakeven/Positive
+PROMO-00087,SKU-008,Teh Kencana Melati 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-10-17,2023-11-07,21,313190.0,401,208,609,0.156,Breakeven/Positive
+PROMO-00088,SKU-007,Teh Kencana Original 1L Carton,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,In-Store Display,2024-04-08,2024-05-08,30,424042.0,813,81,894,-0.284,Negative ROI
+PROMO-00089,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Buy 1 Get 1,2024-01-07,2024-01-21,14,633501.0,633,230,863,-0.325,Negative ROI
+PROMO-00090,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Price-Off Discount,2023-09-14,2023-10-05,21,1041840.0,300,16,316,-0.562,Negative ROI
+PROMO-00091,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Cashback Rebate,2023-09-01,2023-09-22,21,284959.0,260,246,506,0.528,Breakeven/Positive
+PROMO-00092,SKU-012,Kencana Energy Citrus 250ml Can,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Bundling Multipack,2024-07-19,2024-08-18,30,641946.0,373,110,483,-0.553,Negative ROI
+PROMO-00093,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2024-03-18,2024-04-17,30,220564.0,522,99,621,1.558,Breakeven/Positive
+PROMO-00094,SKU-006,Teh Kencana Original 350ml Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Bundling Multipack,2024-06-18,2024-07-18,30,610654.0,345,97,442,-0.738,Negative ROI
+PROMO-00095,SKU-008,Teh Kencana Melati 350ml Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Bundling Multipack,2023-07-08,2023-08-07,30,253493.0,193,7,200,-0.952,Negative ROI
+PROMO-00096,SKU-004,Kencana Orange Fizz 250ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,In-Store Display,2023-02-11,2023-03-13,30,1158517.0,556,137,693,-0.769,Negative ROI
+PROMO-00097,SKU-012,Kencana Energy Citrus 250ml Can,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,In-Store Display,2024-01-21,2024-02-04,14,1062337.0,265,58,323,-0.858,Negative ROI
+PROMO-00098,SKU-008,Teh Kencana Melati 350ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Price-Off Discount,2023-05-17,2023-06-07,21,553046.0,347,66,413,-0.792,Negative ROI
+PROMO-00099,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Price-Off Discount,2024-03-04,2024-04-03,30,755249.0,96,17,113,-0.872,Negative ROI
+PROMO-00100,SKU-001,Kencana Cola 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Volume Rebate Tier,2023-05-14,2023-05-28,14,413896.0,544,100,644,-0.529,Negative ROI
+PROMO-00101,SKU-002,Kencana Cola 1.5L Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,In-Store Display,2023-09-11,2023-10-11,30,435079.0,248,9,257,-0.885,Negative ROI
+PROMO-00102,SKU-011,Kencana Energy Boost 500ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Price-Off Discount,2023-11-18,2023-12-18,30,328357.0,561,136,697,0.74,Breakeven/Positive
+PROMO-00103,SKU-006,Teh Kencana Original 350ml Bottle,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Volume Rebate Tier,2024-11-16,2024-11-23,7,1003144.0,465,0,465,-1.0,Negative ROI
+PROMO-00104,SKU-010,Kencana Energy Boost 250ml Can,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Price-Off Discount,2023-08-21,2023-09-11,21,,263,100,363,-0.22,Negative ROI
+PROMO-00105,SKU-004,Kencana Orange Fizz 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Volume Rebate Tier,2023-03-14,2023-03-21,7,296552.0,413,21,434,-0.862,Negative ROI
+PROMO-00106,SKU-013,Kencana Cola Zero 250ml Can,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Volume Rebate Tier,2024-11-04,2024-12-04,30,730605.0,286,270,556,-0.246,Negative ROI
+PROMO-00107,SKU-003,Kencana Cola 390ml Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Volume Rebate Tier,2023-10-01,2023-10-08,7,197601.0,431,113,544,0.63,Breakeven/Positive
+PROMO-00108,SKU-006,Teh Kencana Original 350ml Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Price-Off Discount,2023-10-12,2023-11-02,21,,433,380,813,0.489,Breakeven/Positive
+PROMO-00109,SKU-007,Teh Kencana Original 1L Carton,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Buy 1 Get 1,2023-08-17,2023-09-16,30,351993.0,440,0,440,-1.0,Negative ROI
+PROMO-00110,SKU-010,Kencana Energy Boost 250ml Can,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Volume Rebate Tier,2023-06-06,2023-06-20,14,325678.0,368,64,432,-0.499,Negative ROI
+PROMO-00111,SKU-002,Kencana Cola 1.5L Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Cashback Rebate,2024-01-20,2024-02-03,14,407104.0,441,409,850,4.576,Breakeven/Positive
+PROMO-00112,SKU-008,Teh Kencana Melati 350ml Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Cashback Rebate,2023-05-08,2023-06-07,30,230816.0,277,67,344,-0.495,Negative ROI
+PROMO-00113,SKU-011,Kencana Energy Boost 500ml Can,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Bundling Multipack,2024-03-09,2024-03-16,7,787120.0,258,220,478,0.174,Breakeven/Positive
+PROMO-00114,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,In-Store Display,2023-10-18,2023-11-01,14,644429.0,324,164,488,-0.55,Negative ROI
+PROMO-00115,SKU-002,Kencana Cola 1.5L Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,In-Store Display,2023-12-19,2024-01-09,21,278199.0,1258,1074,2332,20.426,Breakeven/Positive
+PROMO-00116,SKU-011,Kencana Energy Boost 500ml Can,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,In-Store Display,2024-11-09,2024-12-09,30,382137.0,510,116,626,0.275,Breakeven/Positive
+PROMO-00117,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Bundling Multipack,2023-07-13,2023-08-12,30,392959.0,398,0,398,-1.0,Negative ROI
+PROMO-00118,SKU-002,Kencana Cola 1.5L Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Buy 1 Get 1,2024-01-19,2024-02-09,21,530727.0,450,315,765,2.294,Breakeven/Positive
+PROMO-00119,SKU-010,Kencana Energy Boost 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Bundling Multipack,2024-11-10,2024-11-17,7,1104515.0,479,248,727,-0.427,Negative ROI
+PROMO-00120,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Volume Rebate Tier,2024-01-09,2024-01-16,7,424799.0,290,36,326,-0.517,Negative ROI
+PROMO-00121,SKU-010,Kencana Energy Boost 250ml Can,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Volume Rebate Tier,2024-12-02,2025-01-01,30,633746.0,891,103,994,-0.586,Negative ROI
+PROMO-00122,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Bundling Multipack,2023-08-20,2023-09-10,21,890387.0,748,19,767,-0.878,Negative ROI
+PROMO-00123,SKU-004,Kencana Orange Fizz 250ml Can,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,Volume Rebate Tier,2023-07-20,2023-08-10,21,203570.0,398,71,469,-0.32,Negative ROI
+PROMO-00124,SKU-011,Kencana Energy Boost 500ml Can,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Volume Rebate Tier,2024-10-05,2024-10-12,7,475691.0,385,103,488,-0.091,Negative ROI
+PROMO-00125,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Volume Rebate Tier,2024-09-02,2024-09-23,21,505742.0,778,25,803,-0.913,Negative ROI
+PROMO-00126,SKU-013,Kencana Cola Zero 250ml Can,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,In-Store Display,2023-02-19,2023-03-12,21,832979.0,580,123,703,-0.699,Negative ROI
+PROMO-00127,SKU-012,Kencana Energy Citrus 250ml Can,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Buy 1 Get 1,2023-03-10,2023-03-31,21,121285.0,1222,310,1532,5.671,Breakeven/Positive
+PROMO-00128,SKU-012,Kencana Energy Citrus 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,In-Store Display,2023-06-07,2023-06-21,14,493804.0,499,109,608,-0.424,Negative ROI
+PROMO-00129,SKU-013,Kencana Cola Zero 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Cashback Rebate,2023-12-17,2024-01-07,21,776592.0,773,51,824,-0.866,Negative ROI
+PROMO-00130,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Buy 1 Get 1,2023-09-16,2023-10-07,21,345380.0,570,0,570,-1.0,Negative ROI
+PROMO-00131,SKU-012,Kencana Energy Citrus 250ml Can,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Bundling Multipack,2023-04-15,2023-04-22,7,290325.0,370,343,713,2.084,Breakeven/Positive
+PROMO-00132,SKU-003,Kencana Cola 390ml Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2024-10-13,2024-11-03,21,348279.0,471,51,522,-0.583,Negative ROI
+PROMO-00133,SKU-002,Kencana Cola 1.5L Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,In-Store Display,2023-01-09,2023-01-16,7,1171681.0,836,740,1576,2.505,Breakeven/Positive
+PROMO-00134,SKU-008,Teh Kencana Melati 350ml Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Bundling Multipack,2024-10-09,2024-11-08,30,195501.0,468,97,565,-0.137,Negative ROI
+PROMO-00135,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Volume Rebate Tier,2023-12-04,2023-12-18,14,464570.0,544,20,564,-0.755,Negative ROI
+PROMO-00136,SKU-008,Teh Kencana Melati 350ml Bottle,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Price-Off Discount,2024-08-18,2024-09-08,21,639417.0,151,43,194,-0.883,Negative ROI
+PROMO-00137,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-08-21,2023-08-28,7,685699.0,313,59,372,-0.848,Negative ROI
+PROMO-00138,SKU-011,Kencana Energy Boost 500ml Can,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,In-Store Display,2024-11-10,2024-12-10,30,1034857.0,220,50,270,-0.797,Negative ROI
+PROMO-00139,SKU-002,Kencana Cola 1.5L Bottle,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Buy 1 Get 1,2023-02-02,2023-02-23,21,1249028.0,468,2,470,-0.991,Negative ROI
+PROMO-00140,SKU-008,Teh Kencana Melati 350ml Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Price-Off Discount,2023-04-08,2023-04-22,14,705668.0,240,36,276,-0.911,Negative ROI
+PROMO-00141,SKU-007,Teh Kencana Original 1L Carton,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-12-18,2024-01-17,30,202633.0,344,296,640,4.478,Breakeven/Positive
+PROMO-00142,SKU-010,Kencana Energy Boost 250ml Can,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Volume Rebate Tier,2024-12-05,2025-01-04,30,545076.0,899,685,1584,2.205,Breakeven/Positive
+PROMO-00143,SKU-011,Kencana Energy Boost 500ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Price-Off Discount,2024-04-20,2024-05-20,30,324117.0,777,735,1512,8.524,Breakeven/Positive
+PROMO-00144,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Price-Off Discount,2024-11-12,2024-11-26,14,648314.0,201,48,249,-0.589,Negative ROI
+PROMO-00145,SKU-008,Teh Kencana Melati 350ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,In-Store Display,2023-08-12,2023-08-19,7,372055.0,256,201,457,-0.06,Negative ROI
+PROMO-00146,SKU-011,Kencana Energy Boost 500ml Can,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Bundling Multipack,2024-06-21,2024-07-12,21,214245.0,347,193,540,2.784,Breakeven/Positive
+PROMO-00147,SKU-001,Kencana Cola 250ml Can,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,In-Store Display,2023-09-07,2023-09-14,7,572396.0,695,19,714,-0.935,Negative ROI
+PROMO-00148,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,In-Store Display,2023-03-07,2023-03-14,7,249386.0,292,75,367,0.714,Breakeven/Positive
+PROMO-00149,SKU-001,Kencana Cola 250ml Can,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Bundling Multipack,2023-08-05,2023-08-19,14,426154.0,213,43,256,-0.803,Negative ROI
+PROMO-00150,SKU-002,Kencana Cola 1.5L Bottle,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Cashback Rebate,2023-07-19,2023-08-02,14,972777.0,530,260,790,0.483,Breakeven/Positive
+PROMO-00151,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Buy 1 Get 1,2023-11-05,2023-11-12,7,588158.0,715,103,818,-0.002,Negative ROI
+PROMO-00152,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Buy 1 Get 1,2023-05-18,2023-06-08,21,400968.0,429,46,475,-0.363,Negative ROI
+PROMO-00153,SKU-013,Kencana Cola Zero 250ml Can,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Buy 1 Get 1,2023-04-01,2023-04-15,14,367754.0,531,151,682,-0.162,Negative ROI
+PROMO-00154,SKU-001,Kencana Cola 250ml Can,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Bundling Multipack,2023-08-19,2023-09-09,21,230294.0,458,269,727,1.278,Breakeven/Positive
+PROMO-00155,SKU-001,Kencana Cola 250ml Can,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Buy 1 Get 1,2023-09-02,2023-09-16,14,1056471.0,445,3,448,-0.994,Negative ROI
+PROMO-00156,SKU-012,Kencana Energy Citrus 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,In-Store Display,2024-05-04,2024-05-11,7,498621.0,403,0,403,-1.0,Negative ROI
+PROMO-00157,SKU-008,Teh Kencana Melati 350ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,In-Store Display,2023-12-17,2023-12-24,7,183140.0,1258,1158,2416,10.002,Breakeven/Positive
+PROMO-00158,SKU-008,Teh Kencana Melati 350ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Cashback Rebate,2023-08-20,2023-08-27,7,236083.0,257,6,263,-0.956,Negative ROI
+PROMO-00159,SKU-012,Kencana Energy Citrus 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Volume Rebate Tier,2024-05-10,2024-06-09,30,240117.0,412,64,476,-0.304,Negative ROI
+PROMO-00160,SKU-011,Kencana Energy Boost 500ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Price-Off Discount,2023-02-16,2023-03-18,30,365709.0,459,90,549,0.034,Breakeven/Positive
+PROMO-00161,SKU-007,Teh Kencana Original 1L Carton,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Volume Rebate Tier,2023-04-16,2023-05-16,30,450888.0,923,259,1182,1.154,Breakeven/Positive
+PROMO-00162,SKU-002,Kencana Cola 1.5L Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Price-Off Discount,2023-11-20,2023-12-04,14,348327.0,938,0,938,-1.0,Negative ROI
+PROMO-00163,SKU-002,Kencana Cola 1.5L Bottle,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Buy 1 Get 1,2023-09-20,2023-10-11,21,591560.0,367,0,367,-1.0,Negative ROI
+PROMO-00164,SKU-007,Teh Kencana Original 1L Carton,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Cashback Rebate,2024-05-10,2024-06-09,30,589328.0,182,25,207,-0.841,Negative ROI
+PROMO-00165,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Cashback Rebate,2024-02-04,2024-02-11,7,,402,88,490,-0.817,Negative ROI
+PROMO-00166,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Volume Rebate Tier,2024-09-18,2024-10-02,14,525369.0,304,68,372,-0.262,Negative ROI
+PROMO-00167,SKU-007,Teh Kencana Original 1L Carton,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,In-Store Display,2023-08-14,2023-09-04,21,273234.0,213,127,340,0.743,Breakeven/Positive
+PROMO-00168,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,In-Store Display,2024-01-14,2024-01-21,7,209364.0,324,9,333,-0.755,Negative ROI
+PROMO-00169,SKU-006,Teh Kencana Original 350ml Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,In-Store Display,2023-11-09,2023-11-30,21,493809.0,164,33,197,-0.89,Negative ROI
+PROMO-00170,SKU-003,Kencana Cola 390ml Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Volume Rebate Tier,2024-04-03,2024-04-10,7,261198.0,780,216,996,1.357,Breakeven/Positive
+PROMO-00171,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Price-Off Discount,2023-03-14,2023-03-21,7,331586.0,670,58,728,-0.003,Negative ROI
+PROMO-00172,SKU-012,Kencana Energy Citrus 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Volume Rebate Tier,2023-12-05,2023-12-12,7,412823.0,221,57,278,-0.64,Negative ROI
+PROMO-00173,SKU-010,Kencana Energy Boost 250ml Can,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Cashback Rebate,2024-06-11,2024-06-18,7,256303.0,1373,243,1616,1.418,Breakeven/Positive
+PROMO-00174,SKU-007,Teh Kencana Original 1L Carton,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Bundling Multipack,2024-10-14,2024-10-21,7,924966.0,302,0,302,-1.0,Negative ROI
+PROMO-00175,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Cashback Rebate,2023-10-12,2023-10-19,7,523824.0,216,40,256,-0.576,Negative ROI
+PROMO-00176,SKU-010,Kencana Energy Boost 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Cashback Rebate,2023-07-05,2023-08-04,30,288707.0,341,101,442,-0.108,Negative ROI
+PROMO-00177,SKU-004,Kencana Orange Fizz 250ml Can,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Price-Off Discount,2023-12-18,2024-01-08,21,317096.0,472,353,825,1.171,Breakeven/Positive
+PROMO-00178,SKU-002,Kencana Cola 1.5L Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Bundling Multipack,2024-07-08,2024-08-07,30,232702.0,516,56,572,0.336,Breakeven/Positive
+PROMO-00179,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Cashback Rebate,2024-08-20,2024-08-27,7,327766.0,176,33,209,-0.426,Negative ROI
+PROMO-00180,SKU-010,Kencana Energy Boost 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Volume Rebate Tier,2024-11-09,2024-11-16,7,239007.0,133,38,171,-0.595,Negative ROI
+PROMO-00181,SKU-003,Kencana Cola 390ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Bundling Multipack,2024-11-10,2024-12-01,21,380738.0,200,29,229,-0.783,Negative ROI
+PROMO-00182,SKU-006,Teh Kencana Original 350ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Price-Off Discount,2023-06-05,2023-07-05,30,295182.0,310,87,397,-0.514,Negative ROI
+PROMO-00183,SKU-002,Kencana Cola 1.5L Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Buy 1 Get 1,2024-12-21,2024-12-28,7,1507321.0,489,106,595,-0.61,Negative ROI
+PROMO-00184,SKU-002,Kencana Cola 1.5L Bottle,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Volume Rebate Tier,2024-05-07,2024-06-06,30,230186.0,296,201,497,3.846,Breakeven/Positive
+PROMO-00185,SKU-007,Teh Kencana Original 1L Carton,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,In-Store Display,2023-11-06,2023-11-27,21,571900.0,301,160,461,0.049,Breakeven/Positive
+PROMO-00186,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-11-19,2023-11-26,7,227858.0,321,0,321,-1.0,Negative ROI
+PROMO-00187,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Price-Off Discount,2023-05-06,2023-05-13,7,647415.0,134,117,251,-0.68,Negative ROI
+PROMO-00188,SKU-011,Kencana Energy Boost 500ml Can,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Price-Off Discount,2023-09-15,2023-10-15,30,312062.0,336,168,504,1.261,Breakeven/Positive
+PROMO-00189,SKU-008,Teh Kencana Melati 350ml Bottle,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Cashback Rebate,2024-03-14,2024-04-04,21,203345.0,442,22,464,-0.812,Negative ROI
+PROMO-00190,SKU-004,Kencana Orange Fizz 250ml Can,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Cashback Rebate,2023-04-12,2023-05-12,30,398915.0,305,165,470,-0.193,Negative ROI
+PROMO-00191,SKU-002,Kencana Cola 1.5L Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Bundling Multipack,2024-10-19,2024-11-18,30,,345,0,345,-1.0,Negative ROI
+PROMO-00192,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Volume Rebate Tier,2023-10-02,2023-10-16,14,827873.0,783,132,915,-0.703,Negative ROI
+PROMO-00193,SKU-007,Teh Kencana Original 1L Carton,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Cashback Rebate,2023-02-01,2023-02-15,14,479437.0,408,28,436,-0.781,Negative ROI
+PROMO-00194,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Buy 1 Get 1,2023-05-09,2023-05-30,21,,284,13,297,-0.675,Negative ROI
+PROMO-00195,SKU-006,Teh Kencana Original 350ml Bottle,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Price-Off Discount,2023-01-16,2023-02-15,30,194406.0,528,381,909,2.234,Breakeven/Positive
+PROMO-00196,SKU-003,Kencana Cola 390ml Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2024-01-18,2024-02-01,14,293139.0,138,27,165,-0.737,Negative ROI
+PROMO-00197,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Cashback Rebate,2024-10-12,2024-10-19,7,489533.0,340,240,580,-0.088,Negative ROI
+PROMO-00198,SKU-007,Teh Kencana Original 1L Carton,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Volume Rebate Tier,2023-02-14,2023-02-21,7,508553.0,371,106,477,-0.218,Negative ROI
+PROMO-00199,SKU-008,Teh Kencana Melati 350ml Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Price-Off Discount,2023-11-19,2023-12-19,30,348930.0,228,137,365,-0.317,Negative ROI
+PROMO-00200,SKU-010,Kencana Energy Boost 250ml Can,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,In-Store Display,2024-11-21,2024-12-21,30,443049.0,431,98,529,-0.436,Negative ROI
+PROMO-00201,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Price-Off Discount,2024-01-01,2024-01-22,21,457204.0,419,8,427,-0.903,Negative ROI
+PROMO-00202,SKU-003,Kencana Cola 390ml Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Cashback Rebate,2024-03-12,2024-03-19,7,339007.0,615,216,831,0.816,Breakeven/Positive
+PROMO-00203,SKU-007,Teh Kencana Original 1L Carton,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Price-Off Discount,2023-08-14,2023-09-13,30,1165739.0,295,0,295,-1.0,Negative ROI
+PROMO-00204,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Price-Off Discount,2024-01-10,2024-01-31,21,2512255.0,938,77,1015,-0.715,Negative ROI
+PROMO-00205,SKU-004,Kencana Orange Fizz 250ml Can,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Bundling Multipack,2023-06-03,2023-06-10,7,767025.0,939,0,939,-1.0,Negative ROI
+PROMO-00206,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-07-12,2023-08-02,21,2378905.0,330,46,376,-0.82,Negative ROI
+PROMO-00207,SKU-012,Kencana Energy Citrus 250ml Can,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-05-08,2023-05-15,7,958177.0,957,43,1000,-0.883,Negative ROI
+PROMO-00208,SKU-003,Kencana Cola 390ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Bundling Multipack,2023-07-06,2023-07-20,14,627579.0,324,12,336,-0.946,Negative ROI
+PROMO-00209,SKU-013,Kencana Cola Zero 250ml Can,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-03-06,2023-04-05,30,169965.0,978,485,1463,4.821,Breakeven/Positive
+PROMO-00210,SKU-008,Teh Kencana Melati 350ml Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Cashback Rebate,2024-07-15,2024-08-05,21,142256.0,598,0,598,-1.0,Negative ROI
+PROMO-00211,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Volume Rebate Tier,2023-11-05,2023-12-05,30,1090255.0,817,584,1401,2.053,Breakeven/Positive
+PROMO-00212,SKU-002,Kencana Cola 1.5L Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,In-Store Display,2024-03-21,2024-04-11,21,397206.0,379,158,537,1.208,Breakeven/Positive
+PROMO-00213,SKU-013,Kencana Cola Zero 250ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Bundling Multipack,2024-07-02,2024-07-23,21,210563.0,412,22,434,-0.787,Negative ROI
+PROMO-00214,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,Price-Off Discount,2023-10-15,2023-11-14,30,514576.0,513,140,653,-0.494,Negative ROI
+PROMO-00215,SKU-001,Kencana Cola 250ml Can,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Price-Off Discount,2023-12-10,2023-12-17,7,2172960.0,280,43,323,-0.807,Negative ROI
+PROMO-00216,SKU-011,Kencana Energy Boost 500ml Can,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Price-Off Discount,2024-08-20,2024-09-19,30,660353.0,817,0,817,-1.0,Negative ROI
+PROMO-00217,SKU-008,Teh Kencana Melati 350ml Bottle,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Cashback Rebate,2024-06-02,2024-07-02,30,647647.0,161,25,186,-0.933,Negative ROI
+PROMO-00218,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Cashback Rebate,2024-09-07,2024-09-28,21,286310.0,388,253,641,0.564,Breakeven/Positive
+PROMO-00219,SKU-010,Kencana Energy Boost 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,In-Store Display,2024-05-05,2024-05-12,7,462674.0,162,79,241,-0.565,Negative ROI
+PROMO-00220,SKU-008,Teh Kencana Melati 350ml Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Price-Off Discount,2023-11-03,2023-11-17,14,777065.0,1082,82,1164,-0.816,Negative ROI
+PROMO-00221,SKU-001,Kencana Cola 250ml Can,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Buy 1 Get 1,2024-11-15,2024-12-15,30,1261180.0,255,15,270,-0.977,Negative ROI
+PROMO-00222,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,Cashback Rebate,2024-08-06,2024-08-27,21,697894.0,317,78,395,-0.792,Negative ROI
+PROMO-00223,SKU-006,Teh Kencana Original 350ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Bundling Multipack,2024-01-14,2024-02-04,21,708306.0,253,36,289,-0.916,Negative ROI
+PROMO-00224,SKU-011,Kencana Energy Boost 500ml Can,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-02-21,2023-03-14,21,506849.0,289,0,289,-1.0,Negative ROI
+PROMO-00225,SKU-002,Kencana Cola 1.5L Bottle,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Bundling Multipack,2023-04-18,2023-05-18,30,310955.0,234,0,234,-1.0,Negative ROI
+PROMO-00226,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Bundling Multipack,2024-12-20,2025-01-03,14,558974.0,297,23,320,-0.772,Negative ROI
+PROMO-00227,SKU-006,Teh Kencana Original 350ml Bottle,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Price-Off Discount,2024-07-05,2024-07-26,21,584199.0,227,34,261,-0.904,Negative ROI
+PROMO-00228,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Volume Rebate Tier,2024-11-13,2024-11-27,14,233481.0,434,0,434,-1.0,Negative ROI
+PROMO-00229,SKU-010,Kencana Energy Boost 250ml Can,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Volume Rebate Tier,2023-03-10,2023-04-09,30,541506.0,881,818,1699,2.852,Breakeven/Positive
+PROMO-00230,SKU-011,Kencana Energy Boost 500ml Can,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Bundling Multipack,2023-05-17,2023-05-24,7,430219.0,339,6,345,-0.941,Negative ROI
+PROMO-00231,SKU-011,Kencana Energy Boost 500ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Volume Rebate Tier,2024-02-17,2024-03-09,21,358706.0,280,77,357,-0.098,Negative ROI
+PROMO-00232,SKU-001,Kencana Cola 250ml Can,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,Bundling Multipack,2023-10-06,2023-10-20,14,196626.0,496,0,496,-1.0,Negative ROI
+PROMO-00233,SKU-006,Teh Kencana Original 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,In-Store Display,2023-07-08,2023-07-22,14,306004.0,327,61,388,-0.671,Negative ROI
+PROMO-00234,SKU-003,Kencana Cola 390ml Bottle,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Price-Off Discount,2023-10-04,2023-10-11,7,812059.0,404,41,445,-0.856,Negative ROI
+PROMO-00235,SKU-011,Kencana Energy Boost 500ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Bundling Multipack,2024-08-05,2024-09-04,30,587974.0,438,120,558,-0.143,Negative ROI
+PROMO-00236,SKU-003,Kencana Cola 390ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Buy 1 Get 1,2023-06-20,2023-07-04,14,550580.0,325,4,329,-0.979,Negative ROI
+PROMO-00237,SKU-012,Kencana Energy Citrus 250ml Can,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,In-Store Display,2023-02-14,2023-03-07,21,427922.0,515,153,668,-0.067,Negative ROI
+PROMO-00238,SKU-011,Kencana Energy Boost 500ml Can,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Volume Rebate Tier,2023-08-15,2023-09-05,21,440911.0,254,2,256,-0.981,Negative ROI
+PROMO-00239,SKU-013,Kencana Cola Zero 250ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Volume Rebate Tier,2024-03-08,2024-03-22,14,311764.0,486,143,629,-0.064,Negative ROI
+PROMO-00240,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,In-Store Display,2023-07-12,2023-08-11,30,218675.0,349,329,678,7.35,Breakeven/Positive
+PROMO-00241,SKU-008,Teh Kencana Melati 350ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Bundling Multipack,2024-01-17,2024-02-16,30,759342.0,807,93,900,-0.787,Negative ROI
+PROMO-00242,SKU-003,Kencana Cola 390ml Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2024-08-05,2024-08-26,21,492099.0,291,36,327,-0.792,Negative ROI
+PROMO-00243,SKU-001,Kencana Cola 250ml Can,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Volume Rebate Tier,2024-04-12,2024-04-19,7,427563.0,644,63,707,-0.713,Negative ROI
+PROMO-00244,SKU-012,Kencana Energy Citrus 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Cashback Rebate,2023-04-10,2023-04-17,7,576390.0,177,51,228,-0.769,Negative ROI
+PROMO-00245,SKU-013,Kencana Cola Zero 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Buy 1 Get 1,2023-09-15,2023-09-29,14,1528826.0,222,30,252,-0.96,Negative ROI
+PROMO-00246,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-03-08,2023-04-07,30,722219.0,461,209,670,0.65,Breakeven/Positive
+PROMO-00247,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Bundling Multipack,2023-01-14,2023-01-21,7,328014.0,473,100,573,-0.46,Negative ROI
+PROMO-00248,SKU-007,Teh Kencana Original 1L Carton,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Cashback Rebate,2023-12-08,2024-01-07,30,324825.0,311,271,582,2.129,Breakeven/Positive
+PROMO-00249,SKU-002,Kencana Cola 1.5L Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Bundling Multipack,2023-08-01,2023-08-22,21,274035.0,379,9,388,-0.818,Negative ROI
+PROMO-00250,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Price-Off Discount,2024-11-21,2024-12-12,21,557943.0,387,280,667,-0.112,Negative ROI
+PROMO-00251,SKU-013,Kencana Cola Zero 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Buy 1 Get 1,2023-05-02,2023-05-23,21,357152.0,406,8,414,-0.954,Negative ROI
+PROMO-00252,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,In-Store Display,2024-11-05,2024-12-05,30,648124.0,414,60,474,-0.836,Negative ROI
+PROMO-00253,SKU-008,Teh Kencana Melati 350ml Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Cashback Rebate,2023-01-03,2023-01-10,7,365895.0,1296,0,1296,-1.0,Negative ROI
+PROMO-00254,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2023-05-18,2023-06-17,30,636443.0,1090,0,1090,-1.0,Negative ROI
+PROMO-00255,SKU-002,Kencana Cola 1.5L Bottle,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Bundling Multipack,2023-08-10,2023-08-17,7,246102.0,147,19,166,-0.572,Negative ROI
+PROMO-00256,SKU-001,Kencana Cola 250ml Can,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Buy 1 Get 1,2024-02-21,2024-03-22,30,,620,127,747,0.024,Breakeven/Positive
+PROMO-00257,SKU-002,Kencana Cola 1.5L Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Price-Off Discount,2024-04-20,2024-04-27,7,620910.0,632,0,632,-1.0,Negative ROI
+PROMO-00258,SKU-011,Kencana Energy Boost 500ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Cashback Rebate,2024-07-08,2024-07-22,14,652004.0,642,13,655,-0.916,Negative ROI
+PROMO-00259,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,In-Store Display,2023-01-20,2023-02-10,21,188525.0,401,277,678,7.155,Breakeven/Positive
+PROMO-00260,SKU-004,Kencana Orange Fizz 250ml Can,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Cashback Rebate,2024-02-06,2024-02-13,7,297974.0,406,117,523,-0.234,Negative ROI
+PROMO-00261,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,Bundling Multipack,2023-03-17,2023-03-24,7,482332.0,277,245,522,-0.055,Negative ROI
+PROMO-00262,SKU-007,Teh Kencana Original 1L Carton,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,In-Store Display,2023-02-21,2023-03-23,30,659741.0,510,406,916,1.308,Breakeven/Positive
+PROMO-00263,SKU-006,Teh Kencana Original 350ml Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Bundling Multipack,2024-12-01,2024-12-22,21,,838,134,972,-0.2,Negative ROI
+PROMO-00264,SKU-013,Kencana Cola Zero 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Price-Off Discount,2023-12-08,2023-12-15,7,822251.0,283,11,294,-0.973,Negative ROI
+PROMO-00265,SKU-013,Kencana Cola Zero 250ml Can,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,Cashback Rebate,2024-12-11,2024-12-25,14,761680.0,604,72,676,-0.807,Negative ROI
+PROMO-00266,SKU-001,Kencana Cola 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Bundling Multipack,2024-06-11,2024-06-25,14,,411,88,499,-0.445,Negative ROI
+PROMO-00267,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Volume Rebate Tier,2024-03-16,2024-03-30,14,746140.0,1126,125,1251,-0.045,Negative ROI
+PROMO-00268,SKU-013,Kencana Cola Zero 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Buy 1 Get 1,2023-03-15,2023-03-22,7,334163.0,583,36,619,-0.78,Negative ROI
+PROMO-00269,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Buy 1 Get 1,2023-02-07,2023-02-14,7,207818.0,338,254,592,5.783,Breakeven/Positive
+PROMO-00270,SKU-006,Teh Kencana Original 350ml Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Bundling Multipack,2024-05-13,2024-06-12,30,278718.0,523,127,650,-0.248,Negative ROI
+PROMO-00271,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Price-Off Discount,2024-09-07,2024-09-28,21,475028.0,298,54,352,-0.369,Negative ROI
+PROMO-00272,SKU-006,Teh Kencana Original 350ml Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Price-Off Discount,2024-09-11,2024-10-02,21,195206.0,399,378,777,2.195,Breakeven/Positive
+PROMO-00273,SKU-002,Kencana Cola 1.5L Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Bundling Multipack,2024-02-13,2024-03-14,30,245920.0,497,0,497,-1.0,Negative ROI
+PROMO-00274,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-11-06,2023-12-06,30,1116035.0,161,6,167,-0.99,Negative ROI
+PROMO-00275,SKU-012,Kencana Energy Citrus 250ml Can,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,In-Store Display,2023-12-17,2024-01-07,21,528201.0,253,98,351,-0.516,Negative ROI
+PROMO-00276,SKU-013,Kencana Cola Zero 250ml Can,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Price-Off Discount,2024-12-14,2024-12-21,7,468107.0,275,81,356,-0.647,Negative ROI
+PROMO-00277,SKU-007,Teh Kencana Original 1L Carton,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Cashback Rebate,2023-06-18,2023-07-09,21,201521.0,272,50,322,-0.07,Negative ROI
+PROMO-00278,SKU-006,Teh Kencana Original 350ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Price-Off Discount,2023-03-11,2023-04-01,21,345014.0,529,102,631,-0.512,Negative ROI
+PROMO-00279,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,In-Store Display,2024-08-14,2024-08-28,14,319829.0,440,100,540,0.735,Breakeven/Positive
+PROMO-00280,SKU-012,Kencana Energy Citrus 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,In-Store Display,2023-12-15,2023-12-22,7,484847.0,465,29,494,-0.844,Negative ROI
+PROMO-00281,SKU-012,Kencana Energy Citrus 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Bundling Multipack,2024-08-14,2024-09-04,21,608597.0,732,95,827,-0.593,Negative ROI
+PROMO-00282,SKU-011,Kencana Energy Boost 500ml Can,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Price-Off Discount,2023-03-21,2023-04-20,30,322954.0,211,2,213,-0.974,Negative ROI
+PROMO-00283,SKU-006,Teh Kencana Original 350ml Bottle,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Cashback Rebate,2024-12-06,2024-12-13,7,503268.0,1150,0,1150,-1.0,Negative ROI
+PROMO-00284,SKU-003,Kencana Cola 390ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Cashback Rebate,2024-10-15,2024-10-22,7,196615.0,341,42,383,-0.391,Negative ROI
+PROMO-00285,SKU-003,Kencana Cola 390ml Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Price-Off Discount,2023-08-21,2023-09-11,21,484797.0,150,44,194,-0.741,Negative ROI
+PROMO-00286,SKU-006,Teh Kencana Original 350ml Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,In-Store Display,2024-07-02,2024-07-16,14,371948.0,675,0,675,-1.0,Negative ROI
+PROMO-00287,SKU-011,Kencana Energy Boost 500ml Can,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,In-Store Display,2023-12-12,2024-01-11,30,765671.0,439,289,728,0.585,Breakeven/Positive
+PROMO-00288,SKU-013,Kencana Cola Zero 250ml Can,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Price-Off Discount,2024-07-05,2024-07-26,21,549198.0,318,42,360,-0.844,Negative ROI
+PROMO-00289,SKU-007,Teh Kencana Original 1L Carton,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Bundling Multipack,2024-09-09,2024-09-23,14,155730.0,379,0,379,-1.0,Negative ROI
+PROMO-00290,SKU-002,Kencana Cola 1.5L Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Price-Off Discount,2024-12-06,2025-01-05,30,425131.0,1378,488,1866,5.371,Breakeven/Positive
+PROMO-00291,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,In-Store Display,2024-06-04,2024-06-25,21,765513.0,816,547,1363,0.329,Breakeven/Positive
+PROMO-00292,SKU-013,Kencana Cola Zero 250ml Can,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Bundling Multipack,2024-11-15,2024-11-29,14,123489.0,246,58,304,-0.042,Negative ROI
+PROMO-00293,SKU-010,Kencana Energy Boost 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Bundling Multipack,2024-11-16,2024-11-30,14,275400.0,529,47,576,-0.565,Negative ROI
+PROMO-00294,SKU-002,Kencana Cola 1.5L Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Buy 1 Get 1,2023-03-15,2023-03-29,14,224522.0,603,451,1054,10.148,Breakeven/Positive
+PROMO-00295,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Volume Rebate Tier,2024-03-03,2024-03-24,21,296952.0,454,0,454,-1.0,Negative ROI
+PROMO-00296,SKU-011,Kencana Energy Boost 500ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Bundling Multipack,2024-11-03,2024-11-24,21,495942.0,356,78,434,-0.339,Negative ROI
+PROMO-00297,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Bundling Multipack,2023-06-21,2023-07-05,14,558654.0,477,4,481,-0.987,Negative ROI
+PROMO-00298,SKU-013,Kencana Cola Zero 250ml Can,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Bundling Multipack,2024-05-08,2024-05-15,7,1212018.0,257,50,307,-0.916,Negative ROI
+PROMO-00299,SKU-004,Kencana Orange Fizz 250ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Buy 1 Get 1,2023-08-16,2023-08-23,7,288303.0,520,95,615,-0.357,Negative ROI
+PROMO-00300,SKU-006,Teh Kencana Original 350ml Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Cashback Rebate,2024-07-12,2024-08-11,30,361817.0,324,75,399,-0.658,Negative ROI
+PROMO-00301,SKU-013,Kencana Cola Zero 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Cashback Rebate,2023-05-20,2023-05-27,7,694599.0,1175,765,1940,1.247,Breakeven/Positive
+PROMO-00302,SKU-002,Kencana Cola 1.5L Bottle,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,Bundling Multipack,2024-01-16,2024-02-15,30,565837.0,1064,41,1105,-0.598,Negative ROI
+PROMO-00303,SKU-013,Kencana Cola Zero 250ml Can,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,In-Store Display,2024-07-03,2024-07-17,14,561604.0,433,8,441,-0.971,Negative ROI
+PROMO-00304,SKU-006,Teh Kencana Original 350ml Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Volume Rebate Tier,2023-03-15,2023-04-14,30,373518.0,610,113,723,-0.501,Negative ROI
+PROMO-00305,SKU-011,Kencana Energy Boost 500ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Cashback Rebate,2023-12-05,2023-12-19,14,292361.0,297,44,341,-0.368,Negative ROI
+PROMO-00306,SKU-013,Kencana Cola Zero 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Buy 1 Get 1,2024-02-17,2024-02-24,7,578755.0,492,120,612,-0.577,Negative ROI
+PROMO-00307,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Price-Off Discount,2024-05-05,2024-05-26,21,1197801.0,234,202,436,-0.039,Negative ROI
+PROMO-00308,SKU-003,Kencana Cola 390ml Bottle,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2023-11-08,2023-11-29,21,424269.0,226,89,315,-0.402,Negative ROI
+PROMO-00309,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Bundling Multipack,2023-03-09,2023-03-23,14,323086.0,713,57,770,-0.672,Negative ROI
+PROMO-00310,SKU-011,Kencana Energy Boost 500ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Cashback Rebate,2023-09-05,2023-09-26,21,570110.0,553,229,782,0.687,Breakeven/Positive
+PROMO-00311,SKU-010,Kencana Energy Boost 250ml Can,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Cashback Rebate,2023-03-17,2023-03-31,14,352771.0,718,0,718,-1.0,Negative ROI
+PROMO-00312,SKU-010,Kencana Energy Boost 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Cashback Rebate,2023-05-06,2023-05-27,21,661682.0,222,34,256,-0.869,Negative ROI
+PROMO-00313,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Cashback Rebate,2023-02-01,2023-02-08,7,495740.0,326,0,326,-1.0,Negative ROI
+PROMO-00314,SKU-001,Kencana Cola 250ml Can,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Volume Rebate Tier,2024-07-09,2024-07-23,14,370264.0,333,16,349,-0.916,Negative ROI
+PROMO-00315,SKU-013,Kencana Cola Zero 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Cashback Rebate,2024-02-20,2024-02-27,7,,291,35,326,-0.931,Negative ROI
+PROMO-00316,SKU-008,Teh Kencana Melati 350ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Volume Rebate Tier,2024-06-10,2024-07-01,21,700118.0,308,54,362,-0.866,Negative ROI
+PROMO-00317,SKU-008,Teh Kencana Melati 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2024-10-13,2024-11-03,21,1001808.0,461,101,562,-0.825,Negative ROI
+PROMO-00318,SKU-008,Teh Kencana Melati 350ml Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Price-Off Discount,2024-11-02,2024-11-16,14,729594.0,338,75,413,-0.821,Negative ROI
+PROMO-00319,SKU-008,Teh Kencana Melati 350ml Bottle,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,In-Store Display,2024-04-15,2024-04-29,14,1502765.0,325,41,366,-0.953,Negative ROI
+PROMO-00320,SKU-006,Teh Kencana Original 350ml Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Cashback Rebate,2023-05-11,2023-06-01,21,362527.0,452,113,565,-0.486,Negative ROI
+PROMO-00321,SKU-012,Kencana Energy Citrus 250ml Can,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Bundling Multipack,2024-01-05,2024-01-26,21,641684.0,611,363,974,0.476,Breakeven/Positive
+PROMO-00322,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Cashback Rebate,2023-04-11,2023-04-25,14,372542.0,227,66,293,-0.67,Negative ROI
+PROMO-00323,SKU-008,Teh Kencana Melati 350ml Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Price-Off Discount,2023-09-15,2023-09-29,14,1131491.0,303,22,325,-0.966,Negative ROI
+PROMO-00324,SKU-003,Kencana Cola 390ml Bottle,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Price-Off Discount,2023-02-10,2023-03-12,30,1198607.0,166,0,166,-1.0,Negative ROI
+PROMO-00325,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Cashback Rebate,2024-02-08,2024-02-22,14,814138.0,739,21,760,-0.853,Negative ROI
+PROMO-00326,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Bundling Multipack,2024-07-11,2024-07-25,14,239511.0,886,35,921,-0.167,Negative ROI
+PROMO-00327,SKU-013,Kencana Cola Zero 250ml Can,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Buy 1 Get 1,2024-04-17,2024-05-17,30,613195.0,929,123,1052,-0.591,Negative ROI
+PROMO-00328,SKU-008,Teh Kencana Melati 350ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Bundling Multipack,2024-04-01,2024-04-08,7,286488.0,572,157,729,-0.046,Negative ROI
+PROMO-00329,SKU-007,Teh Kencana Original 1L Carton,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Cashback Rebate,2024-03-08,2024-03-22,14,327947.0,486,0,486,-1.0,Negative ROI
+PROMO-00330,SKU-010,Kencana Energy Boost 250ml Can,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Bundling Multipack,2023-02-02,2023-02-23,21,513927.0,296,25,321,-0.876,Negative ROI
+PROMO-00331,SKU-008,Teh Kencana Melati 350ml Bottle,RET-011,Hyperindo Kalimantan 11,Modern Trade,Kalimantan,Cashback Rebate,2024-09-16,2024-10-07,21,224881.0,340,95,435,-0.265,Negative ROI
+PROMO-00332,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Price-Off Discount,2023-04-14,2023-04-28,14,1279768.0,1202,353,1555,-0.487,Negative ROI
+PROMO-00333,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Bundling Multipack,2024-12-12,2025-01-11,30,513913.0,279,0,279,-1.0,Negative ROI
+PROMO-00334,SKU-006,Teh Kencana Original 350ml Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Price-Off Discount,2024-01-02,2024-01-16,14,560876.0,687,64,751,-0.812,Negative ROI
+PROMO-00335,SKU-006,Teh Kencana Original 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-10-03,2023-11-02,30,298005.0,300,137,437,-0.241,Negative ROI
+PROMO-00336,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,In-Store Display,2024-06-09,2024-06-16,7,740384.0,908,90,998,-0.774,Negative ROI
+PROMO-00337,SKU-003,Kencana Cola 390ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Price-Off Discount,2024-01-12,2024-02-02,21,159934.0,906,68,974,0.212,Breakeven/Positive
+PROMO-00338,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Bundling Multipack,2023-05-07,2023-06-06,30,235860.0,674,359,1033,1.831,Breakeven/Positive
+PROMO-00339,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Price-Off Discount,2023-02-02,2023-02-16,14,886110.0,552,5,557,-0.99,Negative ROI
+PROMO-00340,SKU-012,Kencana Energy Citrus 250ml Can,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Bundling Multipack,2024-04-17,2024-05-17,30,557747.0,288,32,320,-0.85,Negative ROI
+PROMO-00341,SKU-003,Kencana Cola 390ml Bottle,RET-016,Toko Makmur Jaya Bali-Nusra 16,Traditional Retail,Bali-Nusra,Cashback Rebate,2024-05-05,2024-05-26,21,910550.0,296,47,343,-0.264,Negative ROI
+PROMO-00342,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Cashback Rebate,2023-11-06,2023-12-06,30,470992.0,557,21,578,-0.921,Negative ROI
+PROMO-00343,SKU-010,Kencana Energy Boost 250ml Can,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Volume Rebate Tier,2023-10-19,2023-11-09,21,479253.0,2363,1318,3681,6.013,Breakeven/Positive
+PROMO-00344,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Cashback Rebate,2024-06-16,2024-07-07,21,315904.0,885,138,1023,-0.187,Negative ROI
+PROMO-00345,SKU-008,Teh Kencana Melati 350ml Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Price-Off Discount,2023-12-11,2023-12-18,7,203951.0,259,15,274,-0.872,Negative ROI
+PROMO-00346,SKU-007,Teh Kencana Original 1L Carton,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Cashback Rebate,2023-10-21,2023-10-28,7,406807.0,357,31,388,-0.714,Negative ROI
+PROMO-00347,SKU-010,Kencana Energy Boost 250ml Can,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,In-Store Display,2023-09-21,2023-10-05,14,1028652.0,476,380,856,-0.058,Negative ROI
+PROMO-00348,SKU-012,Kencana Energy Citrus 250ml Can,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Price-Off Discount,2024-07-16,2024-07-30,14,765356.0,218,198,416,-0.325,Negative ROI
+PROMO-00349,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Volume Rebate Tier,2024-12-20,2025-01-19,30,405694.0,204,3,207,-0.986,Negative ROI
+PROMO-00350,SKU-003,Kencana Cola 390ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2023-08-02,2023-08-09,7,1571990.0,258,52,310,-0.529,Negative ROI
+PROMO-00351,SKU-004,Kencana Orange Fizz 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Price-Off Discount,2024-03-11,2024-04-10,30,995517.0,470,239,709,-0.532,Negative ROI
+PROMO-00352,SKU-003,Kencana Cola 390ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,In-Store Display,2024-11-07,2024-12-07,30,1147383.0,426,298,724,-0.26,Negative ROI
+PROMO-00353,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,Cashback Rebate,2024-04-02,2024-04-16,14,387051.0,142,21,163,-0.899,Negative ROI
+PROMO-00354,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Buy 1 Get 1,2024-06-11,2024-07-11,30,461675.0,516,230,746,-0.073,Negative ROI
+PROMO-00355,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,In-Store Display,2023-11-06,2023-12-06,30,313664.0,860,466,1326,1.763,Breakeven/Positive
+PROMO-00356,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-11-18,2023-12-09,21,193104.0,305,39,344,-0.643,Negative ROI
+PROMO-00357,SKU-011,Kencana Energy Boost 500ml Can,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Volume Rebate Tier,2024-10-21,2024-11-11,21,1063112.0,551,250,801,-0.012,Negative ROI
+PROMO-00358,SKU-010,Kencana Energy Boost 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,In-Store Display,2023-07-08,2023-07-29,21,660750.0,321,85,406,-0.672,Negative ROI
+PROMO-00359,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Bundling Multipack,2023-08-10,2023-08-31,21,533823.0,354,0,354,-1.0,Negative ROI
+PROMO-00360,SKU-012,Kencana Energy Citrus 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Buy 1 Get 1,2024-11-16,2024-12-07,21,370450.0,763,415,1178,1.924,Breakeven/Positive
+PROMO-00361,SKU-008,Teh Kencana Melati 350ml Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Bundling Multipack,2024-06-09,2024-06-30,21,479823.0,449,15,464,-0.946,Negative ROI
+PROMO-00362,SKU-002,Kencana Cola 1.5L Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Cashback Rebate,2024-10-18,2024-11-17,30,266499.0,345,35,380,-0.271,Negative ROI
+PROMO-00363,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,In-Store Display,2023-12-05,2023-12-26,21,213898.0,616,578,1194,3.783,Breakeven/Positive
+PROMO-00364,SKU-001,Kencana Cola 250ml Can,RET-040,Indomaret Express Jawa 40,Small Format,Jawa,Bundling Multipack,2024-11-03,2024-11-24,21,192522.0,337,53,390,-0.463,Negative ROI
+PROMO-00365,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,In-Store Display,2024-09-09,2024-10-09,30,220062.0,782,621,1403,3.995,Breakeven/Positive
+PROMO-00366,SKU-004,Kencana Orange Fizz 250ml Can,RET-037,QuickShop Mini Sulawesi 37,Small Format,Sulawesi,Buy 1 Get 1,2024-06-09,2024-06-30,21,358009.0,448,81,529,-0.559,Negative ROI
+PROMO-00367,SKU-003,Kencana Cola 390ml Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Price-Off Discount,2024-08-19,2024-09-02,14,465625.0,377,173,550,0.059,Breakeven/Positive
+PROMO-00368,SKU-004,Kencana Orange Fizz 250ml Can,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Price-Off Discount,2024-10-17,2024-10-31,14,4736495.0,333,77,410,-0.841,Negative ROI
+PROMO-00369,SKU-011,Kencana Energy Boost 500ml Can,RET-025,Alfamart Cabang Bali-Nusra 25,Small Format,Bali-Nusra,Buy 1 Get 1,2023-02-04,2023-03-06,30,544282.0,543,100,643,-0.228,Negative ROI
+PROMO-00370,SKU-006,Teh Kencana Original 350ml Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Volume Rebate Tier,2024-04-04,2024-04-18,14,267082.0,395,21,416,-0.87,Negative ROI
+PROMO-00371,SKU-001,Kencana Cola 250ml Can,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Cashback Rebate,2023-06-14,2023-07-14,30,548899.0,427,17,444,-0.94,Negative ROI
+PROMO-00372,SKU-008,Teh Kencana Melati 350ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Volume Rebate Tier,2023-07-10,2023-07-31,21,122895.0,995,75,1070,0.062,Breakeven/Positive
+PROMO-00373,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Volume Rebate Tier,2023-02-03,2023-02-17,14,144516.0,288,2,290,-0.923,Negative ROI
+PROMO-00374,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Volume Rebate Tier,2024-12-02,2024-12-16,14,821277.0,280,7,287,-0.984,Negative ROI
+PROMO-00375,SKU-007,Teh Kencana Original 1L Carton,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Buy 1 Get 1,2023-02-13,2023-03-15,30,357009.0,164,145,309,0.523,Breakeven/Positive
+PROMO-00376,SKU-003,Kencana Cola 390ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Volume Rebate Tier,2023-10-02,2023-10-09,7,352867.0,437,52,489,-0.58,Negative ROI
+PROMO-00377,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Cashback Rebate,2024-08-04,2024-08-25,21,243868.0,118,15,133,-0.659,Negative ROI
+PROMO-00378,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,In-Store Display,2024-09-18,2024-10-18,30,488167.0,730,484,1214,4.503,Breakeven/Positive
+PROMO-00379,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-002,Hyperindo Sumatera 2,Modern Trade,Sumatera,Buy 1 Get 1,2024-05-15,2024-06-05,21,714594.0,843,41,884,-0.898,Negative ROI
+PROMO-00380,SKU-004,Kencana Orange Fizz 250ml Can,RET-022,QuickShop Mini Jawa 22,Small Format,Jawa,Price-Off Discount,2023-11-06,2023-12-06,30,574510.0,440,64,504,-0.783,Negative ROI
+PROMO-00381,SKU-011,Kencana Energy Boost 500ml Can,RET-035,Toko Sumber Rejeki Jawa 35,Traditional Retail,Jawa,Bundling Multipack,2024-11-06,2024-11-13,7,945558.0,347,121,468,-0.463,Negative ROI
+PROMO-00382,SKU-012,Kencana Energy Citrus 250ml Can,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Bundling Multipack,2023-10-19,2023-11-02,14,1892743.0,660,34,694,-0.953,Negative ROI
+PROMO-00383,SKU-003,Kencana Cola 390ml Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Cashback Rebate,2024-09-13,2024-10-13,30,518949.0,530,105,635,-0.423,Negative ROI
+PROMO-00384,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Bundling Multipack,2023-03-13,2023-03-20,7,331413.0,256,54,310,-0.697,Negative ROI
+PROMO-00385,SKU-003,Kencana Cola 390ml Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Buy 1 Get 1,2024-04-11,2024-04-25,14,507584.0,557,146,703,-0.18,Negative ROI
+PROMO-00386,SKU-001,Kencana Cola 250ml Can,RET-007,FreshMart 24 Bali-Nusra 7,Small Format,Bali-Nusra,Bundling Multipack,2024-01-08,2024-02-07,30,756509.0,450,116,566,-0.701,Negative ROI
+PROMO-00387,SKU-013,Kencana Cola Zero 250ml Can,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Bundling Multipack,2023-11-10,2023-11-17,7,446082.0,166,85,251,-0.611,Negative ROI
+PROMO-00388,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Volume Rebate Tier,2023-12-08,2023-12-15,7,382146.0,636,7,643,-0.898,Negative ROI
+PROMO-00389,SKU-011,Kencana Energy Boost 500ml Can,RET-001,Toko Makmur Jaya Jawa 1,Traditional Retail,Jawa,Price-Off Discount,2024-03-10,2024-03-24,14,432443.0,341,208,549,1.02,Breakeven/Positive
+PROMO-00390,SKU-007,Teh Kencana Original 1L Carton,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Volume Rebate Tier,2024-05-10,2024-05-17,7,897252.0,650,75,725,-0.687,Negative ROI
+PROMO-00391,SKU-011,Kencana Energy Boost 500ml Can,RET-014,QuickShop Mini Sulawesi 14,Small Format,Sulawesi,Bundling Multipack,2023-12-20,2024-01-03,14,504125.0,645,264,909,1.199,Breakeven/Positive
+PROMO-00392,SKU-004,Kencana Orange Fizz 250ml Can,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,Buy 1 Get 1,2024-04-05,2024-05-05,30,,320,68,388,-0.582,Negative ROI
+PROMO-00393,SKU-012,Kencana Energy Citrus 250ml Can,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-12-14,2024-01-13,30,681531.0,529,11,540,-0.958,Negative ROI
+PROMO-00394,SKU-013,Kencana Cola Zero 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Cashback Rebate,2024-10-07,2024-10-21,14,502162.0,309,71,380,-0.712,Negative ROI
+PROMO-00395,SKU-011,Kencana Energy Boost 500ml Can,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Cashback Rebate,2023-03-17,2023-04-16,30,257829.0,393,221,614,2.6,Breakeven/Positive
+PROMO-00396,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Volume Rebate Tier,2023-12-03,2023-12-10,7,943529.0,331,130,461,-0.744,Negative ROI
+PROMO-00397,SKU-001,Kencana Cola 250ml Can,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Cashback Rebate,2024-05-07,2024-05-21,14,681967.0,654,422,1076,0.207,Breakeven/Positive
+PROMO-00398,SKU-003,Kencana Cola 390ml Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Bundling Multipack,2024-05-15,2024-05-22,7,423102.0,444,78,522,-0.475,Negative ROI
+PROMO-00399,SKU-011,Kencana Energy Boost 500ml Can,RET-003,Toko Sumber Rejeki Bali-Nusra 3,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2024-11-19,2024-12-19,30,627707.0,461,112,573,-0.251,Negative ROI
+PROMO-00400,SKU-002,Kencana Cola 1.5L Bottle,RET-013,Circle Mart Bali-Nusra 13,Small Format,Bali-Nusra,Cashback Rebate,2024-03-02,2024-04-01,30,725722.0,378,0,378,-1.0,Negative ROI
+PROMO-00401,SKU-003,Kencana Cola 390ml Bottle,RET-039,Circle Mart Bali-Nusra 39,Small Format,Bali-Nusra,Cashback Rebate,2024-02-15,2024-02-22,7,346573.0,432,371,803,2.051,Breakeven/Positive
+PROMO-00402,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,In-Store Display,2024-10-10,2024-10-17,7,254446.0,459,272,731,0.988,Breakeven/Positive
+PROMO-00403,SKU-007,Teh Kencana Original 1L Carton,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Bundling Multipack,2023-01-07,2023-01-14,7,150478.0,284,83,367,1.068,Breakeven/Positive
+PROMO-00404,SKU-001,Kencana Cola 250ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,In-Store Display,2023-12-03,2023-12-10,7,785491.0,340,71,411,-0.824,Negative ROI
+PROMO-00405,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-033,QuickShop Mini Sulawesi 33,Small Format,Sulawesi,Price-Off Discount,2024-04-02,2024-04-23,21,256501.0,779,0,779,-1.0,Negative ROI
+PROMO-00406,SKU-007,Teh Kencana Original 1L Carton,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Buy 1 Get 1,2023-05-21,2023-06-20,30,524096.0,359,259,618,0.853,Breakeven/Positive
+PROMO-00407,SKU-006,Teh Kencana Original 350ml Bottle,RET-028,Superindo Prima Sumatera 28,Modern Trade,Sumatera,In-Store Display,2024-03-13,2024-04-12,30,360793.0,603,248,851,0.134,Breakeven/Positive
+PROMO-00408,SKU-002,Kencana Cola 1.5L Bottle,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Volume Rebate Tier,2024-10-18,2024-11-01,14,1285491.0,408,18,426,-0.922,Negative ROI
+PROMO-00409,SKU-011,Kencana Energy Boost 500ml Can,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Bundling Multipack,2023-04-06,2023-05-06,30,348772.0,492,69,561,-0.169,Negative ROI
+PROMO-00410,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Buy 1 Get 1,2024-12-08,2024-12-15,7,443665.0,755,80,835,-0.665,Negative ROI
+PROMO-00411,SKU-013,Kencana Cola Zero 250ml Can,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Price-Off Discount,2023-10-15,2023-11-14,30,455785.0,431,9,440,-0.96,Negative ROI
+PROMO-00412,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,In-Store Display,2023-08-08,2023-09-07,30,630028.0,264,58,322,-0.829,Negative ROI
+PROMO-00413,SKU-006,Teh Kencana Original 350ml Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Buy 1 Get 1,2023-09-07,2023-09-14,7,1007457.0,567,25,592,-0.959,Negative ROI
+PROMO-00414,SKU-001,Kencana Cola 250ml Can,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Volume Rebate Tier,2024-02-20,2024-02-27,7,2859385.0,185,13,198,-0.956,Negative ROI
+PROMO-00415,SKU-004,Kencana Orange Fizz 250ml Can,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Buy 1 Get 1,2023-03-04,2023-03-11,7,227592.0,156,18,174,-0.846,Negative ROI
+PROMO-00416,SKU-008,Teh Kencana Melati 350ml Bottle,RET-020,Lotte Mega Mart Kalimantan 20,Modern Trade,Kalimantan,Cashback Rebate,2024-10-02,2024-10-16,14,556975.0,353,89,442,-0.722,Negative ROI
+PROMO-00417,SKU-012,Kencana Energy Citrus 250ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Price-Off Discount,2024-01-15,2024-01-29,14,300061.0,562,21,583,-0.817,Negative ROI
+PROMO-00418,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Buy 1 Get 1,2023-02-05,2023-02-26,21,340703.0,498,73,571,-0.601,Negative ROI
+PROMO-00419,SKU-004,Kencana Orange Fizz 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Volume Rebate Tier,2024-07-11,2024-08-01,21,486955.0,861,92,953,-0.632,Negative ROI
+PROMO-00420,SKU-004,Kencana Orange Fizz 250ml Can,RET-015,Hyperindo Sulawesi 15,Modern Trade,Sulawesi,Bundling Multipack,2023-05-17,2023-05-31,14,814053.0,99,10,109,-0.976,Negative ROI
+PROMO-00421,SKU-007,Teh Kencana Original 1L Carton,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Bundling Multipack,2023-09-02,2023-09-16,14,724220.0,252,2,254,-0.99,Negative ROI
+PROMO-00422,SKU-011,Kencana Energy Boost 500ml Can,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,Volume Rebate Tier,2024-02-18,2024-03-19,30,274718.0,469,87,556,0.33,Breakeven/Positive
+PROMO-00423,SKU-001,Kencana Cola 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Bundling Multipack,2024-09-13,2024-10-04,21,842746.0,645,25,670,-0.942,Negative ROI
+PROMO-00424,SKU-012,Kencana Energy Citrus 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,In-Store Display,2024-02-05,2024-02-26,21,770675.0,278,37,315,-0.875,Negative ROI
+PROMO-00425,SKU-007,Teh Kencana Original 1L Carton,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Buy 1 Get 1,2024-06-16,2024-06-30,14,661946.0,200,179,379,0.014,Breakeven/Positive
+PROMO-00426,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2023-10-05,2023-11-04,30,665008.0,206,15,221,-0.871,Negative ROI
+PROMO-00427,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,Price-Off Discount,2024-06-14,2024-07-14,30,584506.0,331,0,331,-1.0,Negative ROI
+PROMO-00428,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Cashback Rebate,2023-05-13,2023-05-27,14,450046.0,403,95,498,-0.607,Negative ROI
+PROMO-00429,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-009,Alfamart Cabang Jawa 9,Small Format,Jawa,Buy 1 Get 1,2023-11-21,2023-11-28,7,274804.0,761,90,851,0.818,Breakeven/Positive
+PROMO-00430,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-12-03,2023-12-17,14,677730.0,209,155,364,-0.595,Negative ROI
+PROMO-00431,SKU-001,Kencana Cola 250ml Can,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Bundling Multipack,2024-01-20,2024-01-27,7,1042850.0,984,55,1039,-0.897,Negative ROI
+PROMO-00432,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Price-Off Discount,2023-07-19,2023-08-02,14,248222.0,195,10,205,-0.77,Negative ROI
+PROMO-00433,SKU-008,Teh Kencana Melati 350ml Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Buy 1 Get 1,2023-11-10,2023-11-17,7,199815.0,720,15,735,-0.869,Negative ROI
+PROMO-00434,SKU-004,Kencana Orange Fizz 250ml Can,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Buy 1 Get 1,2024-12-04,2025-01-03,30,744162.0,344,80,424,-0.79,Negative ROI
+PROMO-00435,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Buy 1 Get 1,2024-11-20,2024-12-04,14,874330.0,490,143,633,-0.711,Negative ROI
+PROMO-00436,SKU-007,Teh Kencana Original 1L Carton,RET-004,Toko Sumber Rejeki Jawa 4,Traditional Retail,Jawa,Buy 1 Get 1,2024-06-11,2024-07-02,21,367285.0,312,0,312,-1.0,Negative ROI
+PROMO-00437,SKU-007,Teh Kencana Original 1L Carton,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,In-Store Display,2024-06-21,2024-07-12,21,396849.0,392,44,436,-0.584,Negative ROI
+PROMO-00438,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,Bundling Multipack,2023-12-17,2024-01-16,30,1066813.0,733,118,851,-0.386,Negative ROI
+PROMO-00439,SKU-008,Teh Kencana Melati 350ml Bottle,RET-023,Warung Berkah Bali-Nusra 23,Traditional Retail,Bali-Nusra,Price-Off Discount,2024-12-16,2025-01-06,21,357955.0,300,30,330,-0.854,Negative ROI
+PROMO-00440,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-038,Superindo Prima Sulawesi 38,Modern Trade,Sulawesi,Buy 1 Get 1,2023-12-11,2024-01-10,30,1083415.0,1219,169,1388,-0.724,Negative ROI
+PROMO-00441,SKU-001,Kencana Cola 250ml Can,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Cashback Rebate,2023-08-05,2023-08-12,7,563768.0,258,73,331,-0.748,Negative ROI
+PROMO-00442,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-012,Carrefour Jaya Jawa 12,Modern Trade,Jawa,Cashback Rebate,2024-07-19,2024-08-18,30,414507.0,212,182,394,1.437,Breakeven/Positive
+PROMO-00443,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-027,FreshMart 24 Kalimantan 27,Small Format,Kalimantan,Buy 1 Get 1,2023-07-11,2023-07-25,14,702348.0,757,8,765,-0.937,Negative ROI
+PROMO-00444,SKU-007,Teh Kencana Original 1L Carton,RET-021,Toko Makmur Jaya Sumatera 21,Traditional Retail,Sumatera,Cashback Rebate,2023-08-16,2023-09-06,21,646863.0,587,0,587,-1.0,Negative ROI
+PROMO-00445,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-024,Carrefour Jaya Sulawesi 24,Modern Trade,Sulawesi,In-Store Display,2024-12-21,2025-01-20,30,404254.0,556,491,1047,5.741,Breakeven/Positive
+PROMO-00446,SKU-008,Teh Kencana Melati 350ml Bottle,RET-019,FreshMart 24 Jawa 19,Small Format,Jawa,Buy 1 Get 1,2024-12-12,2024-12-26,14,384127.0,316,79,395,-0.642,Negative ROI
+PROMO-00447,SKU-003,Kencana Cola 390ml Bottle,RET-010,Toko Makmur Jaya Kalimantan 10,Traditional Retail,Kalimantan,Volume Rebate Tier,2024-06-16,2024-06-30,14,1138046.0,326,77,403,-0.807,Negative ROI
+PROMO-00448,SKU-015,Teh Kencana Lemon 350ml Bottle,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Cashback Rebate,2024-09-02,2024-09-09,7,321127.0,325,29,354,-0.84,Negative ROI
+PROMO-00449,SKU-014,Kencana Cola Zero 1.5L Bottle,RET-032,Circle Mart Bali-Nusra 32,Small Format,Bali-Nusra,Price-Off Discount,2024-10-02,2024-10-09,7,220093.0,553,42,595,0.088,Breakeven/Positive
+PROMO-00450,SKU-007,Teh Kencana Original 1L Carton,RET-031,Lotte Mega Mart Sumatera 31,Modern Trade,Sumatera,Buy 1 Get 1,2024-09-08,2024-09-15,7,379591.0,473,0,473,-1.0,Negative ROI
+PROMO-00451,SKU-012,Kencana Energy Citrus 250ml Can,RET-018,Toko Sumber Rejeki Kalimantan 18,Traditional Retail,Kalimantan,Buy 1 Get 1,2023-01-07,2023-02-06,30,,586,90,676,-0.507,Negative ROI
+PROMO-00452,SKU-006,Teh Kencana Original 350ml Bottle,RET-030,Agen Sinar Harapan Sulawesi 30,Traditional Retail,Sulawesi,Price-Off Discount,2024-08-21,2024-09-20,30,502885.0,316,91,407,-0.701,Negative ROI
+PROMO-00453,SKU-011,Kencana Energy Boost 500ml Can,RET-005,Superindo Prima Sumatera 5,Modern Trade,Sumatera,In-Store Display,2023-01-01,2023-01-31,30,685441.0,400,69,469,-0.577,Negative ROI
+PROMO-00454,SKU-001,Kencana Cola 250ml Can,RET-034,Warung Berkah Sumatera 34,Traditional Retail,Sumatera,Price-Off Discount,2024-05-09,2024-05-30,21,305192.0,938,214,1152,0.367,Breakeven/Positive
+PROMO-00455,SKU-001,Kencana Cola 250ml Can,RET-026,Warung Berkah Jawa 26,Traditional Retail,Jawa,Cashback Rebate,2024-11-14,2024-11-28,14,293350.0,593,462,1055,2.071,Breakeven/Positive
+PROMO-00456,SKU-002,Kencana Cola 1.5L Bottle,RET-008,Carrefour Jaya Bali-Nusra 8,Modern Trade,Bali-Nusra,Price-Off Discount,2024-05-05,2024-05-19,14,338061.0,357,47,404,-0.228,Negative ROI
+PROMO-00457,SKU-004,Kencana Orange Fizz 250ml Can,RET-017,Toko Sumber Rejeki Jawa 17,Traditional Retail,Jawa,Cashback Rebate,2024-05-09,2024-05-30,21,351441.0,594,0,594,-1.0,Negative ROI
+PROMO-00458,SKU-005,Kencana Orange Fizz 1.5L Bottle,RET-036,Alfamart Cabang Sumatera 36,Small Format,Sumatera,In-Store Display,2023-03-12,2023-04-11,30,712237.0,501,84,585,-0.345,Negative ROI
+PROMO-00459,SKU-008,Teh Kencana Melati 350ml Bottle,RET-006,Warung Berkah Bali-Nusra 6,Traditional Retail,Bali-Nusra,Cashback Rebate,2023-08-08,2023-08-29,21,463778.0,444,124,568,-0.535,Negative ROI
+PROMO-00460,SKU-011,Kencana Energy Boost 500ml Can,RET-029,Alfamart Cabang Kalimantan 29,Small Format,Kalimantan,Price-Off Discount,2024-09-21,2024-09-28,7,211171.0,452,0,452,-1.0,Negative ROI

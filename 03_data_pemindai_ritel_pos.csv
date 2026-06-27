@@ -1,0 +1,1601 @@
+pos_id,week_start_date,region,sku_id,product_name,category,our_shelf_price,competitor_brand,competitor_price,market_share_pct,household_penetration_pct
+POS-000008,2023-01-02,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20651.0,AquaFresh Cola,20181.0,33.67,47.52
+POS-000026,2023-01-02,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6217.0,Goldenleaf Tea,6259.0,26.25,28.26
+POS-000034,2023-01-02,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15969.0,Sunrise Tea,16565.0,32.92,28.51
+POS-000046,2023-01-02,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6156.0,Sunrise Tea,5636.0,29.46,24.36
+POS-000001,2023-01-02,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7173.0,AquaFresh Cola,7314.0,25.29,37.24
+POS-000009,2023-01-02,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10188.0,Sunrise Tea,10976.0,19.04,25.53
+POS-000027,2023-01-02,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6712.0,Goldenleaf Tea,7204.0,22.84,50.56
+POS-000032,2023-01-02,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15295.0,Sunrise Tea,15357.0,29.66,41.34
+POS-000007,2023-01-02,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20757.0,AquaFresh Cola,22674.0,19.76,50.74
+POS-000018,2023-01-02,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5910.0,Sunrise Tea,5802.0,33.55,85.0
+POS-000024,2023-01-02,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6436.0,AquaFresh Cola,5635.0,38.14,46.08
+POS-000030,2023-01-02,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9272.0,PowerBlast Energy,8769.0,32.19,31.87
+POS-000033,2023-01-02,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14797.0,Goldenleaf Tea,14704.0,29.41,23.22
+POS-000045,2023-01-02,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6638.0,Tropic Fizz,6479.0,34.03,42.46
+POS-000015,2023-01-02,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7355.0,AquaFresh Cola,7198.0,33.97,29.54
+POS-000031,2023-01-02,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9183.0,AquaFresh Cola,9647.0,13.95,30.69
+POS-000013,2023-01-02,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7356.0,PowerBlast Energy,7537.0,27.42,59.73
+POS-000044,2023-01-02,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6341.0,PowerBlast Energy,5202.0,23.57,37.43
+POS-000059,2023-01-09,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6888.0,Tropic Fizz,6449.0,32.94,55.07
+POS-000068,2023-01-09,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13744.0,Tropic Fizz,12631.0,24.17,35.5
+POS-000070,2023-01-09,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6387.0,Sunrise Tea,5820.0,32.43,12.39
+POS-000074,2023-01-09,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6882.0,Goldenleaf Tea,7765.0,39.68,37.71
+POS-000089,2023-01-09,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19874.0,PowerBlast Energy,19017.0,35.37,64.74
+POS-000049,2023-01-09,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20432.0,PowerBlast Energy,20931.0,29.83,53.34
+POS-000052,2023-01-09,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10240.0,Tropic Fizz,20738.975490892946,17.32,53.19
+POS-000081,2023-01-09,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9525.0,Tropic Fizz,9539.0,20.14,29.13
+POS-000062,2023-01-09,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20686.0,PowerBlast Energy,19481.0,32.28,49.0
+POS-000085,2023-01-09,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7291.0,PowerBlast Energy,6983.0,34.14,30.47
+POS-000053,2023-01-09,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10631.0,Sunrise Tea,10217.0,30.24,58.4
+POS-000057,2023-01-09,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6884.0,Goldenleaf Tea,6378.0,14.2,23.37
+POS-000060,2023-01-09,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19041.0,PowerBlast Energy,20426.0,32.73,26.88
+POS-000064,2023-01-09,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6223.0,Tropic Fizz,5960.0,22.29,43.26
+POS-000066,2023-01-09,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13838.0,PowerBlast Energy,12330.0,31.85,55.07
+POS-000071,2023-01-09,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6623.0,Goldenleaf Tea,6857.0,22.53,63.08
+POS-000077,2023-01-09,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15038.0,AquaFresh Cola,15712.0,32.75,63.3
+POS-000096,2023-01-16,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,21108.0,Sunrise Tea,18488.0,23.15,45.28
+POS-000097,2023-01-16,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10434.0,Tropic Fizz,10810.0,39.07,44.68
+POS-000103,2023-01-16,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6163.0,AquaFresh Cola,6182.0,34.31,21.46
+POS-000094,2023-01-16,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6939.0,Sunrise Tea,7026.0,32.03,27.41
+POS-000100,2023-01-16,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18498.0,Goldenleaf Tea,16936.0,23.36,16.76
+POS-000104,2023-01-16,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6409.0,AquaFresh Cola,6283.0,35.68,41.81
+POS-000110,2023-01-16,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9146.0,Goldenleaf Tea,8561.0,11.39,52.8
+POS-000109,2023-01-16,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9432.0,Goldenleaf Tea,9601.0,29.11,50.16
+POS-000114,2023-01-16,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9934.0,PowerBlast Energy,9811.0,17.46,38.85
+POS-000121,2023-01-16,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20398.0,Goldenleaf Tea,19199.0,27.74,25.65
+POS-000125,2023-01-23,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6754.0,Sunrise Tea,6429.0,32.57,32.48
+POS-000152,2023-01-23,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9297.0,PowerBlast Energy,9165.0,28.21,21.29
+POS-000158,2023-01-23,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19344.0,Tropic Fizz,19011.0,23.63,39.71
+POS-000133,2023-01-23,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19758.0,Tropic Fizz,18830.0,26.34,39.98
+POS-000135,2023-01-23,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20878.0,Tropic Fizz,20419.0,24.59,21.16
+POS-000140,2023-01-23,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14044.0,PowerBlast Energy,14016.0,30.15,42.83
+POS-000142,2023-01-23,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6998.0,Tropic Fizz,6475.0,38.95,
+POS-000150,2023-01-23,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9662.0,AquaFresh Cola,20117.996256058697,40.01,36.22
+POS-000145,2023-01-23,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9301.0,Sunrise Tea,9082.0,26.51,61.25
+POS-000151,2023-01-23,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9432.0,Tropic Fizz,8489.0,27.22,47.75
+POS-000157,2023-01-23,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19538.0,PowerBlast Energy,17504.0,34.58,50.41
+POS-000123,2023-01-23,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7208.0,Tropic Fizz,13932.004505567,20.98,30.76
+POS-000153,2023-01-23,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7284.0,Goldenleaf Tea,6459.0,36.19,39.51
+POS-000156,2023-01-23,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19904.0,Tropic Fizz,19626.0,23.66,20.28
+POS-000177,2023-01-30,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5958.0,Tropic Fizz,5790.0,29.85,38.04
+POS-000179,2023-01-30,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13409.0,AquaFresh Cola,12859.0,33.15,43.89
+POS-000189,2023-01-30,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9299.0,Tropic Fizz,8518.0,33.56,36.08
+POS-000196,2023-01-30,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7315.0,Sunrise Tea,7277.0,34.5,24.02
+POS-000184,2023-01-30,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6649.0,Sunrise Tea,6118.0,29.91,25.7
+POS-000197,2023-01-30,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21194.0,PowerBlast Energy,21298.0,15.86,40.09
+POS-000176,2023-01-30,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5830.0,PowerBlast Energy,5386.0,25.68,35.68
+POS-000178,2023-01-30,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14365.0,PowerBlast Energy,13961.0,34.39,53.72
+POS-000195,2023-01-30,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7458.0,PowerBlast Energy,7238.0,17.81,59.26
+POS-000167,2023-01-30,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20555.0,Sunrise Tea,18726.0,22.33,29.93
+POS-000175,2023-01-30,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19971.0,Tropic Fizz,18612.0,37.26,21.61
+POS-000188,2023-01-30,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8908.0,Sunrise Tea,8888.0,27.84,
+POS-000199,2023-01-30,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19766.0,Tropic Fizz,17883.0,26.26,49.36
+POS-000163,2023-01-30,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6933.0,Goldenleaf Tea,6192.0,24.06,42.75
+POS-000171,2023-01-30,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6971.0,Tropic Fizz,7325.0,32.48,27.12
+POS-000174,2023-01-30,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20384.0,PowerBlast Energy,19316.0,18.75,35.52
+POS-000180,2023-01-30,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6039.0,Goldenleaf Tea,6407.0,30.94,49.08
+POS-000185,2023-01-30,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6357.0,Goldenleaf Tea,6185.0,19.1,25.61
+POS-000193,2023-01-30,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9282.0,Tropic Fizz,8856.0,21.58,37.26
+POS-000219,2023-02-06,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19874.0,Sunrise Tea,20398.0,25.32,26.8
+POS-000223,2023-02-06,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5924.0,Tropic Fizz,6086.0,27.42,38.98
+POS-000228,2023-02-06,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13352.0,AquaFresh Cola,12641.0,24.73,61.34
+POS-000239,2023-02-06,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9438.0,Tropic Fizz,9529.0,29.83,45.0
+POS-000247,2023-02-06,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6229.0,AquaFresh Cola,6148.0,24.39,35.04
+POS-000210,2023-02-06,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10456.0,Goldenleaf Tea,10791.0,23.57,45.99
+POS-000220,2023-02-06,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6111.0,Goldenleaf Tea,6002.0,24.81,33.26
+POS-000212,2023-02-06,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10042.0,PowerBlast Energy,10321.0,26.29,39.93
+POS-000204,2023-02-06,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7172.0,Tropic Fizz,7559.0,40.92,54.38
+POS-000222,2023-02-06,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5801.0,Goldenleaf Tea,5185.0,18.95,37.06
+POS-000227,2023-02-06,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13400.0,AquaFresh Cola,12244.0,17.96,55.17
+POS-000230,2023-02-06,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6110.0,Sunrise Tea,6336.0,38.76,36.8
+POS-000241,2023-02-06,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7562.0,Goldenleaf Tea,7682.0,20.91,58.18
+POS-000206,2023-02-06,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20112.0,Tropic Fizz,20907.0,25.56,30.34
+POS-000211,2023-02-06,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10132.0,AquaFresh Cola,9630.0,39.17,53.95
+POS-000215,2023-02-06,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7063.0,AquaFresh Cola,15059.287367408964,25.95,18.23
+POS-000218,2023-02-06,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20034.0,PowerBlast Energy,19075.0,24.5,41.29
+POS-000221,2023-02-06,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5862.0,AquaFresh Cola,5564.0,24.59,43.51
+POS-000240,2023-02-06,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6929.0,Tropic Fizz,6887.0,26.29,55.2
+POS-000259,2023-02-13,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6839.0,Tropic Fizz,7073.0,8.73,43.41
+POS-000248,2023-02-13,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7130.0,PowerBlast Energy,6867.0,21.51,65.26
+POS-000252,2023-02-13,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20262.0,Sunrise Tea,18481.0,22.28,68.28
+POS-000257,2023-02-13,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7242.0,Sunrise Tea,6135.0,36.94,34.94
+POS-000260,2023-02-13,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19192.0,PowerBlast Energy,16597.0,22.59,42.98
+POS-000264,2023-02-13,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6088.0,Tropic Fizz,5844.0,33.71,45.26
+POS-000280,2023-02-13,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15103.0,Goldenleaf Tea,12487.0,32.97,50.55
+POS-000284,2023-02-13,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9744.0,Tropic Fizz,9705.0,24.35,44.46
+POS-000290,2023-02-13,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19916.0,Goldenleaf Tea,19208.0,16.66,50.74
+POS-000255,2023-02-13,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10281.0,PowerBlast Energy,10769.0,22.27,44.56
+POS-000288,2023-02-13,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7153.0,Tropic Fizz,7155.0,11.99,46.53
+POS-000291,2023-02-13,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20622.0,Sunrise Tea,19173.0,29.94,56.23
+POS-000294,2023-02-13,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6337.0,Tropic Fizz,6244.0,29.46,38.96
+POS-000258,2023-02-13,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7252.0,Goldenleaf Tea,7357.0,34.18,23.46
+POS-000267,2023-02-13,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14080.0,PowerBlast Energy,13238.0,42.38,38.08
+POS-000271,2023-02-13,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6641.0,PowerBlast Energy,5958.0,22.36,54.27
+POS-000275,2023-02-13,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9067.0,Goldenleaf Tea,7911.0,18.47,39.56
+POS-000279,2023-02-13,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14971.0,PowerBlast Energy,13469.0,39.79,58.43
+POS-000289,2023-02-13,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20978.0,AquaFresh Cola,19073.0,18.45,55.36
+POS-000292,2023-02-13,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6399.0,Tropic Fizz,6663.0,32.19,36.0
+POS-000300,2023-02-20,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20431.0,AquaFresh Cola,20823.0,23.9,31.8
+POS-000309,2023-02-20,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19687.0,AquaFresh Cola,20401.0,14.99,32.74
+POS-000326,2023-02-20,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9728.0,Goldenleaf Tea,9956.0,29.57,31.9
+POS-000331,2023-02-20,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9169.0,AquaFresh Cola,8478.0,25.49,52.61
+POS-000306,2023-02-20,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19631.0,PowerBlast Energy,21421.0,9.26,54.1
+POS-000310,2023-02-20,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6492.0,PowerBlast Energy,6367.0,25.43,44.49
+POS-000315,2023-02-20,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6493.0,Tropic Fizz,6411.0,31.87,
+POS-000319,2023-02-20,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6766.0,AquaFresh Cola,6004.0,15.38,30.51
+POS-000323,2023-02-20,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9340.0,Goldenleaf Tea,8058.0,20.35,46.23
+POS-000296,2023-02-20,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7348.0,AquaFresh Cola,7081.0,22.72,33.37
+POS-000299,2023-02-20,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19814.0,PowerBlast Energy,18836.0,33.84,41.77
+POS-000316,2023-02-20,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6368.0,Goldenleaf Tea,6255.0,5.69,22.07
+POS-000325,2023-02-20,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9000.0,PowerBlast Energy,8742.0,22.15,42.82
+POS-000333,2023-02-20,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7296.0,PowerBlast Energy,6773.0,27.69,45.12
+POS-000297,2023-02-20,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7136.0,Sunrise Tea,7243.0,20.65,31.64
+POS-000322,2023-02-20,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6486.0,Tropic Fizz,14492.400400417418,17.46,52.52
+POS-000298,2023-02-20,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20439.0,Sunrise Tea,18657.0,30.92,40.79
+POS-000332,2023-02-20,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7434.0,Sunrise Tea,6971.0,43.87,38.48
+POS-000344,2023-02-27,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10256.0,Tropic Fizz,8466.0,27.11,19.67
+POS-000359,2023-02-27,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6870.0,AquaFresh Cola,5992.0,32.18,28.06
+POS-000369,2023-02-27,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6907.0,Tropic Fizz,5839.0,13.75,44.31
+POS-000347,2023-02-27,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19916.0,Tropic Fizz,19411.0,25.15,37.4
+POS-000354,2023-02-27,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13721.0,Sunrise Tea,11190.0,29.43,32.96
+POS-000367,2023-02-27,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7643.0,Goldenleaf Tea,7772.0,13.72,39.61
+POS-000343,2023-02-27,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10153.0,Goldenleaf Tea,10568.0,32.02,
+POS-000352,2023-02-27,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6302.0,Tropic Fizz,5564.0,28.79,36.96
+POS-000361,2023-02-27,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9260.0,AquaFresh Cola,8634.0,7.87,29.42
+POS-000372,2023-02-27,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20359.0,Tropic Fizz,19888.0,35.43,26.93
+POS-000377,2023-02-27,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6148.0,AquaFresh Cola,5862.0,31.3,47.48
+POS-000355,2023-02-27,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13426.0,Sunrise Tea,13311.0,31.16,58.55
+POS-000371,2023-02-27,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20495.0,Tropic Fizz,21304.0,4.95,56.21
+POS-000383,2023-03-06,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19576.0,Goldenleaf Tea,17999.0,15.46,44.47
+POS-000398,2023-03-06,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6125.0,AquaFresh Cola,6159.0,24.42,58.95
+POS-000379,2023-03-06,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7334.0,PowerBlast Energy,7377.0,35.78,30.13
+POS-000384,2023-03-06,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9967.0,PowerBlast Energy,9871.0,27.6,28.86
+POS-000387,2023-03-06,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6905.0,Goldenleaf Tea,14914.320089590516,25.56,43.0
+POS-000394,2023-03-06,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5976.0,PowerBlast Energy,5948.0,33.27,40.03
+POS-000423,2023-03-06,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6227.0,Sunrise Tea,6644.0,13.93,38.09
+POS-000403,2023-03-06,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6511.0,AquaFresh Cola,6053.0,24.96,58.03
+POS-000416,2023-03-06,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9615.0,PowerBlast Energy,9665.0,32.77,52.3
+POS-000412,2023-03-06,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15156.0,AquaFresh Cola,14525.0,41.46,46.33
+POS-000417,2023-03-06,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9397.0,Goldenleaf Tea,8251.0,3.0,66.59
+POS-000388,2023-03-06,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7108.0,Tropic Fizz,6877.0,29.57,38.14
+POS-000409,2023-03-06,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8904.0,PowerBlast Energy,8955.0,34.44,47.98
+POS-000411,2023-03-06,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15422.0,Tropic Fizz,15750.0,9.46,42.69
+POS-000415,2023-03-06,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9492.0,Goldenleaf Tea,9763.0,23.14,58.59
+POS-000419,2023-03-06,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7383.0,Sunrise Tea,6346.0,21.56,60.71
+POS-000424,2023-03-06,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6456.0,AquaFresh Cola,5544.0,41.16,33.29
+POS-000437,2023-03-13,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6739.0,Goldenleaf Tea,6555.0,27.48,32.0
+POS-000440,2023-03-13,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19292.0,Tropic Fizz,16876.0,23.21,49.56
+POS-000450,2023-03-13,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6207.0,Tropic Fizz,5780.0,21.19,27.34
+POS-000433,2023-03-13,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9892.0,PowerBlast Energy,9186.0,47.31,73.79
+POS-000444,2023-03-13,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13256.0,Sunrise Tea,13012.0,29.68,25.1
+POS-000451,2023-03-13,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6547.0,Sunrise Tea,6579.0,37.62,25.04
+POS-000464,2023-03-13,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6980.0,Tropic Fizz,6226.0,23.13,40.32
+POS-000431,2023-03-13,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20141.0,Sunrise Tea,20564.0,40.42,33.61
+POS-000443,2023-03-13,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5607.0,Sunrise Tea,5183.0,21.06,27.7
+POS-000462,2023-03-13,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8669.0,PowerBlast Energy,8704.0,33.52,47.25
+POS-000466,2023-03-13,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7407.0,Goldenleaf Tea,7273.0,38.77,43.13
+POS-000469,2023-03-13,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20290.0,Tropic Fizz,19177.0,19.58,48.07
+POS-000439,2023-03-13,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20827.0,Sunrise Tea,19618.0,25.33,56.63
+POS-000446,2023-03-13,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13220.0,Sunrise Tea,29015.092470826752,31.01,30.35
+POS-000427,2023-03-13,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7291.0,Goldenleaf Tea,6894.0,35.46,43.71
+POS-000430,2023-03-13,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20404.0,Goldenleaf Tea,18931.0,19.23,43.14
+POS-000434,2023-03-13,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9555.0,PowerBlast Energy,9087.0,29.56,53.7
+POS-000458,2023-03-13,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15038.0,AquaFresh Cola,14869.0,23.3,65.99
+POS-000472,2023-03-13,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6442.0,Goldenleaf Tea,5997.0,33.63,39.03
+POS-000486,2023-03-20,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19432.0,Tropic Fizz,17251.0,21.8,52.39
+POS-000491,2023-03-20,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13622.0,Tropic Fizz,13045.0,17.07,17.35
+POS-000506,2023-03-20,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9574.0,PowerBlast Energy,8617.0,34.25,45.09
+POS-000487,2023-03-20,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6233.0,PowerBlast Energy,5321.0,30.75,60.46
+POS-000492,2023-03-20,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6487.0,AquaFresh Cola,6330.0,23.28,37.03
+POS-000498,2023-03-20,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9305.0,Tropic Fizz,10318.0,18.67,
+POS-000501,2023-03-20,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15507.0,PowerBlast Energy,14146.0,38.44,56.93
+POS-000507,2023-03-20,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7345.0,AquaFresh Cola,7193.0,26.45,43.23
+POS-000512,2023-03-20,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19970.0,PowerBlast Energy,20378.0,26.46,48.18
+POS-000479,2023-03-20,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10359.0,PowerBlast Energy,9472.0,35.83,38.25
+POS-000495,2023-03-20,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6601.0,Tropic Fizz,6174.0,28.51,45.6
+POS-000502,2023-03-20,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15047.0,Sunrise Tea,15108.0,24.31,51.83
+POS-000509,2023-03-20,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7290.0,Sunrise Tea,7216.0,22.18,47.05
+POS-000480,2023-03-20,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10618.0,PowerBlast Energy,11379.0,22.53,50.56
+POS-000496,2023-03-20,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6257.0,Tropic Fizz,6231.0,13.08,41.27
+POS-000508,2023-03-20,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7161.0,PowerBlast Energy,6401.0,30.61,40.87
+POS-000550,2023-03-27,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7388.0,Goldenleaf Tea,6169.0,28.7,43.56
+POS-000536,2023-03-27,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6504.0,AquaFresh Cola,6256.0,20.43,40.69
+POS-000548,2023-03-27,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6993.0,Goldenleaf Tea,6869.0,36.91,31.52
+POS-000555,2023-03-27,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6332.0,Sunrise Tea,5742.0,27.38,20.34
+POS-000529,2023-03-27,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19952.0,AquaFresh Cola,18712.0,28.41,48.3
+POS-000535,2023-03-27,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13276.0,Tropic Fizz,13516.0,25.85,43.18
+POS-000539,2023-03-27,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6558.0,PowerBlast Energy,6327.0,6.91,55.89
+POS-000544,2023-03-27,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15396.0,Sunrise Tea,15416.0,29.52,50.52
+POS-000556,2023-03-27,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6704.0,Tropic Fizz,6174.0,17.4,53.91
+POS-000528,2023-03-27,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20051.0,PowerBlast Energy,19081.0,38.7,
+POS-000531,2023-03-27,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5961.0,Sunrise Tea,5934.0,18.6,22.98
+POS-000533,2023-03-27,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13221.0,AquaFresh Cola,12037.0,11.38,60.71
+POS-000545,2023-03-27,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9483.0,Sunrise Tea,9931.0,34.5,
+POS-000552,2023-03-27,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20474.0,Tropic Fizz,19693.0,29.66,52.72
+POS-000574,2023-04-03,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13791.0,Goldenleaf Tea,13999.0,27.32,28.81
+POS-000583,2023-04-03,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9501.0,Goldenleaf Tea,8827.0,24.13,45.99
+POS-000590,2023-04-03,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7313.0,Tropic Fizz,7889.0,27.76,63.82
+POS-000558,2023-04-03,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7001.0,Tropic Fizz,6519.0,14.07,49.42
+POS-000571,2023-04-03,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13949.0,PowerBlast Energy,14126.0,28.36,47.68
+POS-000577,2023-04-03,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6896.0,Goldenleaf Tea,7942.0,38.48,43.51
+POS-000595,2023-04-03,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6526.0,Goldenleaf Tea,6460.0,26.24,37.55
+POS-000565,2023-04-03,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10210.0,Tropic Fizz,9344.0,9.25,38.29
+POS-000579,2023-04-03,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6561.0,AquaFresh Cola,6036.0,30.0,35.95
+POS-000562,2023-04-03,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19340.0,Sunrise Tea,18463.0,29.68,53.46
+POS-000573,2023-04-03,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13875.0,Sunrise Tea,13614.0,32.56,48.8
+POS-000582,2023-04-03,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9291.0,Goldenleaf Tea,9768.0,35.09,56.0
+POS-000597,2023-04-03,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6467.0,Goldenleaf Tea,6067.0,19.99,21.71
+POS-000568,2023-04-03,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20393.0,PowerBlast Energy,19589.0,31.25,51.93
+POS-000569,2023-04-03,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5750.0,Sunrise Tea,6152.0,26.31,37.19
+POS-000585,2023-04-03,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15611.0,Sunrise Tea,15742.0,16.26,61.14
+POS-000587,2023-04-03,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9453.0,PowerBlast Energy,8953.0,34.39,62.23
+POS-000600,2023-04-10,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7075.0,PowerBlast Energy,6273.0,38.04,46.48
+POS-000603,2023-04-10,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10123.0,Goldenleaf Tea,8752.0,33.04,37.32
+POS-000605,2023-04-10,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7502.0,PowerBlast Energy,6383.0,27.06,49.54
+POS-000618,2023-04-10,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6691.0,Tropic Fizz,5619.0,25.0,35.08
+POS-000621,2023-04-10,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14852.0,Goldenleaf Tea,13347.0,24.64,48.91
+POS-000611,2023-04-10,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5946.0,Goldenleaf Tea,5341.0,32.86,40.03
+POS-000614,2023-04-10,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6648.0,PowerBlast Energy,6497.0,34.15,27.89
+POS-000612,2023-04-10,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6405.0,AquaFresh Cola,6693.0,19.72,51.75
+POS-000619,2023-04-10,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9140.0,Goldenleaf Tea,7927.0,28.3,46.34
+POS-000627,2023-04-10,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21009.0,Goldenleaf Tea,22696.0,34.23,46.37
+POS-000599,2023-04-10,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6950.0,PowerBlast Energy,6678.0,23.92,51.67
+POS-000613,2023-04-10,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6369.0,AquaFresh Cola,6298.0,4.71,58.25
+POS-000628,2023-04-10,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21013.0,Goldenleaf Tea,21172.0,19.38,55.98
+POS-000606,2023-04-10,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19622.0,Goldenleaf Tea,18757.0,14.98,43.54
+POS-000622,2023-04-10,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9641.0,Tropic Fizz,10720.0,27.08,49.48
+POS-000644,2023-04-17,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20023.0,Sunrise Tea,18876.0,16.13,33.33
+POS-000648,2023-04-17,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5941.0,Tropic Fizz,5736.0,26.51,34.59
+POS-000655,2023-04-17,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6745.0,Sunrise Tea,6011.0,22.42,46.57
+POS-000640,2023-04-17,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7140.0,Goldenleaf Tea,6930.0,30.39,43.31
+POS-000645,2023-04-17,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5982.0,AquaFresh Cola,6209.0,27.35,47.73
+POS-000649,2023-04-17,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13153.0,AquaFresh Cola,12440.0,23.56,50.41
+POS-000651,2023-04-17,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6108.0,Goldenleaf Tea,5186.0,32.09,55.83
+POS-000656,2023-04-17,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9192.0,AquaFresh Cola,8897.0,32.88,42.25
+POS-000666,2023-04-17,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6301.0,Sunrise Tea,6053.0,22.91,29.58
+POS-000632,2023-04-17,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7118.0,PowerBlast Energy,6962.0,13.63,53.71
+POS-000643,2023-04-17,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20217.0,Tropic Fizz,20225.0,37.94,54.0
+POS-000638,2023-04-17,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10747.0,PowerBlast Energy,10466.0,22.12,63.25
+POS-000658,2023-04-17,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9279.0,Sunrise Tea,8745.0,29.79,36.67
+POS-000641,2023-04-17,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6914.0,AquaFresh Cola,6626.0,31.1,22.0
+POS-000681,2023-04-24,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20323.0,Tropic Fizz,19768.0,25.68,43.83
+POS-000694,2023-04-24,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8904.0,Sunrise Tea,8755.0,38.86,50.54
+POS-000677,2023-04-24,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20684.0,PowerBlast Energy,21665.0,33.57,63.46
+POS-000684,2023-04-24,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13523.0,AquaFresh Cola,13608.0,35.67,60.84
+POS-000692,2023-04-24,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9226.0,Goldenleaf Tea,8521.0,33.42,42.47
+POS-000679,2023-04-24,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19980.0,AquaFresh Cola,19591.0,27.77,53.25
+POS-000691,2023-04-24,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14821.0,AquaFresh Cola,13168.0,20.63,43.53
+POS-000670,2023-04-24,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6952.0,AquaFresh Cola,6859.0,30.46,12.05
+POS-000671,2023-04-24,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20494.0,AquaFresh Cola,20932.0,16.0,48.85
+POS-000680,2023-04-24,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19717.0,Tropic Fizz,19854.0,17.48,66.03
+POS-000698,2023-04-24,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19908.0,AquaFresh Cola,17694.0,20.01,49.87
+POS-000701,2023-04-24,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6436.0,Tropic Fizz,5917.0,20.63,69.35
+POS-000669,2023-04-24,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6713.0,PowerBlast Energy,6720.0,42.55,39.76
+POS-000683,2023-04-24,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6079.0,PowerBlast Energy,5978.0,33.26,44.88
+POS-000706,2023-05-01,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7156.0,AquaFresh Cola,6896.0,22.5,45.9
+POS-000719,2023-05-01,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7096.0,Goldenleaf Tea,6845.0,45.66,31.52
+POS-000722,2023-05-01,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19043.0,Sunrise Tea,18137.0,37.12,46.83
+POS-000732,2023-05-01,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6612.0,Goldenleaf Tea,6703.0,29.25,37.41
+POS-000745,2023-05-01,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6223.0,Tropic Fizz,5899.0,33.23,38.98
+POS-000735,2023-05-01,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15102.0,PowerBlast Energy,14639.0,27.59,44.01
+POS-000737,2023-05-01,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9000.0,PowerBlast Energy,7739.0,32.44,40.25
+POS-000743,2023-05-01,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6459.0,PowerBlast Energy,6069.0,10.74,43.67
+POS-000713,2023-05-01,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10170.0,PowerBlast Energy,10104.0,36.5,42.84
+POS-000730,2023-05-01,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6213.0,PowerBlast Energy,6659.0,46.29,39.14
+POS-000734,2023-05-01,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9554.0,AquaFresh Cola,9243.0,21.64,44.04
+POS-000721,2023-05-01,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20572.0,Sunrise Tea,21426.0,10.17,45.91
+POS-000728,2023-05-01,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6193.0,PowerBlast Energy,5887.0,24.12,76.01
+POS-000756,2023-05-08,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5961.0,AquaFresh Cola,6099.0,23.24,31.42
+POS-000762,2023-05-08,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6126.0,Sunrise Tea,11978.19179108851,38.95,60.68
+POS-000752,2023-05-08,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20335.0,AquaFresh Cola,19091.0,23.68,50.4
+POS-000747,2023-05-08,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6719.0,Goldenleaf Tea,13196.349662906217,35.85,39.54
+POS-000757,2023-05-08,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13006.0,PowerBlast Energy,13779.0,20.2,35.48
+POS-000766,2023-05-08,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8887.0,Tropic Fizz,8551.0,25.92,54.89
+POS-000777,2023-05-08,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20107.0,AquaFresh Cola,19716.0,23.57,55.9
+POS-000749,2023-05-08,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19919.0,Sunrise Tea,18161.0,25.95,27.28
+POS-000753,2023-05-08,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20426.0,Sunrise Tea,16228.0,30.79,55.59
+POS-000760,2023-05-08,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5904.0,PowerBlast Energy,5345.0,23.08,60.51
+POS-000765,2023-05-08,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9223.0,Tropic Fizz,9361.0,38.77,9.29
+POS-000782,2023-05-15,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20713.0,Tropic Fizz,22837.0,28.38,31.16
+POS-000788,2023-05-15,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7227.0,Sunrise Tea,6949.0,32.92,53.92
+POS-000799,2023-05-15,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12956.0,AquaFresh Cola,11131.0,27.56,37.56
+POS-000806,2023-05-15,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6577.0,Sunrise Tea,7379.0,23.51,20.1
+POS-000811,2023-05-15,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9250.0,AquaFresh Cola,8142.0,33.4,35.97
+POS-000818,2023-05-15,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9665.0,PowerBlast Energy,9300.0,26.09,56.24
+POS-000819,2023-05-15,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7627.0,AquaFresh Cola,7111.0,25.86,65.26
+POS-000784,2023-05-15,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10170.0,Goldenleaf Tea,9458.0,33.84,40.84
+POS-000791,2023-05-15,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19468.0,PowerBlast Energy,17685.0,20.67,64.54
+POS-000813,2023-05-15,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15344.0,PowerBlast Energy,15940.0,11.67,25.68
+POS-000803,2023-05-15,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6516.0,AquaFresh Cola,5951.0,20.44,33.4
+POS-000810,2023-05-15,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9248.0,Tropic Fizz,9742.0,17.49,19.08
+POS-000786,2023-05-15,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6745.0,AquaFresh Cola,7082.0,31.64,49.69
+POS-000795,2023-05-15,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5814.0,PowerBlast Energy,5057.0,30.58,45.76
+POS-000801,2023-05-15,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6290.0,Sunrise Tea,6563.0,26.29,43.74
+POS-000804,2023-05-15,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6580.0,Sunrise Tea,5429.0,17.85,48.58
+POS-000808,2023-05-15,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9061.0,Tropic Fizz,9388.0,23.71,24.1
+POS-000812,2023-05-15,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15213.0,Goldenleaf Tea,14770.0,30.79,27.76
+POS-000817,2023-05-15,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9243.0,Tropic Fizz,8571.0,24.04,25.29
+POS-000830,2023-05-22,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19972.0,PowerBlast Energy,18737.0,11.64,47.74
+POS-000839,2023-05-22,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6239.0,Tropic Fizz,6749.0,22.7,51.69
+POS-000840,2023-05-22,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13816.0,Goldenleaf Tea,13299.0,14.09,16.53
+POS-000843,2023-05-22,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6224.0,AquaFresh Cola,6464.0,28.43,45.33
+POS-000857,2023-05-22,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7257.0,Goldenleaf Tea,6998.0,27.06,21.73
+POS-000865,2023-05-22,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6145.0,AquaFresh Cola,6277.0,27.98,41.49
+POS-000832,2023-05-22,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10154.0,Goldenleaf Tea,9323.0,20.53,43.28
+POS-000841,2023-05-22,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13027.0,Goldenleaf Tea,12606.0,15.21,34.54
+POS-000848,2023-05-22,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6708.0,AquaFresh Cola,6740.0,31.52,61.9
+POS-000858,2023-05-22,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7374.0,PowerBlast Energy,6321.0,26.84,36.66
+POS-000863,2023-05-22,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21441.0,Tropic Fizz,19863.0,23.18,65.68
+POS-000842,2023-05-22,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13246.0,Sunrise Tea,11794.0,30.33,48.73
+POS-000867,2023-05-22,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6117.0,AquaFresh Cola,5719.0,24.23,21.15
+POS-000837,2023-05-22,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6057.0,AquaFresh Cola,6184.0,26.05,22.57
+POS-000844,2023-05-22,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6231.0,Tropic Fizz,6298.0,26.58,61.86
+POS-000866,2023-05-22,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6370.0,PowerBlast Energy,5580.0,17.94,29.98
+POS-000894,2023-05-29,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9148.0,Tropic Fizz,8507.0,32.13,32.98
+POS-000898,2023-05-29,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,16009.0,AquaFresh Cola,15531.0,31.48,45.18
+POS-000908,2023-05-29,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6069.0,Tropic Fizz,5974.0,29.36,64.89
+POS-000880,2023-05-29,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5860.0,PowerBlast Energy,5907.0,29.52,49.28
+POS-000878,2023-05-29,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20543.0,Tropic Fizz,19726.0,34.18,36.17
+POS-000882,2023-05-29,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5938.0,Sunrise Tea,5771.0,43.69,28.3
+POS-000884,2023-05-29,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12933.0,PowerBlast Energy,13112.0,28.96,63.02
+POS-000890,2023-05-29,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6953.0,Goldenleaf Tea,7218.0,36.53,45.99
+POS-000906,2023-05-29,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6051.0,Goldenleaf Tea,6652.0,26.29,47.42
+POS-000872,2023-05-29,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10115.0,Goldenleaf Tea,10337.0,23.42,43.55
+POS-000875,2023-05-29,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6658.0,Tropic Fizz,6127.0,31.44,39.01
+POS-000904,2023-05-29,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7484.0,Goldenleaf Tea,7439.0,28.96,53.56
+POS-000868,2023-05-29,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6795.0,AquaFresh Cola,6690.0,26.48,53.57
+POS-000870,2023-05-29,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,18902.0,AquaFresh Cola,16984.0,34.43,22.48
+POS-000889,2023-05-29,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6985.0,Goldenleaf Tea,7011.0,25.05,37.96
+POS-000911,2023-06-05,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7283.0,Goldenleaf Tea,7380.0,36.22,47.74
+POS-000913,2023-06-05,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19745.0,PowerBlast Energy,18468.0,12.96,35.84
+POS-000928,2023-06-05,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6304.0,Goldenleaf Tea,6352.0,36.55,46.64
+POS-000938,2023-06-05,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8992.0,AquaFresh Cola,9549.0,41.87,43.8
+POS-000942,2023-06-05,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7265.0,PowerBlast Energy,7454.0,33.19,32.34
+POS-000949,2023-06-05,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6195.0,Goldenleaf Tea,6141.0,25.93,39.35
+POS-000909,2023-06-05,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7151.0,PowerBlast Energy,7286.0,26.29,41.82
+POS-000924,2023-06-05,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13169.0,AquaFresh Cola,12666.0,45.67,43.3
+POS-000933,2023-06-05,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15115.0,AquaFresh Cola,14794.0,24.59,43.61
+POS-000926,2023-06-05,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5976.0,AquaFresh Cola,5803.0,25.44,27.89
+POS-000930,2023-06-05,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6759.0,Goldenleaf Tea,6092.0,23.28,23.25
+POS-000922,2023-06-05,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5690.0,Goldenleaf Tea,5347.0,17.87,61.19
+POS-000927,2023-06-05,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6327.0,Tropic Fizz,5991.0,31.17,41.38
+POS-000941,2023-06-05,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7295.0,Tropic Fizz,7541.0,37.03,47.68
+POS-000912,2023-06-05,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20148.0,Tropic Fizz,18402.0,22.99,27.05
+POS-000916,2023-06-05,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7074.0,PowerBlast Energy,6503.0,20.51,14.46
+POS-000959,2023-06-12,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10138.0,PowerBlast Energy,9683.0,29.75,31.01
+POS-000965,2023-06-12,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20315.0,Sunrise Tea,21483.0,31.09,48.62
+POS-000979,2023-06-12,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8998.0,AquaFresh Cola,8401.0,35.44,51.28
+POS-000966,2023-06-12,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6116.0,Goldenleaf Tea,5958.0,27.42,55.75
+POS-000970,2023-06-12,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5900.0,Tropic Fizz,5527.0,24.23,35.42
+POS-000977,2023-06-12,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9139.0,Sunrise Tea,9011.0,31.23,18.95
+POS-000950,2023-06-12,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7040.0,AquaFresh Cola,6372.0,29.38,26.19
+POS-000953,2023-06-12,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19851.0,Goldenleaf Tea,20725.0,29.25,26.48
+POS-000961,2023-06-12,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7054.0,Tropic Fizz,5873.0,9.97,42.54
+POS-000980,2023-06-12,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7388.0,AquaFresh Cola,7147.0,39.57,48.7
+POS-000998,2023-06-19,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6885.0,Tropic Fizz,6782.0,22.02,37.92
+POS-001019,2023-06-19,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14485.0,PowerBlast Energy,29538.705623544134,22.08,31.66
+POS-001024,2023-06-19,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7100.0,Tropic Fizz,7340.0,38.66,32.33
+POS-001004,2023-06-19,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12944.0,Sunrise Tea,13535.0,35.61,51.01
+POS-001007,2023-06-19,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6316.0,Tropic Fizz,6357.0,24.58,43.85
+POS-001012,2023-06-19,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6458.0,AquaFresh Cola,6186.0,29.29,52.25
+POS-000991,2023-06-19,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20324.0,AquaFresh Cola,18995.0,34.99,44.75
+POS-001025,2023-06-19,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19949.0,Sunrise Tea,20798.0,19.79,40.03
+POS-001002,2023-06-19,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6244.0,Goldenleaf Tea,6150.0,29.97,33.17
+POS-001018,2023-06-19,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15295.0,Goldenleaf Tea,14265.0,27.01,22.19
+POS-001021,2023-06-19,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9042.0,Sunrise Tea,8244.0,34.45,44.73
+POS-001028,2023-06-19,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6200.0,Sunrise Tea,5679.0,21.69,55.18
+POS-000986,2023-06-19,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7035.0,PowerBlast Energy,7133.0,37.99,43.51
+POS-001000,2023-06-19,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19981.0,Sunrise Tea,17575.0,39.19,40.81
+POS-001023,2023-06-19,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7095.0,AquaFresh Cola,7135.0,25.36,57.06
+POS-001026,2023-06-19,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6410.0,PowerBlast Energy,6121.0,19.69,47.28
+POS-001035,2023-06-26,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19291.0,AquaFresh Cola,19708.0,31.74,45.56
+POS-001043,2023-06-26,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5631.0,AquaFresh Cola,4906.0,26.95,51.43
+POS-001030,2023-06-26,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6808.0,PowerBlast Energy,5956.0,45.12,21.26
+POS-001052,2023-06-26,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9606.0,PowerBlast Energy,9621.0,26.77,44.82
+POS-001057,2023-06-26,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9448.0,Goldenleaf Tea,8333.0,28.58,35.96
+POS-001062,2023-06-26,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7603.0,AquaFresh Cola,7168.0,23.55,51.93
+POS-001033,2023-06-26,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20487.0,PowerBlast Energy,20741.0,25.88,57.87
+POS-001042,2023-06-26,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5778.0,AquaFresh Cola,5559.0,20.27,43.03
+POS-001053,2023-06-26,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9235.0,Goldenleaf Tea,9452.0,24.24,49.97
+POS-001065,2023-06-26,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20185.0,PowerBlast Energy,18394.0,30.38,38.68
+POS-001069,2023-06-26,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6370.0,PowerBlast Energy,5775.0,27.72,25.87
+POS-001048,2023-06-26,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6269.0,Sunrise Tea,6309.0,15.34,51.75
+POS-001039,2023-06-26,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19518.0,AquaFresh Cola,18755.0,28.37,41.7
+POS-001045,2023-06-26,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13049.0,Tropic Fizz,12448.0,34.71,25.85
+POS-001056,2023-06-26,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15623.0,Tropic Fizz,15071.0,22.61,39.35
+POS-001058,2023-06-26,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9365.0,Sunrise Tea,9253.0,29.34,26.96
+POS-001097,2023-07-03,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6905.0,Sunrise Tea,6744.0,35.24,37.28
+POS-001106,2023-07-03,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9304.0,PowerBlast Energy,9074.0,18.95,48.6
+POS-001085,2023-07-03,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6114.0,Sunrise Tea,5807.0,23.56,55.76
+POS-001114,2023-07-03,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6161.0,AquaFresh Cola,5992.0,24.04,67.56
+POS-001075,2023-07-03,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19952.0,AquaFresh Cola,19403.0,30.86,38.9
+POS-001092,2023-07-03,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6310.0,Goldenleaf Tea,5443.0,8.3,28.5
+POS-001096,2023-07-03,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6604.0,PowerBlast Energy,13047.055003660353,18.29,69.61
+POS-001098,2023-07-03,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9154.0,AquaFresh Cola,9244.0,30.09,37.41
+POS-001105,2023-07-03,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9506.0,AquaFresh Cola,8314.0,48.75,20.22
+POS-001072,2023-07-03,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7108.0,Sunrise Tea,6338.0,35.37,39.94
+POS-001076,2023-07-03,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20519.0,PowerBlast Energy,17956.0,31.91,29.04
+POS-001079,2023-07-03,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10374.0,Tropic Fizz,9360.0,16.65,38.53
+POS-001081,2023-07-03,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7001.0,Tropic Fizz,6995.0,37.04,37.39
+POS-001109,2023-07-03,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7144.0,AquaFresh Cola,6943.0,41.37,39.79
+POS-001117,2023-07-03,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6176.0,Sunrise Tea,5840.0,27.72,26.82
+POS-001071,2023-07-03,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6761.0,Tropic Fizz,13648.561022071228,18.65,43.68
+POS-001074,2023-07-03,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20113.0,Goldenleaf Tea,22022.0,28.71,32.67
+POS-001089,2023-07-03,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13887.0,Sunrise Tea,12243.0,20.91,25.21
+POS-001095,2023-07-03,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6882.0,PowerBlast Energy,7328.0,34.01,51.78
+POS-001100,2023-07-03,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15246.0,Tropic Fizz,15040.0,31.01,
+POS-001107,2023-07-03,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7425.0,AquaFresh Cola,6087.0,15.6,52.18
+POS-001111,2023-07-03,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20866.0,Goldenleaf Tea,19755.0,28.35,62.35
+POS-001115,2023-07-03,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6408.0,AquaFresh Cola,5984.0,25.71,36.71
+POS-001139,2023-07-10,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6654.0,Tropic Fizz,6502.0,32.84,34.65
+POS-001150,2023-07-10,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6648.0,Tropic Fizz,6420.0,30.01,34.06
+POS-001118,2023-07-10,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6632.0,PowerBlast Energy,6173.0,48.43,39.55
+POS-001124,2023-07-10,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10666.0,Tropic Fizz,9567.0,31.68,48.45
+POS-001133,2023-07-10,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13566.0,PowerBlast Energy,28463.351338831166,28.13,31.51
+POS-001147,2023-07-10,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7513.0,AquaFresh Cola,7424.0,36.24,34.91
+POS-001129,2023-07-10,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7113.0,Tropic Fizz,7734.0,32.57,50.58
+POS-001131,2023-07-10,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19269.0,PowerBlast Energy,18092.0,22.5,40.55
+POS-001136,2023-07-10,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6105.0,AquaFresh Cola,5884.0,45.74,56.33
+POS-001153,2023-07-17,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6526.0,Goldenleaf Tea,6827.0,20.93,54.76
+POS-001165,2023-07-17,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6109.0,Tropic Fizz,6080.0,38.75,65.53
+POS-001176,2023-07-17,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8911.0,Sunrise Tea,8873.0,28.19,40.47
+POS-001181,2023-07-17,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15250.0,Tropic Fizz,14911.0,31.27,30.94
+POS-001186,2023-07-17,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9264.0,Goldenleaf Tea,9302.0,34.46,48.94
+POS-001159,2023-07-17,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19365.0,Tropic Fizz,17791.0,21.24,25.42
+POS-001163,2023-07-17,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5925.0,PowerBlast Energy,5034.0,25.79,25.77
+POS-001177,2023-07-17,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14734.0,Sunrise Tea,14397.0,22.51,53.42
+POS-001187,2023-07-17,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7257.0,PowerBlast Energy,6748.0,15.86,48.28
+POS-001189,2023-07-17,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20557.0,AquaFresh Cola,21088.0,9.65,48.42
+POS-001193,2023-07-17,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6395.0,Tropic Fizz,6616.0,33.76,38.86
+POS-001158,2023-07-17,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7008.0,Goldenleaf Tea,6217.0,17.42,39.54
+POS-001164,2023-07-17,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6318.0,AquaFresh Cola,6344.0,36.93,31.38
+POS-001171,2023-07-17,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,7290.0,Goldenleaf Tea,7664.0,35.38,51.81
+POS-001174,2023-07-17,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8817.0,Tropic Fizz,8838.0,41.21,38.22
+POS-001179,2023-07-17,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14809.0,Sunrise Tea,14566.0,41.7,22.8
+POS-001184,2023-07-17,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9066.0,Sunrise Tea,9313.0,34.01,34.72
+POS-001188,2023-07-17,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7456.0,PowerBlast Energy,6635.0,29.55,34.07
+POS-001162,2023-07-17,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19741.0,Tropic Fizz,19315.0,44.54,30.1
+POS-001172,2023-07-17,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6685.0,Sunrise Tea,6513.0,36.11,58.1
+POS-001175,2023-07-17,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9200.0,Sunrise Tea,9521.0,36.32,39.21
+POS-001160,2023-07-17,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18624.0,Goldenleaf Tea,15205.0,15.6,56.0
+POS-001190,2023-07-17,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20974.0,AquaFresh Cola,19620.0,23.51,23.54
+POS-001222,2023-07-24,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6689.0,Goldenleaf Tea,7054.0,26.27,36.58
+POS-001226,2023-07-24,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9163.0,Sunrise Tea,9706.0,35.63,64.51
+POS-001205,2023-07-24,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19301.0,Tropic Fizz,19509.0,20.94,46.69
+POS-001214,2023-07-24,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6369.0,AquaFresh Cola,5962.0,33.18,47.87
+POS-001227,2023-07-24,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15281.0,PowerBlast Energy,14515.0,14.69,60.56
+POS-001201,2023-07-24,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10006.0,Goldenleaf Tea,10653.0,32.59,45.6
+POS-001211,2023-07-24,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13390.0,AquaFresh Cola,12594.0,29.93,21.97
+POS-001208,2023-07-24,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20503.0,Goldenleaf Tea,17735.0,46.73,39.73
+POS-001212,2023-07-24,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13143.0,AquaFresh Cola,11733.0,12.95,45.05
+POS-001217,2023-07-24,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6491.0,PowerBlast Energy,6311.0,27.43,35.33
+POS-001221,2023-07-24,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6690.0,Tropic Fizz,7222.0,33.27,47.8
+POS-001229,2023-07-24,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14506.0,Sunrise Tea,12973.0,23.66,42.32
+POS-001232,2023-07-24,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9125.0,Tropic Fizz,8119.0,18.39,22.33
+POS-001236,2023-07-24,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7531.0,Sunrise Tea,6855.0,10.97,11.55
+POS-001238,2023-07-24,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19756.0,Tropic Fizz,19430.0,32.43,42.98
+POS-001223,2023-07-24,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9244.0,Goldenleaf Tea,8558.0,16.52,44.53
+POS-001234,2023-07-24,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7233.0,Tropic Fizz,7281.0,28.41,46.14
+POS-001256,2023-07-31,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20152.0,AquaFresh Cola,19136.0,34.44,51.42
+POS-001271,2023-07-31,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15369.0,Sunrise Tea,13921.0,22.88,41.03
+POS-001243,2023-07-31,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7075.0,PowerBlast Energy,7279.0,21.57,20.63
+POS-001254,2023-07-31,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19188.0,Tropic Fizz,19040.0,8.27,13.73
+POS-001258,2023-07-31,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5828.0,Tropic Fizz,5654.0,28.82,32.9
+POS-001262,2023-07-31,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12872.0,Goldenleaf Tea,12284.0,29.98,31.17
+POS-001264,2023-07-31,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6278.0,AquaFresh Cola,6263.0,19.97,35.52
+POS-001273,2023-07-31,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9278.0,Goldenleaf Tea,9150.0,18.83,39.84
+POS-001282,2023-07-31,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6345.0,AquaFresh Cola,6456.0,24.89,38.58
+POS-001259,2023-07-31,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6252.0,Sunrise Tea,5729.0,26.81,9.6
+POS-001265,2023-07-31,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6257.0,Goldenleaf Tea,12876.123437277405,35.66,34.34
+POS-001261,2023-07-31,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13858.0,Tropic Fizz,13898.0,17.17,55.94
+POS-001269,2023-07-31,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9611.0,Goldenleaf Tea,9158.0,30.21,46.23
+POS-001279,2023-07-31,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20859.0,Sunrise Tea,19198.0,43.07,42.24
+POS-001296,2023-08-07,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6964.0,Tropic Fizz,6698.0,39.4,49.04
+POS-001299,2023-08-07,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20044.0,Goldenleaf Tea,18310.0,36.75,43.1
+POS-001316,2023-08-07,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8936.0,PowerBlast Energy,8342.0,38.31,41.35
+POS-001321,2023-08-07,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9222.0,Tropic Fizz,8962.0,39.68,39.49
+POS-001293,2023-08-07,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7075.0,PowerBlast Energy,7674.0,24.01,50.98
+POS-001310,2023-08-07,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,7029.0,Sunrise Tea,7160.0,21.08,19.39
+POS-001322,2023-08-07,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7188.0,Sunrise Tea,14317.141452607057,30.51,31.01
+POS-001324,2023-08-07,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20604.0,Goldenleaf Tea,19522.0,17.88,38.29
+POS-001303,2023-08-07,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13337.0,Sunrise Tea,11405.0,25.67,55.32
+POS-001314,2023-08-07,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9404.0,Sunrise Tea,9607.0,22.11,53.75
+POS-001323,2023-08-07,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7310.0,Sunrise Tea,7387.0,48.12,44.39
+POS-001289,2023-08-07,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,18730.0,Tropic Fizz,18117.0,14.92,38.06
+POS-001290,2023-08-07,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9996.0,AquaFresh Cola,20979.145160114556,31.11,66.0
+POS-001294,2023-08-07,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6898.0,Tropic Fizz,6750.0,27.34,56.83
+POS-001300,2023-08-07,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5556.0,Goldenleaf Tea,5529.0,38.48,32.0
+POS-001327,2023-08-07,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6324.0,PowerBlast Energy,6264.0,43.78,30.11
+POS-001331,2023-08-14,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6875.0,Tropic Fizz,6842.0,37.35,44.39
+POS-001339,2023-08-14,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6042.0,Goldenleaf Tea,5639.0,11.64,49.87
+POS-001335,2023-08-14,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10498.0,PowerBlast Energy,9099.0,17.12,45.81
+POS-001341,2023-08-14,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13250.0,Tropic Fizz,12005.0,32.06,45.92
+POS-001345,2023-08-14,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6164.0,Goldenleaf Tea,5466.0,32.68,49.56
+POS-001346,2023-08-14,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6985.0,PowerBlast Energy,6830.0,30.5,34.69
+POS-001351,2023-08-14,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15451.0,PowerBlast Energy,13381.0,40.41,68.66
+POS-001357,2023-08-14,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7627.0,PowerBlast Energy,7339.0,29.96,51.01
+POS-001362,2023-08-14,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6398.0,Sunrise Tea,5456.0,26.16,44.52
+POS-001337,2023-08-14,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6826.0,Tropic Fizz,7131.0,21.49,64.6
+POS-001338,2023-08-14,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5717.0,PowerBlast Energy,5115.0,37.28,42.47
+POS-001352,2023-08-14,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9381.0,AquaFresh Cola,9493.0,38.02,45.79
+POS-001371,2023-08-21,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6984.0,Tropic Fizz,6672.0,29.23,36.24
+POS-001375,2023-08-21,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19701.0,Tropic Fizz,17799.0,27.38,51.84
+POS-001363,2023-08-21,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6800.0,Goldenleaf Tea,6182.0,33.53,45.35
+POS-001378,2023-08-21,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13107.0,Goldenleaf Tea,12723.0,15.92,38.06
+POS-001394,2023-08-21,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9107.0,Sunrise Tea,9114.0,31.7,57.8
+POS-001374,2023-08-21,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20888.0,Tropic Fizz,20613.0,36.85,44.18
+POS-001392,2023-08-21,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15205.0,AquaFresh Cola,15805.0,32.33,35.36
+POS-001393,2023-08-21,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14528.0,Tropic Fizz,14110.0,20.21,21.17
+POS-001398,2023-08-21,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7559.0,PowerBlast Energy,7676.0,30.77,56.17
+POS-001403,2023-08-21,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6447.0,PowerBlast Energy,6464.0,28.6,41.26
+POS-001367,2023-08-21,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9681.0,Tropic Fizz,9382.0,34.25,37.61
+POS-001379,2023-08-21,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13751.0,Goldenleaf Tea,13361.0,28.35,42.26
+POS-001396,2023-08-21,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7424.0,Goldenleaf Tea,7514.0,29.25,36.32
+POS-001399,2023-08-21,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19821.0,AquaFresh Cola,19048.0,42.35,50.82
+POS-001408,2023-08-28,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7200.0,Goldenleaf Tea,7222.0,17.87,43.66
+POS-001425,2023-08-28,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13240.0,Tropic Fizz,12718.0,26.31,26.03
+POS-001427,2023-08-28,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6281.0,Sunrise Tea,5829.0,19.73,40.24
+POS-001430,2023-08-28,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6922.0,PowerBlast Energy,6967.0,31.99,35.3
+POS-001438,2023-08-28,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9855.0,Tropic Fizz,10119.0,31.58,40.22
+POS-001449,2023-08-28,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6333.0,Sunrise Tea,5722.0,25.85,48.09
+POS-001405,2023-08-28,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7197.0,PowerBlast Energy,6463.0,20.68,46.89
+POS-001412,2023-08-28,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10394.0,Tropic Fizz,8890.0,28.2,37.38
+POS-001422,2023-08-28,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14153.0,Tropic Fizz,13563.0,15.21,33.13
+POS-001437,2023-08-28,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9382.0,AquaFresh Cola,8452.0,23.22,45.17
+POS-001439,2023-08-28,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7281.0,PowerBlast Energy,7283.0,22.1,34.51
+POS-001407,2023-08-28,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7048.0,PowerBlast Energy,6911.0,11.85,41.23
+POS-001413,2023-08-28,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10234.0,AquaFresh Cola,10232.0,33.36,8.47
+POS-001435,2023-08-28,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15916.0,PowerBlast Energy,15387.0,34.23,22.45
+POS-001445,2023-08-28,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20576.0,PowerBlast Energy,17477.0,22.0,42.54
+POS-001414,2023-08-28,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9960.0,Goldenleaf Tea,9959.0,37.44,49.08
+POS-001418,2023-08-28,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19054.0,Tropic Fizz,19580.0,23.99,38.59
+POS-001433,2023-08-28,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9085.0,Tropic Fizz,8906.0,45.13,54.11
+POS-001420,2023-08-28,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6018.0,Goldenleaf Tea,6238.0,37.46,70.46
+POS-001423,2023-08-28,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12788.0,Goldenleaf Tea,11579.0,26.11,36.76
+POS-001428,2023-08-28,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6277.0,Sunrise Tea,5615.0,29.57,40.34
+POS-001432,2023-08-28,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9330.0,Goldenleaf Tea,8905.0,23.17,14.11
+POS-001457,2023-09-04,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10137.0,Tropic Fizz,9666.0,31.21,53.22
+POS-001468,2023-09-04,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5831.0,Sunrise Tea,5676.0,34.99,34.01
+POS-001475,2023-09-04,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6783.0,Sunrise Tea,6251.0,27.74,62.71
+POS-001484,2023-09-04,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20392.0,PowerBlast Energy,21985.0,37.22,53.82
+POS-001455,2023-09-04,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20123.0,Tropic Fizz,19011.0,25.45,35.38
+POS-001458,2023-09-04,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6843.0,Tropic Fizz,7148.0,46.36,56.98
+POS-001469,2023-09-04,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13325.0,AquaFresh Cola,13302.0,36.73,30.29
+POS-001480,2023-09-04,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7554.0,PowerBlast Energy,7971.0,26.8,69.36
+POS-001452,2023-09-04,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6793.0,Sunrise Tea,6221.0,19.31,22.61
+POS-001477,2023-09-04,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14864.0,Tropic Fizz,14286.0,20.37,37.56
+POS-001456,2023-09-04,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,18969.0,Tropic Fizz,16568.0,36.43,64.96
+POS-001462,2023-09-04,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19931.0,Goldenleaf Tea,19706.0,28.85,
+POS-001478,2023-09-04,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14782.0,Goldenleaf Tea,13534.0,23.29,38.69
+POS-001481,2023-09-04,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7187.0,Sunrise Tea,7265.0,41.06,35.11
+POS-001483,2023-09-04,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20684.0,AquaFresh Cola,21207.0,34.42,28.48
+POS-001451,2023-09-04,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7159.0,AquaFresh Cola,6120.0,26.49,30.34
+POS-001498,2023-09-11,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19459.0,Tropic Fizz,18770.0,23.64,53.36
+POS-001492,2023-09-11,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10062.0,Sunrise Tea,9287.0,31.72,36.0
+POS-001499,2023-09-11,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6050.0,AquaFresh Cola,6553.0,24.24,73.22
+POS-001513,2023-09-11,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14911.0,Goldenleaf Tea,14967.0,23.34,45.27
+POS-001516,2023-09-11,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9369.0,Goldenleaf Tea,8786.0,10.37,34.82
+POS-001503,2023-09-11,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13971.0,Sunrise Tea,14929.0,40.51,50.39
+POS-001511,2023-09-11,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9040.0,Tropic Fizz,8406.0,28.51,54.25
+POS-001514,2023-09-11,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15144.0,Goldenleaf Tea,14009.0,24.23,53.8
+POS-001523,2023-09-11,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21381.0,Tropic Fizz,21092.0,27.33,47.29
+POS-001488,2023-09-11,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7096.0,Goldenleaf Tea,7762.0,18.76,20.01
+POS-001504,2023-09-11,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12981.0,AquaFresh Cola,12231.0,18.61,28.16
+POS-001489,2023-09-11,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19793.0,Goldenleaf Tea,19193.0,23.14,56.17
+POS-001500,2023-09-11,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5751.0,Sunrise Tea,5244.0,7.94,44.04
+POS-001502,2023-09-11,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12909.0,Sunrise Tea,12630.0,39.17,55.98
+POS-001506,2023-09-11,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6195.0,Goldenleaf Tea,6167.0,40.63,16.62
+POS-001508,2023-09-11,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6772.0,AquaFresh Cola,6753.0,12.28,54.97
+POS-001510,2023-09-11,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9256.0,AquaFresh Cola,8221.0,30.64,24.51
+POS-001534,2023-09-18,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7020.0,AquaFresh Cola,6118.0,35.52,42.6
+POS-001539,2023-09-18,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6913.0,Sunrise Tea,6680.0,18.51,41.53
+POS-001553,2023-09-18,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6907.0,Goldenleaf Tea,7137.0,21.37,40.38
+POS-001559,2023-09-18,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9597.0,AquaFresh Cola,9624.0,22.37,42.39
+POS-001535,2023-09-18,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19398.0,Goldenleaf Tea,17898.0,22.66,49.96
+POS-001537,2023-09-18,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10231.0,Goldenleaf Tea,10120.0,40.11,59.88
+POS-001540,2023-09-18,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20493.0,Tropic Fizz,21157.0,22.92,40.01
+POS-001546,2023-09-18,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12997.0,AquaFresh Cola,13551.0,44.81,45.47
+POS-001567,2023-09-18,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6728.0,AquaFresh Cola,6374.0,23.47,52.06
+POS-001538,2023-09-18,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9803.0,Goldenleaf Tea,8475.0,28.36,40.99
+POS-001544,2023-09-18,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5950.0,AquaFresh Cola,5914.0,20.49,59.48
+POS-001551,2023-09-18,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6718.0,Sunrise Tea,6582.0,41.1,39.27
+POS-001555,2023-09-18,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,16192.0,PowerBlast Energy,15777.0,31.0,30.72
+POS-001557,2023-09-18,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8997.0,PowerBlast Energy,8333.0,38.09,50.07
+POS-001565,2023-09-18,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21095.0,Sunrise Tea,23051.0,28.53,38.93
+POS-001533,2023-09-18,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7023.0,Tropic Fizz,7169.0,38.02,70.62
+POS-001552,2023-09-18,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6831.0,PowerBlast Energy,7108.0,22.16,50.44
+POS-001558,2023-09-18,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9445.0,Sunrise Tea,9855.0,34.64,53.19
+POS-001566,2023-09-18,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20753.0,AquaFresh Cola,21291.0,35.58,43.34
+POS-001564,2023-09-18,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20704.0,PowerBlast Energy,18608.0,35.56,58.33
+POS-001579,2023-09-25,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7270.0,Tropic Fizz,6913.0,24.1,44.6
+POS-001589,2023-09-25,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12659.0,PowerBlast Energy,11886.0,34.29,49.36
+POS-001599,2023-09-25,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14946.0,Tropic Fizz,14942.0,30.02,54.93
+POS-001610,2023-09-25,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6545.0,PowerBlast Energy,5904.0,39.53,19.14
+POS-001590,2023-09-25,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6498.0,Tropic Fizz,6725.0,28.69,13.41
+POS-001593,2023-09-25,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6630.0,AquaFresh Cola,6433.0,15.72,56.4
+POS-001570,2023-09-25,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7141.0,Goldenleaf Tea,6214.0,16.33,52.1
+POS-001573,2023-09-25,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19350.0,AquaFresh Cola,17811.0,16.17,62.74
+POS-001583,2023-09-25,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20814.0,AquaFresh Cola,20255.0,36.49,32.61
+POS-001594,2023-09-25,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6647.0,AquaFresh Cola,6152.0,17.75,29.51
+POS-001601,2023-09-25,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9453.0,PowerBlast Energy,8453.0,31.3,
+POS-001607,2023-09-25,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20881.0,Tropic Fizz,22373.0,33.57,46.26
+POS-001581,2023-09-25,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19314.0,PowerBlast Energy,17529.0,29.7,32.36
+POS-001587,2023-09-25,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14092.0,PowerBlast Energy,14434.0,38.11,41.76
+POS-001591,2023-09-25,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6495.0,AquaFresh Cola,5886.0,33.15,43.26
+POS-001603,2023-09-25,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7407.0,PowerBlast Energy,7206.0,29.18,43.03
+POS-001627,2023-10-02,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13768.0,Tropic Fizz,12736.0,26.46,36.26
+POS-001628,2023-10-02,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6324.0,PowerBlast Energy,6184.0,27.05,37.27
+POS-001611,2023-10-02,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7306.0,Tropic Fizz,8302.0,27.12,43.34
+POS-001633,2023-10-02,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9321.0,Tropic Fizz,8855.0,36.11,35.26
+POS-001635,2023-10-02,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15168.0,Tropic Fizz,14989.0,25.05,41.74
+POS-001613,2023-10-02,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19480.0,Tropic Fizz,17354.0,23.43,41.24
+POS-001616,2023-10-02,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10321.0,Sunrise Tea,9505.0,10.07,36.96
+POS-001621,2023-10-02,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19521.0,Goldenleaf Tea,18547.0,12.52,29.04
+POS-001617,2023-10-02,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10431.0,AquaFresh Cola,10108.0,17.52,50.77
+POS-001619,2023-10-02,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7114.0,AquaFresh Cola,6078.0,30.18,39.61
+POS-001624,2023-10-02,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6107.0,Tropic Fizz,6049.0,41.91,34.32
+POS-001642,2023-10-02,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20013.0,Goldenleaf Tea,18825.0,31.91,45.01
+POS-001644,2023-10-02,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6298.0,Goldenleaf Tea,5716.0,27.09,41.09
+POS-001612,2023-10-02,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7055.0,Tropic Fizz,6303.0,33.98,44.52
+POS-001622,2023-10-02,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6014.0,Tropic Fizz,5975.0,39.33,45.84
+POS-001643,2023-10-02,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6433.0,Goldenleaf Tea,6241.0,16.68,24.81
+POS-001651,2023-10-09,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19608.0,Tropic Fizz,18166.0,34.39,58.46
+POS-001648,2023-10-09,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19337.0,Goldenleaf Tea,17402.0,22.69,34.29
+POS-001660,2023-10-09,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5967.0,AquaFresh Cola,5760.0,22.63,23.79
+POS-001663,2023-10-09,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14251.0,Tropic Fizz,11917.0,25.17,35.71
+POS-001666,2023-10-09,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6102.0,AquaFresh Cola,6163.0,21.87,52.14
+POS-001654,2023-10-09,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10276.0,PowerBlast Energy,10698.0,8.76,37.83
+POS-001673,2023-10-09,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9245.0,Goldenleaf Tea,8462.0,34.68,43.62
+POS-001671,2023-10-09,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6630.0,PowerBlast Energy,6097.0,18.48,39.1
+POS-001676,2023-10-09,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15491.0,Tropic Fizz,14311.0,36.96,45.6
+POS-001685,2023-10-09,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19769.0,Tropic Fizz,17685.0,26.78,55.89
+POS-001653,2023-10-09,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10108.0,Tropic Fizz,9826.0,20.71,37.53
+POS-001658,2023-10-09,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18966.0,Goldenleaf Tea,17083.0,28.32,44.16
+POS-001667,2023-10-09,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6405.0,Tropic Fizz,5996.0,30.21,41.27
+POS-001695,2023-10-16,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19881.0,Goldenleaf Tea,20562.0,30.83,38.45
+POS-001704,2023-10-16,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7039.0,Sunrise Tea,7172.0,29.31,27.59
+POS-001719,2023-10-16,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9206.0,AquaFresh Cola,9171.0,25.42,32.8
+POS-001730,2023-10-16,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6555.0,Sunrise Tea,6617.0,29.65,62.13
+POS-001692,2023-10-16,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20048.0,Tropic Fizz,17894.0,32.61,37.76
+POS-001715,2023-10-16,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6591.0,Tropic Fizz,6798.0,32.2,42.41
+POS-001718,2023-10-16,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9434.0,AquaFresh Cola,9716.0,13.37,30.36
+POS-001724,2023-10-16,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7269.0,PowerBlast Energy,7386.0,25.17,18.81
+POS-001698,2023-10-16,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10361.0,AquaFresh Cola,10175.0,14.88,26.7
+POS-001703,2023-10-16,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7072.0,Goldenleaf Tea,7378.0,39.17,26.05
+POS-001729,2023-10-16,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20809.0,AquaFresh Cola,19821.0,19.96,32.44
+POS-001737,2023-10-23,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10265.0,Sunrise Tea,8603.0,33.75,48.05
+POS-001731,2023-10-23,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7127.0,Tropic Fizz,7312.0,23.09,49.38
+POS-001733,2023-10-23,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19264.0,Tropic Fizz,18309.0,7.94,46.8
+POS-001740,2023-10-23,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20015.0,Tropic Fizz,17182.0,22.55,56.26
+POS-001744,2023-10-23,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5845.0,PowerBlast Energy,5482.0,34.08,43.92
+POS-001748,2023-10-23,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12696.0,Goldenleaf Tea,12129.0,21.11,31.48
+POS-001752,2023-10-23,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6162.0,Goldenleaf Tea,6135.0,36.18,34.17
+POS-001739,2023-10-23,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7525.0,AquaFresh Cola,6919.0,23.71,
+POS-001742,2023-10-23,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19857.0,Tropic Fizz,20258.0,45.66,52.37
+POS-001746,2023-10-23,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6147.0,Tropic Fizz,6172.0,31.55,39.82
+POS-001750,2023-10-23,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14058.0,Tropic Fizz,15003.0,36.57,46.02
+POS-001761,2023-10-23,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9477.0,Goldenleaf Tea,8618.0,20.26,39.97
+POS-001741,2023-10-23,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20422.0,Sunrise Tea,19800.0,28.85,43.24
+POS-001745,2023-10-23,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5837.0,AquaFresh Cola,6039.0,19.24,38.51
+POS-001753,2023-10-23,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5990.0,Goldenleaf Tea,6170.0,32.51,42.07
+POS-001770,2023-10-23,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6647.0,Goldenleaf Tea,6856.0,13.02,47.42
+POS-001809,2023-10-30,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19157.0,Tropic Fizz,16154.0,25.48,35.02
+POS-001814,2023-10-30,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6348.0,Goldenleaf Tea,6112.0,31.61,21.87
+POS-001778,2023-10-30,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7139.0,PowerBlast Energy,7202.0,28.57,68.55
+POS-001780,2023-10-30,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19406.0,PowerBlast Energy,18519.0,42.02,29.12
+POS-001790,2023-10-30,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6815.0,PowerBlast Energy,6461.0,22.28,24.54
+POS-001794,2023-10-30,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8889.0,Sunrise Tea,8826.0,33.7,27.05
+POS-001808,2023-10-30,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21010.0,Goldenleaf Tea,20552.0,33.09,35.29
+POS-001779,2023-10-30,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6545.0,Tropic Fizz,6976.0,37.82,38.64
+POS-001784,2023-10-30,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5846.0,Sunrise Tea,5725.0,24.69,47.94
+POS-001789,2023-10-30,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6036.0,Goldenleaf Tea,5830.0,27.14,32.46
+POS-001813,2023-10-30,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6413.0,AquaFresh Cola,6696.0,25.6,31.12
+POS-001771,2023-10-30,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6943.0,Goldenleaf Tea,6973.0,35.98,35.6
+POS-001776,2023-10-30,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10176.0,Goldenleaf Tea,10052.0,27.38,42.53
+POS-001781,2023-10-30,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19854.0,PowerBlast Energy,21067.0,33.59,65.86
+POS-001801,2023-10-30,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9881.0,Goldenleaf Tea,9931.0,25.06,48.05
+POS-001804,2023-10-30,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7395.0,PowerBlast Energy,7242.0,21.86,62.16
+POS-001819,2023-11-06,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19572.0,AquaFresh Cola,18465.0,28.34,29.82
+POS-001821,2023-11-06,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10156.0,Sunrise Tea,10634.0,21.03,31.51
+POS-001833,2023-11-06,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6830.0,Tropic Fizz,6657.0,27.04,38.4
+POS-001841,2023-11-06,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14776.0,Goldenleaf Tea,14415.0,21.41,45.69
+POS-001831,2023-11-06,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6720.0,AquaFresh Cola,6478.0,40.41,18.52
+POS-001834,2023-11-06,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8990.0,AquaFresh Cola,8859.0,25.01,51.16
+POS-001838,2023-11-06,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15248.0,Goldenleaf Tea,14826.0,26.61,35.34
+POS-001845,2023-11-06,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7466.0,Tropic Fizz,7127.0,39.26,47.49
+POS-001815,2023-11-06,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7098.0,AquaFresh Cola,6639.0,27.07,42.91
+POS-001823,2023-11-06,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20399.0,Sunrise Tea,20650.0,31.25,36.95
+POS-001840,2023-11-06,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15566.0,Sunrise Tea,14659.0,31.56,39.14
+POS-001830,2023-11-06,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6177.0,Goldenleaf Tea,6321.0,27.97,67.21
+POS-001836,2023-11-06,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9246.0,Goldenleaf Tea,7476.0,13.89,49.1
+POS-001832,2023-11-06,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6569.0,PowerBlast Energy,6722.0,28.02,29.78
+POS-001843,2023-11-06,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9473.0,AquaFresh Cola,8756.0,29.23,36.8
+POS-001860,2023-11-13,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10451.0,Sunrise Tea,9722.0,31.85,51.86
+POS-001883,2023-11-13,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9312.0,Sunrise Tea,8788.0,30.3,48.13
+POS-001861,2023-11-13,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7146.0,Sunrise Tea,7385.0,27.86,43.72
+POS-001865,2023-11-13,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20091.0,AquaFresh Cola,19700.0,20.41,35.21
+POS-001878,2023-11-13,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9498.0,Goldenleaf Tea,8980.0,38.91,42.56
+POS-001863,2023-11-13,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6835.0,Tropic Fizz,6227.0,35.14,46.96
+POS-001873,2023-11-13,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13460.0,PowerBlast Energy,13637.0,35.07,47.36
+POS-001870,2023-11-13,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5920.0,Tropic Fizz,5863.0,26.97,29.21
+POS-001875,2023-11-13,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6229.0,PowerBlast Energy,6673.0,31.18,39.98
+POS-001877,2023-11-13,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6905.0,Sunrise Tea,6507.0,25.35,58.95
+POS-001881,2023-11-13,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15386.0,PowerBlast Energy,14776.0,28.92,54.62
+POS-001892,2023-11-13,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6432.0,Goldenleaf Tea,5758.0,38.74,72.34
+POS-001862,2023-11-13,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7054.0,PowerBlast Energy,6581.0,29.06,62.91
+POS-001874,2023-11-13,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6192.0,Goldenleaf Tea,6040.0,18.32,26.35
+POS-001879,2023-11-13,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9028.0,PowerBlast Energy,7965.0,26.75,64.97
+POS-001898,2023-11-20,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20213.0,Sunrise Tea,18035.0,19.71,51.98
+POS-001903,2023-11-20,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6689.0,Sunrise Tea,6967.0,20.87,46.36
+POS-001906,2023-11-20,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20476.0,Goldenleaf Tea,20867.0,36.63,28.6
+POS-001910,2023-11-20,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5846.0,Sunrise Tea,5587.0,33.08,26.91
+POS-001913,2023-11-20,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13809.0,PowerBlast Energy,13166.0,32.67,62.87
+POS-001922,2023-11-20,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9323.0,AquaFresh Cola,8325.0,22.35,47.17
+POS-001930,2023-11-20,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6079.0,PowerBlast Energy,5971.0,32.47,41.47
+POS-001916,2023-11-20,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6415.0,Sunrise Tea,6208.0,29.99,48.92
+POS-001927,2023-11-20,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21184.0,Goldenleaf Tea,20347.0,26.59,30.08
+POS-001908,2023-11-20,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5703.0,AquaFresh Cola,5482.0,24.8,30.53
+POS-001919,2023-11-20,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9120.0,Tropic Fizz,8489.0,16.35,42.38
+POS-001899,2023-11-20,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10293.0,Sunrise Tea,9920.0,21.77,46.66
+POS-001920,2023-11-20,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9013.0,Goldenleaf Tea,8581.0,46.25,40.61
+POS-001895,2023-11-20,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20048.0,AquaFresh Cola,18198.0,27.19,29.83
+POS-001911,2023-11-20,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12834.0,Sunrise Tea,12039.0,6.24,31.49
+POS-001924,2023-11-20,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7119.0,Tropic Fizz,6931.0,24.25,45.19
+POS-001946,2023-11-27,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6244.0,Sunrise Tea,5276.0,23.73,55.88
+POS-001949,2023-11-27,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13843.0,AquaFresh Cola,14276.0,28.25,46.58
+POS-001955,2023-11-27,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6816.0,AquaFresh Cola,6334.0,34.9,56.43
+POS-001937,2023-11-27,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9763.0,AquaFresh Cola,9958.0,36.39,54.08
+POS-001965,2023-11-27,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9466.0,AquaFresh Cola,10244.0,33.24,24.4
+POS-001938,2023-11-27,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10253.0,Goldenleaf Tea,9803.0,23.5,23.73
+POS-001942,2023-11-27,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7000.0,Tropic Fizz,6444.0,16.19,29.83
+POS-001951,2023-11-27,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6162.0,Sunrise Tea,5513.0,19.9,55.09
+POS-001962,2023-11-27,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15577.0,Tropic Fizz,15546.0,37.59,40.16
+POS-001966,2023-11-27,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9298.0,Tropic Fizz,9746.0,31.75,57.42
+POS-001939,2023-11-27,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10449.0,PowerBlast Energy,11315.0,41.58,30.12
+POS-001958,2023-11-27,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9520.0,Tropic Fizz,9341.0,41.8,41.05
+POS-001941,2023-11-27,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6941.0,Goldenleaf Tea,6578.0,35.35,33.01
+POS-001974,2023-12-04,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6995.0,Goldenleaf Tea,6593.0,32.42,30.88
+POS-001993,2023-12-04,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6271.0,AquaFresh Cola,6318.0,40.32,38.29
+POS-002005,2023-12-04,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8927.0,Tropic Fizz,9489.0,24.69,43.13
+POS-001973,2023-12-04,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6811.0,PowerBlast Energy,6349.0,31.82,43.17
+POS-001980,2023-12-04,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10298.0,Tropic Fizz,10610.0,30.51,35.61
+POS-001989,2023-12-04,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6066.0,AquaFresh Cola,6086.0,40.62,36.02
+POS-001992,2023-12-04,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6041.0,Goldenleaf Tea,6475.0,24.17,73.14
+POS-001972,2023-12-04,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6974.0,Sunrise Tea,6207.0,16.57,40.25
+POS-001984,2023-12-04,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19553.0,PowerBlast Energy,18826.0,28.38,29.65
+POS-002019,2023-12-11,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20313.0,Goldenleaf Tea,17673.0,32.19,78.32
+POS-002026,2023-12-11,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13840.0,Goldenleaf Tea,14957.0,43.64,27.65
+POS-002032,2023-12-11,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6677.0,Sunrise Tea,6374.0,22.94,36.53
+POS-002046,2023-12-11,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7271.0,Goldenleaf Tea,7119.0,14.96,45.62
+POS-002016,2023-12-11,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19360.0,PowerBlast Energy,19522.0,21.22,24.5
+POS-002023,2023-12-11,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13947.0,AquaFresh Cola,12546.0,22.83,27.14
+POS-002029,2023-12-11,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6610.0,Goldenleaf Tea,6679.0,29.55,39.76
+POS-002038,2023-12-11,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9864.0,Sunrise Tea,8879.0,39.95,39.78
+POS-002043,2023-12-11,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7127.0,Sunrise Tea,7433.0,32.01,45.62
+POS-002024,2023-12-11,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13204.0,AquaFresh Cola,11651.0,15.84,55.3
+POS-002030,2023-12-11,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6623.0,AquaFresh Cola,6868.0,28.84,26.71
+POS-002025,2023-12-11,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13673.0,Goldenleaf Tea,13623.0,10.51,59.32
+POS-002035,2023-12-11,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9003.0,Tropic Fizz,7984.0,30.09,22.44
+POS-002045,2023-12-11,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7373.0,Sunrise Tea,7193.0,21.08,31.98
+POS-002017,2023-12-11,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20365.0,PowerBlast Energy,18671.0,35.59,44.2
+POS-002020,2023-12-11,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5846.0,Goldenleaf Tea,5513.0,40.51,49.63
+POS-002058,2023-12-18,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6915.0,Tropic Fizz,6579.0,16.57,28.21
+POS-002070,2023-12-18,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19766.0,Tropic Fizz,21490.0,32.8,42.57
+POS-002091,2023-12-18,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7338.0,Tropic Fizz,6715.0,40.28,66.89
+POS-002100,2023-12-18,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6066.0,Goldenleaf Tea,5301.0,34.72,44.48
+POS-002054,2023-12-18,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7372.0,PowerBlast Energy,7757.0,12.78,61.12
+POS-002067,2023-12-18,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6868.0,Sunrise Tea,6499.0,28.24,41.37
+POS-002087,2023-12-18,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9080.0,PowerBlast Energy,9030.0,10.95,
+POS-002074,2023-12-18,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12827.0,Goldenleaf Tea,13170.0,23.11,47.84
+POS-002098,2023-12-18,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6232.0,AquaFresh Cola,6320.0,26.25,40.96
+POS-002068,2023-12-18,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6679.0,PowerBlast Energy,6230.0,35.84,43.29
+POS-002078,2023-12-18,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6286.0,PowerBlast Energy,6144.0,24.52,43.59
+POS-002084,2023-12-18,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9353.0,Sunrise Tea,8010.0,25.21,51.39
+POS-002094,2023-12-18,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19345.0,PowerBlast Energy,17982.0,28.17,36.27
+POS-002099,2023-12-18,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6320.0,Sunrise Tea,12445.548985249477,35.16,37.3
+POS-002060,2023-12-18,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19631.0,PowerBlast Energy,18467.0,33.68,39.45
+POS-002092,2023-12-18,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20586.0,Tropic Fizz,20550.0,40.58,47.38
+POS-002097,2023-12-18,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6440.0,Goldenleaf Tea,6538.0,30.63,27.15
+POS-002108,2023-12-25,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7098.0,AquaFresh Cola,7005.0,24.2,54.38
+POS-002128,2023-12-25,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9244.0,PowerBlast Energy,8962.0,46.45,7.94
+POS-002104,2023-12-25,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19964.0,Goldenleaf Tea,18401.0,29.4,43.72
+POS-002111,2023-12-25,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19996.0,AquaFresh Cola,21473.0,26.99,29.23
+POS-002125,2023-12-25,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15878.0,Tropic Fizz,15782.0,27.26,41.18
+POS-002136,2023-12-25,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20613.0,Goldenleaf Tea,21094.0,26.8,46.38
+POS-002139,2023-12-25,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6392.0,Goldenleaf Tea,6024.0,34.09,49.24
+POS-002103,2023-12-25,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19923.0,Sunrise Tea,19226.0,34.58,30.66
+POS-002115,2023-12-25,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13752.0,Goldenleaf Tea,15379.0,47.82,46.17
+POS-002122,2023-12-25,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9253.0,Tropic Fizz,8887.0,5.45,35.61
+POS-002169,2024-01-01,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6610.0,AquaFresh Cola,6166.0,24.88,33.79
+POS-002177,2024-01-01,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7357.0,Tropic Fizz,6504.0,39.99,52.2
+POS-002180,2024-01-01,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20544.0,Goldenleaf Tea,18956.0,9.77,55.28
+POS-002156,2024-01-01,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19880.0,PowerBlast Energy,19411.0,13.94,52.96
+POS-002178,2024-01-01,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19555.0,Tropic Fizz,20209.0,24.6,39.86
+POS-002145,2024-01-01,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20532.0,Sunrise Tea,21093.0,26.04,41.56
+POS-002173,2024-01-01,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9326.0,Goldenleaf Tea,9904.0,32.52,50.9
+POS-002158,2024-01-01,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5907.0,Sunrise Tea,6239.0,25.75,32.71
+POS-002179,2024-01-01,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20404.0,PowerBlast Energy,21512.0,33.83,48.85
+POS-002203,2024-01-08,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6706.0,Sunrise Tea,6104.0,28.13,17.11
+POS-002217,2024-01-08,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6170.0,Goldenleaf Tea,5915.0,37.0,36.12
+POS-002186,2024-01-08,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20362.0,Goldenleaf Tea,21198.0,28.58,26.77
+POS-002195,2024-01-08,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12890.0,Sunrise Tea,13001.0,23.97,47.54
+POS-002207,2024-01-08,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,13990.0,Goldenleaf Tea,13403.0,24.38,45.23
+POS-002214,2024-01-08,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6644.0,Tropic Fizz,5798.0,25.78,15.81
+POS-002212,2024-01-08,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20189.0,AquaFresh Cola,17679.0,37.4,41.38
+POS-002184,2024-01-08,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6805.0,Tropic Fizz,6524.0,29.89,23.54
+POS-002209,2024-01-08,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9280.0,Sunrise Tea,8072.0,17.16,55.53
+POS-002183,2024-01-08,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7074.0,PowerBlast Energy,7349.0,27.27,56.16
+POS-002187,2024-01-08,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20162.0,Tropic Fizz,20382.0,33.55,45.69
+POS-002190,2024-01-08,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7386.0,Tropic Fizz,6656.0,33.76,
+POS-002196,2024-01-08,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13731.0,Tropic Fizz,12057.0,37.9,68.49
+POS-002222,2024-01-15,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19131.0,AquaFresh Cola,19776.0,22.85,12.49
+POS-002230,2024-01-15,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20688.0,Goldenleaf Tea,21447.0,16.41,35.55
+POS-002234,2024-01-15,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6025.0,PowerBlast Energy,6266.0,28.11,33.81
+POS-002243,2024-01-15,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6779.0,Sunrise Tea,7207.0,25.25,41.04
+POS-002253,2024-01-15,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7702.0,Goldenleaf Tea,8103.0,28.52,
+POS-002219,2024-01-15,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,18932.0,Tropic Fizz,17822.0,24.72,49.93
+POS-002223,2024-01-15,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10016.0,Sunrise Tea,9894.0,33.77,46.55
+POS-002231,2024-01-15,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5988.0,Sunrise Tea,5642.0,42.52,46.87
+POS-002237,2024-01-15,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6284.0,Tropic Fizz,6093.0,24.53,38.79
+POS-002241,2024-01-15,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,7135.0,PowerBlast Energy,6878.0,30.15,41.09
+POS-002245,2024-01-15,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15811.0,Goldenleaf Tea,15177.0,38.77,32.99
+POS-002248,2024-01-15,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9354.0,Sunrise Tea,7874.0,36.2,57.6
+POS-002250,2024-01-15,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7259.0,Tropic Fizz,6268.0,27.44,36.19
+POS-002257,2024-01-15,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6465.0,PowerBlast Energy,5958.0,29.08,32.9
+POS-002229,2024-01-15,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20082.0,AquaFresh Cola,19738.0,27.61,25.33
+POS-002239,2024-01-15,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6253.0,Goldenleaf Tea,6139.0,28.27,47.47
+POS-002233,2024-01-15,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5769.0,Sunrise Tea,5651.0,30.63,46.48
+POS-002224,2024-01-15,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10573.0,Goldenleaf Tea,11065.0,21.91,45.57
+POS-002226,2024-01-15,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7246.0,Sunrise Tea,7302.0,20.68,21.37
+POS-002228,2024-01-15,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,21173.0,Goldenleaf Tea,19749.0,15.67,41.87
+POS-002251,2024-01-15,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7078.0,Goldenleaf Tea,6863.0,29.52,52.83
+POS-002255,2024-01-15,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19601.0,Goldenleaf Tea,18470.0,24.66,36.9
+POS-002285,2024-01-22,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6913.0,AquaFresh Cola,6915.0,35.02,52.15
+POS-002259,2024-01-22,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7228.0,PowerBlast Energy,6552.0,34.7,58.43
+POS-002267,2024-01-22,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9873.0,Sunrise Tea,9590.0,6.9,29.65
+POS-002270,2024-01-22,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7214.0,Sunrise Tea,6873.0,18.22,30.0
+POS-002288,2024-01-22,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15495.0,Goldenleaf Tea,15109.0,34.0,33.17
+POS-002298,2024-01-22,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19526.0,Sunrise Tea,20653.0,31.07,42.82
+POS-002277,2024-01-22,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5731.0,Sunrise Tea,5580.0,25.86,43.65
+POS-002293,2024-01-22,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9322.0,Tropic Fizz,9473.0,35.01,55.81
+POS-002302,2024-01-22,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6261.0,Goldenleaf Tea,6104.0,32.28,51.9
+POS-002283,2024-01-22,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6180.0,Goldenleaf Tea,5940.0,28.43,48.3
+POS-002296,2024-01-22,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7185.0,Goldenleaf Tea,6172.0,30.2,43.0
+POS-002286,2024-01-22,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8934.0,Tropic Fizz,8739.0,24.11,47.73
+POS-002289,2024-01-22,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15480.0,Goldenleaf Tea,15343.0,14.85,50.33
+POS-002294,2024-01-22,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7098.0,PowerBlast Energy,16058.912477142145,27.19,44.95
+POS-002334,2024-01-29,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14853.0,PowerBlast Energy,16014.0,26.57,29.35
+POS-002303,2024-01-29,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6806.0,Goldenleaf Tea,6038.0,31.94,43.03
+POS-002305,2024-01-29,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20518.0,Tropic Fizz,23170.0,12.37,57.53
+POS-002314,2024-01-29,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,21369.0,Tropic Fizz,19375.0,40.35,56.17
+POS-002340,2024-01-29,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19736.0,PowerBlast Energy,20613.0,25.75,49.77
+POS-002304,2024-01-29,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6805.0,AquaFresh Cola,6701.0,31.34,54.71
+POS-002310,2024-01-29,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10164.0,AquaFresh Cola,9743.0,27.01,42.7
+POS-002313,2024-01-29,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7253.0,Goldenleaf Tea,6475.0,29.49,27.67
+POS-002315,2024-01-29,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20553.0,PowerBlast Energy,17819.0,29.12,62.33
+POS-002322,2024-01-29,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6184.0,Goldenleaf Tea,6043.0,17.29,47.23
+POS-002330,2024-01-29,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9325.0,Sunrise Tea,8831.0,23.63,42.13
+POS-002339,2024-01-29,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6809.0,Goldenleaf Tea,6244.0,35.68,26.1
+POS-002321,2024-01-29,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13853.0,AquaFresh Cola,13715.0,33.16,21.55
+POS-002320,2024-01-29,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13090.0,Goldenleaf Tea,12520.0,32.78,26.15
+POS-002329,2024-01-29,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9643.0,AquaFresh Cola,9784.0,32.53,40.49
+POS-002335,2024-01-29,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9205.0,Goldenleaf Tea,9154.0,34.14,31.04
+POS-002343,2024-01-29,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6246.0,Tropic Fizz,6047.0,31.59,64.16
+POS-002352,2024-02-05,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7298.0,PowerBlast Energy,7709.0,21.57,43.86
+POS-002368,2024-02-05,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14984.0,Goldenleaf Tea,14870.0,19.85,41.68
+POS-002373,2024-02-05,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7014.0,AquaFresh Cola,6705.0,29.81,52.59
+POS-002347,2024-02-05,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20229.0,Sunrise Tea,21073.0,26.49,57.23
+POS-002355,2024-02-05,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6046.0,PowerBlast Energy,4907.0,37.14,29.64
+POS-002371,2024-02-05,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7356.0,Tropic Fizz,7025.0,36.0,32.88
+POS-002346,2024-02-05,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7341.0,Tropic Fizz,6789.0,31.67,37.65
+POS-002367,2024-02-05,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14606.0,Goldenleaf Tea,13335.0,31.79,52.6
+POS-002375,2024-02-05,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6168.0,Tropic Fizz,6444.0,30.4,44.96
+POS-002345,2024-02-05,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7001.0,Goldenleaf Tea,6370.0,30.4,55.5
+POS-002348,2024-02-05,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,21270.0,PowerBlast Energy,44325.36796102587,25.48,38.19
+POS-002356,2024-02-05,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5735.0,Tropic Fizz,6006.0,29.64,28.21
+POS-002360,2024-02-05,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5840.0,Tropic Fizz,5388.0,29.67,32.07
+POS-002406,2024-02-12,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6933.0,Goldenleaf Tea,6398.0,22.57,44.76
+POS-002418,2024-02-12,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9561.0,Tropic Fizz,9338.0,30.18,48.3
+POS-002379,2024-02-12,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20011.0,AquaFresh Cola,21241.0,35.61,35.72
+POS-002400,2024-02-12,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6371.0,Sunrise Tea,6201.0,16.52,11.14
+POS-002407,2024-02-12,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8914.0,Sunrise Tea,9176.0,24.12,34.41
+POS-002381,2024-02-12,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20166.0,Sunrise Tea,20415.0,31.78,46.75
+POS-002388,2024-02-12,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6966.0,Goldenleaf Tea,6156.0,27.34,57.55
+POS-002409,2024-02-12,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9145.0,PowerBlast Energy,7747.0,13.13,36.48
+POS-002416,2024-02-12,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9156.0,PowerBlast Energy,10112.0,32.42,49.81
+POS-002424,2024-02-12,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20065.0,AquaFresh Cola,20434.0,19.76,30.72
+POS-002414,2024-02-12,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15156.0,PowerBlast Energy,13936.0,34.5,
+POS-002421,2024-02-12,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7537.0,Goldenleaf Tea,6776.0,22.34,23.11
+POS-002427,2024-02-12,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6341.0,Goldenleaf Tea,6065.0,26.76,47.96
+POS-002385,2024-02-12,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10039.0,AquaFresh Cola,9853.0,32.14,53.38
+POS-002391,2024-02-12,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20355.0,Goldenleaf Tea,17255.0,26.16,
+POS-002408,2024-02-12,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9198.0,AquaFresh Cola,9695.0,19.57,36.15
+POS-002412,2024-02-12,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15672.0,Sunrise Tea,15426.0,21.49,38.39
+POS-002415,2024-02-12,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9479.0,Tropic Fizz,9043.0,30.45,23.78
+POS-002431,2024-02-19,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6789.0,PowerBlast Energy,6474.0,34.52,48.71
+POS-002441,2024-02-19,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20486.0,Tropic Fizz,18409.0,26.49,43.83
+POS-002451,2024-02-19,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6534.0,PowerBlast Energy,6396.0,35.71,38.87
+POS-002459,2024-02-19,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14872.0,Sunrise Tea,14866.0,20.74,33.47
+POS-002463,2024-02-19,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9371.0,Goldenleaf Tea,9527.0,17.91,39.25
+POS-002433,2024-02-19,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10352.0,Goldenleaf Tea,10762.0,18.76,40.63
+POS-002442,2024-02-19,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5913.0,Goldenleaf Tea,5305.0,30.56,46.23
+POS-002430,2024-02-19,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6719.0,PowerBlast Energy,6557.0,42.26,45.77
+POS-002454,2024-02-19,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9044.0,PowerBlast Energy,9183.0,33.02,67.84
+POS-002461,2024-02-19,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9354.0,Tropic Fizz,9802.0,25.85,53.49
+POS-002471,2024-02-19,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6427.0,Sunrise Tea,6263.0,27.86,27.92
+POS-002440,2024-02-19,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20113.0,Sunrise Tea,20963.0,29.02,31.04
+POS-002458,2024-02-19,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15481.0,Tropic Fizz,14947.0,24.66,55.79
+POS-002465,2024-02-19,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7463.0,Tropic Fizz,6899.0,18.65,51.34
+POS-002469,2024-02-19,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19554.0,Tropic Fizz,17069.0,31.51,40.03
+POS-002432,2024-02-19,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19170.0,Sunrise Tea,18955.0,34.77,56.82
+POS-002438,2024-02-19,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19561.0,AquaFresh Cola,19235.0,29.39,64.14
+POS-002453,2024-02-19,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9415.0,Goldenleaf Tea,8344.0,31.66,36.02
+POS-002460,2024-02-19,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9280.0,PowerBlast Energy,8979.0,37.19,30.0
+POS-002476,2024-02-26,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7226.0,Goldenleaf Tea,13960.132484845206,26.84,56.3
+POS-002482,2024-02-26,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9760.0,Tropic Fizz,9643.0,28.48,42.04
+POS-002511,2024-02-26,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9525.0,Goldenleaf Tea,10190.0,32.72,41.58
+POS-002516,2024-02-26,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20733.0,PowerBlast Energy,19304.0,26.73,31.1
+POS-002474,2024-02-26,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7019.0,PowerBlast Energy,6127.0,17.31,35.55
+POS-002477,2024-02-26,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20309.0,AquaFresh Cola,18707.0,37.39,24.26
+POS-002489,2024-02-26,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6064.0,PowerBlast Energy,5458.0,35.67,37.09
+POS-002494,2024-02-26,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6328.0,Sunrise Tea,6095.0,39.53,39.8
+POS-002475,2024-02-26,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6947.0,Goldenleaf Tea,6415.0,29.36,47.18
+POS-002496,2024-02-26,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6414.0,Sunrise Tea,6385.0,17.01,70.29
+POS-002513,2024-02-26,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6916.0,Goldenleaf Tea,6606.0,30.4,55.05
+POS-002479,2024-02-26,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19835.0,Sunrise Tea,18265.0,36.71,29.8
+POS-002481,2024-02-26,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10339.0,AquaFresh Cola,9211.0,29.22,37.3
+POS-002485,2024-02-26,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6748.0,Goldenleaf Tea,6198.0,29.14,43.7
+POS-002497,2024-02-26,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6318.0,Sunrise Tea,6240.0,34.38,50.93
+POS-002502,2024-02-26,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6838.0,Sunrise Tea,6396.0,33.44,48.21
+POS-002510,2024-02-26,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9364.0,Tropic Fizz,9208.0,31.36,18.89
+POS-002500,2024-02-26,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6788.0,Sunrise Tea,6291.0,27.0,24.47
+POS-002520,2024-03-04,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7189.0,Goldenleaf Tea,6760.0,45.94,40.99
+POS-002529,2024-03-04,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10438.0,Sunrise Tea,10078.0,31.83,27.95
+POS-002533,2024-03-04,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7146.0,Tropic Fizz,6781.0,33.8,28.89
+POS-002521,2024-03-04,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20328.0,PowerBlast Energy,19880.0,25.88,32.33
+POS-002518,2024-03-04,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7208.0,PowerBlast Energy,8052.0,23.78,43.39
+POS-002523,2024-03-04,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19822.0,Sunrise Tea,19334.0,38.05,41.55
+POS-002528,2024-03-04,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10147.0,Goldenleaf Tea,9945.0,25.03,53.29
+POS-002532,2024-03-04,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7012.0,Tropic Fizz,7469.0,38.15,48.48
+POS-002541,2024-03-04,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13340.0,AquaFresh Cola,13403.0,38.32,42.96
+POS-002549,2024-03-04,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15280.0,Goldenleaf Tea,14764.0,23.28,56.43
+POS-002530,2024-03-04,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6871.0,AquaFresh Cola,6532.0,35.22,50.36
+POS-002537,2024-03-04,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6107.0,PowerBlast Energy,5374.0,36.95,67.23
+POS-002555,2024-03-04,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21203.0,Sunrise Tea,39662.61447298473,32.56,34.24
+POS-002567,2024-03-11,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6865.0,Sunrise Tea,7325.0,36.35,49.9
+POS-002587,2024-03-11,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14893.0,Sunrise Tea,13111.0,29.94,57.21
+POS-002588,2024-03-11,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9529.0,Tropic Fizz,9919.0,26.04,
+POS-002595,2024-03-11,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20980.0,Goldenleaf Tea,45738.25799707731,31.42,36.27
+POS-002575,2024-03-11,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6278.0,Goldenleaf Tea,5290.0,32.4,
+POS-002593,2024-03-11,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20202.0,Sunrise Tea,19551.0,32.81,75.49
+POS-002565,2024-03-11,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10377.0,Tropic Fizz,10172.0,26.49,56.24
+POS-002586,2024-03-11,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15327.0,Sunrise Tea,13359.0,15.76,9.75
+POS-002573,2024-03-11,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14137.0,Tropic Fizz,12947.0,34.08,41.58
+POS-002577,2024-03-11,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6219.0,Goldenleaf Tea,6090.0,25.48,57.58
+POS-002581,2024-03-11,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6923.0,Sunrise Tea,6929.0,32.09,61.43
+POS-002568,2024-03-11,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19970.0,Tropic Fizz,18704.0,32.68,19.17
+POS-002585,2024-03-11,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15141.0,Sunrise Tea,13073.0,21.3,44.57
+POS-002601,2024-03-18,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7210.0,Goldenleaf Tea,7398.0,10.11,50.15
+POS-002623,2024-03-18,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6287.0,PowerBlast Energy,6602.0,31.67,56.72
+POS-002630,2024-03-18,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9247.0,PowerBlast Energy,8782.0,9.09,47.9
+POS-002640,2024-03-18,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19287.0,Tropic Fizz,18844.0,27.88,55.46
+POS-002606,2024-03-18,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7200.0,AquaFresh Cola,5931.0,30.24,39.18
+POS-002610,2024-03-18,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20763.0,AquaFresh Cola,21514.0,31.26,
+POS-002620,2024-03-18,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6404.0,AquaFresh Cola,6300.0,21.22,41.68
+POS-002637,2024-03-18,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7278.0,Tropic Fizz,6959.0,15.69,38.26
+POS-002599,2024-03-18,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6797.0,PowerBlast Energy,6573.0,34.42,37.82
+POS-002607,2024-03-18,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6958.0,Sunrise Tea,7458.0,29.72,27.69
+POS-002615,2024-03-18,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5988.0,PowerBlast Energy,6054.0,30.33,45.23
+POS-002621,2024-03-18,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6002.0,Tropic Fizz,5832.0,31.65,26.98
+POS-002632,2024-03-18,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14234.0,PowerBlast Energy,31975.02136717955,44.2,50.89
+POS-002634,2024-03-18,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9569.0,Tropic Fizz,10673.0,38.35,48.08
+POS-002641,2024-03-18,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6573.0,Sunrise Tea,6578.0,34.11,49.52
+POS-002608,2024-03-18,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7039.0,PowerBlast Energy,7575.0,38.71,48.61
+POS-002616,2024-03-18,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5982.0,Goldenleaf Tea,5971.0,25.65,36.5
+POS-002629,2024-03-18,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9559.0,Sunrise Tea,9098.0,25.97,23.12
+POS-002635,2024-03-18,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9237.0,Tropic Fizz,8482.0,47.78,
+POS-002604,2024-03-18,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10311.0,AquaFresh Cola,11465.0,27.61,51.6
+POS-002645,2024-03-25,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6950.0,Goldenleaf Tea,7102.0,32.08,49.64
+POS-002681,2024-03-25,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6589.0,AquaFresh Cola,6071.0,38.37,48.6
+POS-002656,2024-03-25,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5753.0,PowerBlast Energy,4767.0,18.24,60.33
+POS-002664,2024-03-25,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6760.0,Tropic Fizz,5975.0,27.66,31.54
+POS-002673,2024-03-25,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7470.0,Sunrise Tea,6770.0,24.92,56.63
+POS-002647,2024-03-25,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20488.0,Tropic Fizz,20612.0,29.94,85.0
+POS-002677,2024-03-25,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20881.0,AquaFresh Cola,20637.0,22.7,25.0
+POS-002679,2024-03-25,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6319.0,Tropic Fizz,6255.0,26.85,
+POS-002644,2024-03-25,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7328.0,Tropic Fizz,7370.0,15.36,32.78
+POS-002648,2024-03-25,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20269.0,AquaFresh Cola,19106.0,19.04,42.08
+POS-002652,2024-03-25,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7204.0,Sunrise Tea,7327.0,20.56,32.78
+POS-002669,2024-03-25,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15474.0,Sunrise Tea,15583.0,37.07,26.57
+POS-002678,2024-03-25,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19459.0,AquaFresh Cola,16381.0,31.51,60.21
+POS-002649,2024-03-25,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10100.0,AquaFresh Cola,10084.0,35.08,34.84
+POS-002655,2024-03-25,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20183.0,PowerBlast Energy,18283.0,27.65,38.47
+POS-002674,2024-03-25,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7544.0,Sunrise Tea,7258.0,27.59,64.67
+POS-002703,2024-04-01,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6335.0,PowerBlast Energy,5819.0,29.95,44.85
+POS-002717,2024-04-01,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20926.0,Goldenleaf Tea,20069.0,32.93,24.5
+POS-002684,2024-04-01,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7220.0,Goldenleaf Tea,6810.0,16.89,37.34
+POS-002697,2024-04-01,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5881.0,Sunrise Tea,6183.0,28.91,48.0
+POS-002685,2024-04-01,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6919.0,AquaFresh Cola,7049.0,10.44,37.32
+POS-002687,2024-04-01,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,21398.0,PowerBlast Energy,19796.0,33.96,38.06
+POS-002708,2024-04-01,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15280.0,PowerBlast Energy,14155.0,31.35,54.16
+POS-002716,2024-04-01,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21237.0,Tropic Fizz,18631.0,29.09,49.88
+POS-002683,2024-04-01,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6770.0,Tropic Fizz,6199.0,21.33,37.02
+POS-002689,2024-04-01,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10537.0,Sunrise Tea,9279.0,29.34,56.62
+POS-002695,2024-04-01,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19831.0,PowerBlast Energy,19139.0,23.87,31.79
+POS-002699,2024-04-01,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13249.0,Goldenleaf Tea,12112.0,32.39,28.64
+POS-002705,2024-04-01,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6598.0,Tropic Fizz,6087.0,21.43,50.34
+POS-002707,2024-04-01,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15104.0,Goldenleaf Tea,13710.0,27.92,36.69
+POS-002715,2024-04-01,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20172.0,Goldenleaf Tea,19093.0,15.46,61.81
+POS-002743,2024-04-08,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13858.0,Tropic Fizz,13499.0,30.11,38.03
+POS-002766,2024-04-08,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6309.0,Tropic Fizz,5974.0,17.88,39.65
+POS-002721,2024-04-08,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7270.0,PowerBlast Energy,6951.0,20.94,26.8
+POS-002729,2024-04-08,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6809.0,PowerBlast Energy,6789.0,29.02,8.0
+POS-002737,2024-04-08,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5957.0,Sunrise Tea,5786.0,14.9,32.56
+POS-002723,2024-04-08,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7162.0,Tropic Fizz,6303.0,23.16,16.8
+POS-002727,2024-04-08,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10734.0,Tropic Fizz,11454.0,18.13,16.11
+POS-002741,2024-04-08,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13743.0,Goldenleaf Tea,13464.0,16.15,43.68
+POS-002760,2024-04-08,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7504.0,Sunrise Tea,7343.0,26.93,41.84
+POS-002742,2024-04-08,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13551.0,AquaFresh Cola,12596.0,20.1,50.57
+POS-002752,2024-04-08,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9351.0,Goldenleaf Tea,20591.844522360792,20.68,41.19
+POS-002758,2024-04-08,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9711.0,Tropic Fizz,8555.0,21.84,51.14
+POS-002722,2024-04-08,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6858.0,PowerBlast Energy,7122.0,36.0,
+POS-002733,2024-04-08,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19344.0,PowerBlast Energy,19445.0,17.86,45.69
+POS-002765,2024-04-08,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6332.0,AquaFresh Cola,6144.0,32.44,61.42
+POS-002772,2024-04-15,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,21092.0,Goldenleaf Tea,19830.0,34.96,26.82
+POS-002777,2024-04-15,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7123.0,Sunrise Tea,7017.0,29.19,24.14
+POS-002773,2024-04-15,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10005.0,PowerBlast Energy,9597.0,24.16,52.04
+POS-002781,2024-04-15,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5740.0,Tropic Fizz,13869.257474869462,20.98,55.12
+POS-002771,2024-04-15,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20530.0,PowerBlast Energy,19769.0,46.74,38.91
+POS-002795,2024-04-15,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15733.0,AquaFresh Cola,15088.0,20.9,46.62
+POS-002797,2024-04-15,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8903.0,PowerBlast Energy,9632.0,16.02,36.02
+POS-002776,2024-04-15,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6933.0,AquaFresh Cola,6757.0,33.41,55.09
+POS-002779,2024-04-15,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20913.0,PowerBlast Energy,21037.0,41.27,45.34
+POS-002789,2024-04-15,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6395.0,AquaFresh Cola,6125.0,32.56,26.14
+POS-002770,2024-04-15,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20361.0,PowerBlast Energy,19712.0,23.9,48.44
+POS-002782,2024-04-15,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5882.0,Goldenleaf Tea,5621.0,30.45,39.48
+POS-002793,2024-04-15,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9235.0,AquaFresh Cola,8714.0,22.41,20.94
+POS-002799,2024-04-15,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7147.0,Tropic Fizz,7243.0,25.62,45.35
+POS-002834,2024-04-22,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9333.0,Sunrise Tea,8110.0,30.21,50.72
+POS-002841,2024-04-22,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7456.0,PowerBlast Energy,7827.0,35.29,36.72
+POS-002845,2024-04-22,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6575.0,Goldenleaf Tea,6545.0,23.65,44.27
+POS-002820,2024-04-22,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6028.0,AquaFresh Cola,6340.0,22.87,31.82
+POS-002824,2024-04-22,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13194.0,Sunrise Tea,12806.0,24.96,36.09
+POS-002829,2024-04-22,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6609.0,Sunrise Tea,6162.0,31.46,42.21
+POS-002835,2024-04-22,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15077.0,Tropic Fizz,15736.0,15.28,35.75
+POS-002831,2024-04-22,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6253.0,Tropic Fizz,5957.0,27.53,21.56
+POS-002816,2024-04-22,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6959.0,Sunrise Tea,6435.0,33.07,45.36
+POS-002861,2024-04-29,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5780.0,PowerBlast Energy,4936.0,30.93,40.61
+POS-002877,2024-04-29,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14629.0,AquaFresh Cola,13786.0,37.79,36.55
+POS-002888,2024-04-29,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20269.0,Sunrise Tea,19545.0,34.15,21.61
+POS-002856,2024-04-29,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19711.0,Sunrise Tea,19719.0,24.69,41.59
+POS-002859,2024-04-29,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5742.0,AquaFresh Cola,5541.0,22.34,33.38
+POS-002885,2024-04-29,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20886.0,AquaFresh Cola,22062.0,32.4,39.89
+POS-002847,2024-04-29,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6887.0,AquaFresh Cola,7049.0,26.43,44.24
+POS-002883,2024-04-29,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7451.0,Sunrise Tea,6994.0,30.37,56.24
+POS-002887,2024-04-29,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21582.0,Tropic Fizz,22097.0,12.28,40.17
+POS-002853,2024-04-29,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7514.0,AquaFresh Cola,7712.0,22.28,22.9
+POS-002865,2024-04-29,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6312.0,Sunrise Tea,6588.0,19.42,20.0
+POS-002903,2024-05-06,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19808.0,PowerBlast Energy,18276.0,31.26,34.84
+POS-002919,2024-05-06,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9208.0,Sunrise Tea,7972.0,30.08,28.72
+POS-002922,2024-05-06,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15130.0,PowerBlast Energy,14634.0,19.71,43.46
+POS-002928,2024-05-06,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7220.0,Tropic Fizz,7198.0,9.66,45.23
+POS-002898,2024-05-06,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7142.0,PowerBlast Energy,7298.0,30.03,52.65
+POS-002900,2024-05-06,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20207.0,Tropic Fizz,20196.0,35.24,38.24
+POS-002906,2024-05-06,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6237.0,Sunrise Tea,6106.0,24.22,46.87
+POS-002908,2024-05-06,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13189.0,Sunrise Tea,13419.0,29.92,43.82
+POS-002930,2024-05-06,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20160.0,AquaFresh Cola,18852.0,27.82,30.16
+POS-002894,2024-05-06,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6851.0,AquaFresh Cola,6817.0,27.83,28.28
+POS-002918,2024-05-06,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9228.0,Goldenleaf Tea,8288.0,30.0,8.26
+POS-002895,2024-05-06,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10464.0,Tropic Fizz,9561.0,27.0,25.1
+POS-002926,2024-05-06,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7401.0,AquaFresh Cola,7488.0,29.31,50.31
+POS-002933,2024-05-06,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6413.0,Goldenleaf Tea,6572.0,33.86,54.42
+POS-002938,2024-05-13,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6799.0,Tropic Fizz,6097.0,29.88,59.96
+POS-002942,2024-05-13,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20669.0,Goldenleaf Tea,20729.0,28.99,42.7
+POS-002971,2024-05-13,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15382.0,PowerBlast Energy,14980.0,20.24,40.39
+POS-002975,2024-05-13,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9541.0,AquaFresh Cola,9140.0,31.02,53.01
+POS-002980,2024-05-13,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7745.0,AquaFresh Cola,7758.0,14.36,33.0
+POS-002935,2024-05-13,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6872.0,PowerBlast Energy,7134.0,24.15,55.26
+POS-002943,2024-05-13,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10239.0,Sunrise Tea,10365.0,31.72,33.8
+POS-002952,2024-05-13,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5876.0,AquaFresh Cola,5823.0,25.32,36.02
+POS-002972,2024-05-13,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9651.0,Sunrise Tea,9224.0,30.46,50.97
+POS-002982,2024-05-13,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6598.0,Goldenleaf Tea,7073.0,40.45,41.81
+POS-002964,2024-05-13,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6835.0,Tropic Fizz,6221.0,20.16,33.42
+POS-002978,2024-05-13,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7555.0,AquaFresh Cola,7442.0,26.13,36.34
+POS-002937,2024-05-13,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6753.0,Goldenleaf Tea,7036.0,35.73,41.04
+POS-002944,2024-05-13,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10377.0,Goldenleaf Tea,10137.0,29.29,44.23
+POS-002950,2024-05-13,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20299.0,AquaFresh Cola,19916.0,22.62,63.44
+POS-002958,2024-05-13,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13536.0,AquaFresh Cola,12597.0,16.84,56.66
+POS-002965,2024-05-13,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6668.0,Tropic Fizz,5808.0,22.29,36.87
+POS-002969,2024-05-13,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9189.0,PowerBlast Energy,8926.0,20.47,17.18
+POS-002974,2024-05-13,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9163.0,AquaFresh Cola,8703.0,15.56,47.32
+POS-002945,2024-05-13,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6881.0,PowerBlast Energy,6969.0,22.21,57.91
+POS-003008,2024-05-20,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9513.0,Tropic Fizz,8650.0,14.38,48.91
+POS-003011,2024-05-20,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15214.0,PowerBlast Energy,15524.0,29.58,35.9
+POS-002992,2024-05-20,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7009.0,AquaFresh Cola,15083.087965259754,25.4,41.48
+POS-003004,2024-05-20,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6688.0,Goldenleaf Tea,6328.0,29.65,49.56
+POS-003012,2024-05-20,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9474.0,Tropic Fizz,9484.0,13.78,58.16
+POS-003014,2024-05-20,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7251.0,AquaFresh Cola,7211.0,29.33,47.25
+POS-003003,2024-05-20,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6129.0,Sunrise Tea,5733.0,24.19,53.12
+POS-003005,2024-05-20,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6589.0,Sunrise Tea,6329.0,17.83,30.76
+POS-003009,2024-05-20,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14946.0,AquaFresh Cola,15216.0,41.43,29.78
+POS-002987,2024-05-20,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7135.0,PowerBlast Energy,6567.0,21.26,60.48
+POS-002988,2024-05-20,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20475.0,Goldenleaf Tea,19031.0,18.28,34.92
+POS-002986,2024-05-20,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7119.0,Goldenleaf Tea,6725.0,36.44,19.48
+POS-002995,2024-05-20,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19885.0,AquaFresh Cola,18900.0,19.77,12.34
+POS-003001,2024-05-20,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13163.0,Sunrise Tea,11438.0,8.1,33.94
+POS-003015,2024-05-20,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7408.0,Sunrise Tea,7411.0,33.44,56.57
+POS-003040,2024-05-27,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6268.0,PowerBlast Energy,6064.0,36.05,45.36
+POS-003053,2024-05-27,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7356.0,AquaFresh Cola,7384.0,25.8,57.04
+POS-003024,2024-05-27,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20147.0,Tropic Fizz,20935.0,38.01,37.47
+POS-003027,2024-05-27,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7107.0,Goldenleaf Tea,7282.0,28.69,25.5
+POS-003029,2024-05-27,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,21548.0,PowerBlast Energy,19705.0,18.93,44.72
+POS-003036,2024-05-27,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13190.0,Goldenleaf Tea,13740.0,12.04,22.2
+POS-003043,2024-05-27,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9314.0,Tropic Fizz,9352.0,24.71,34.02
+POS-003046,2024-05-27,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15078.0,AquaFresh Cola,12517.0,29.56,28.52
+POS-003054,2024-05-27,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20266.0,PowerBlast Energy,18374.0,20.23,22.11
+POS-003022,2024-05-27,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6902.0,Goldenleaf Tea,6562.0,17.57,38.8
+POS-003035,2024-05-27,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5774.0,Goldenleaf Tea,5513.0,11.28,55.97
+POS-003047,2024-05-27,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14677.0,PowerBlast Energy,14374.0,25.24,30.0
+POS-003049,2024-05-27,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9251.0,AquaFresh Cola,9748.0,27.57,24.54
+POS-003030,2024-05-27,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20601.0,Tropic Fizz,21864.0,20.0,50.67
+POS-003090,2024-06-03,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15332.0,AquaFresh Cola,14259.0,33.45,37.8
+POS-003066,2024-06-03,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10374.0,AquaFresh Cola,10035.0,20.01,54.17
+POS-003064,2024-06-03,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20637.0,Goldenleaf Tea,21279.0,30.0,23.26
+POS-003076,2024-06-03,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5925.0,Sunrise Tea,6282.0,15.12,44.34
+POS-003089,2024-06-03,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14756.0,Goldenleaf Tea,14388.0,23.72,43.43
+POS-003092,2024-06-03,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9524.0,PowerBlast Energy,9371.0,28.24,39.42
+POS-003096,2024-06-03,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7111.0,AquaFresh Cola,6161.0,13.22,16.87
+POS-003065,2024-06-03,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20067.0,Sunrise Tea,19402.0,23.59,41.61
+POS-003067,2024-06-03,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10266.0,AquaFresh Cola,8809.0,46.56,56.79
+POS-003079,2024-06-03,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13381.0,AquaFresh Cola,13738.0,36.79,54.38
+POS-003072,2024-06-03,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20061.0,PowerBlast Energy,18555.0,36.15,44.8
+POS-003120,2024-06-10,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6195.0,Tropic Fizz,6409.0,34.03,35.73
+POS-003132,2024-06-10,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9591.0,PowerBlast Energy,9878.0,28.09,29.75
+POS-003114,2024-06-10,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5724.0,Sunrise Tea,5199.0,21.85,40.75
+POS-003107,2024-06-10,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7066.0,AquaFresh Cola,6947.0,33.99,41.31
+POS-003134,2024-06-10,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7295.0,Tropic Fizz,7124.0,27.28,51.49
+POS-003108,2024-06-10,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6937.0,PowerBlast Energy,5774.0,23.22,59.55
+POS-003116,2024-06-10,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5619.0,Goldenleaf Tea,5120.0,29.49,51.36
+POS-003128,2024-06-10,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14910.0,PowerBlast Energy,13762.0,23.31,27.51
+POS-003131,2024-06-10,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9286.0,Sunrise Tea,9191.0,41.18,43.05
+POS-003135,2024-06-10,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7161.0,Goldenleaf Tea,6984.0,37.75,57.63
+POS-003110,2024-06-10,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20312.0,AquaFresh Cola,21445.0,21.19,56.82
+POS-003136,2024-06-10,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19969.0,AquaFresh Cola,20888.0,41.8,40.43
+POS-003139,2024-06-10,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6533.0,PowerBlast Energy,6870.0,26.67,61.88
+POS-003166,2024-06-17,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6730.0,Tropic Fizz,6564.0,44.2,43.73
+POS-003143,2024-06-17,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19674.0,Tropic Fizz,18483.0,22.96,
+POS-003169,2024-06-17,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14406.0,Sunrise Tea,12571.0,21.3,54.02
+POS-003173,2024-06-17,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7065.0,AquaFresh Cola,6847.0,35.55,47.87
+POS-003162,2024-06-17,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6350.0,Goldenleaf Tea,6510.0,33.05,23.2
+POS-003164,2024-06-17,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6838.0,AquaFresh Cola,7108.0,27.85,24.1
+POS-003175,2024-06-17,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20572.0,Sunrise Tea,20674.0,34.69,25.69
+POS-003177,2024-06-17,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6388.0,Goldenleaf Tea,6810.0,28.56,56.93
+POS-003161,2024-06-17,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6080.0,PowerBlast Energy,5997.0,26.4,37.28
+POS-003168,2024-06-17,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9674.0,PowerBlast Energy,8116.0,40.15,51.96
+POS-003170,2024-06-17,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15044.0,PowerBlast Energy,14873.0,19.34,51.62
+POS-003174,2024-06-17,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20291.0,PowerBlast Energy,17644.0,23.83,41.35
+POS-003181,2024-06-24,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19523.0,Tropic Fizz,17739.0,46.22,55.64
+POS-003185,2024-06-24,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10186.0,PowerBlast Energy,10092.0,38.37,27.05
+POS-003194,2024-06-24,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13044.0,AquaFresh Cola,12907.0,34.69,40.07
+POS-003199,2024-06-24,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6848.0,Tropic Fizz,6636.0,19.65,73.51
+POS-003182,2024-06-24,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,11013.0,AquaFresh Cola,10270.0,26.71,41.03
+POS-003186,2024-06-24,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6784.0,Sunrise Tea,6708.0,28.55,62.03
+POS-003211,2024-06-24,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6323.0,Goldenleaf Tea,5905.0,24.66,47.74
+POS-003190,2024-06-24,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18697.0,Sunrise Tea,16272.0,16.77,39.78
+POS-003201,2024-06-24,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9185.0,PowerBlast Energy,9421.0,13.88,52.42
+POS-003205,2024-06-24,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9319.0,Sunrise Tea,9503.0,30.33,45.98
+POS-003213,2024-06-24,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6309.0,AquaFresh Cola,6350.0,27.09,30.99
+POS-003196,2024-06-24,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6043.0,AquaFresh Cola,5892.0,31.61,41.19
+POS-003210,2024-06-24,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21368.0,Tropic Fizz,22537.0,20.41,29.05
+POS-003193,2024-06-24,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13547.0,PowerBlast Energy,11449.0,56.14,34.9
+POS-003200,2024-06-24,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9110.0,AquaFresh Cola,8876.0,12.6,35.29
+POS-003212,2024-06-24,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6424.0,Sunrise Tea,5782.0,28.2,13.71
+POS-003230,2024-07-01,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13012.0,PowerBlast Energy,12381.0,27.07,44.41
+POS-003233,2024-07-01,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6185.0,AquaFresh Cola,6134.0,34.12,33.91
+POS-003222,2024-07-01,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20059.0,Sunrise Tea,18590.0,31.73,69.78
+POS-003231,2024-07-01,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6421.0,PowerBlast Energy,6052.0,30.18,25.27
+POS-003234,2024-07-01,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6710.0,PowerBlast Energy,6477.0,33.21,57.11
+POS-003247,2024-07-01,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19832.0,Goldenleaf Tea,20316.0,29.49,43.1
+POS-003232,2024-07-01,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6332.0,AquaFresh Cola,5648.0,33.41,53.6
+POS-003251,2024-07-01,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6148.0,AquaFresh Cola,5514.0,13.45,50.72
+POS-003216,2024-07-01,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19406.0,Goldenleaf Tea,21097.0,31.4,83.49
+POS-003221,2024-07-01,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6702.0,PowerBlast Energy,6851.0,20.73,39.5
+POS-003224,2024-07-01,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19650.0,PowerBlast Energy,18607.0,33.18,52.27
+POS-003227,2024-07-01,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5872.0,AquaFresh Cola,5324.0,7.59,36.97
+POS-003246,2024-07-01,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7408.0,Sunrise Tea,7294.0,20.78,59.3
+POS-003219,2024-07-01,Sumatera,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7191.0,Sunrise Tea,6819.0,43.87,52.47
+POS-003238,2024-07-01,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15740.0,Goldenleaf Tea,15488.0,37.54,24.07
+POS-003241,2024-07-01,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9258.0,Tropic Fizz,8462.0,30.53,63.77
+POS-003260,2024-07-08,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10254.0,PowerBlast Energy,9903.0,36.68,25.1
+POS-003264,2024-07-08,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7288.0,Sunrise Tea,6321.0,31.71,30.54
+POS-003278,2024-07-08,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6145.0,AquaFresh Cola,5873.0,34.33,23.64
+POS-003280,2024-07-08,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6744.0,Goldenleaf Tea,7074.0,35.0,39.54
+POS-003293,2024-07-08,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7449.0,Sunrise Tea,7427.0,29.13,21.44
+POS-003261,2024-07-08,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6871.0,PowerBlast Energy,7128.0,26.68,44.35
+POS-003265,2024-07-08,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20081.0,Goldenleaf Tea,17894.0,38.81,39.65
+POS-003269,2024-07-08,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6045.0,Tropic Fizz,5940.0,20.75,32.01
+POS-003271,2024-07-08,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12940.0,Goldenleaf Tea,26444.62790294143,14.97,51.61
+POS-003294,2024-07-08,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20686.0,Sunrise Tea,18408.0,25.85,46.7
+POS-003258,2024-07-08,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10752.0,Sunrise Tea,10506.0,35.21,70.12
+POS-003277,2024-07-08,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5989.0,Sunrise Tea,6250.0,33.22,53.58
+POS-003286,2024-07-08,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14295.0,Sunrise Tea,12518.0,31.38,53.31
+POS-003290,2024-07-08,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9312.0,PowerBlast Energy,9613.0,23.58,36.83
+POS-003292,2024-07-08,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7475.0,Goldenleaf Tea,6981.0,31.47,31.43
+POS-003254,2024-07-08,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,7050.0,PowerBlast Energy,6526.0,16.24,66.83
+POS-003259,2024-07-08,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10540.0,AquaFresh Cola,10451.0,31.83,36.51
+POS-003274,2024-07-08,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13694.0,Sunrise Tea,12931.0,43.66,43.01
+POS-003283,2024-07-08,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9284.0,Tropic Fizz,9163.0,35.61,48.62
+POS-003287,2024-07-08,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15482.0,Tropic Fizz,15504.0,28.7,39.89
+POS-003296,2024-07-08,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20340.0,Goldenleaf Tea,20738.0,30.11,59.31
+POS-003272,2024-07-08,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13562.0,PowerBlast Energy,12703.0,17.82,46.83
+POS-003281,2024-07-08,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9107.0,Goldenleaf Tea,8449.0,19.53,65.1
+POS-003313,2024-07-15,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20169.0,PowerBlast Energy,19167.0,17.81,43.44
+POS-003318,2024-07-15,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5913.0,Tropic Fizz,6165.0,33.16,42.93
+POS-003301,2024-07-15,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7412.0,Goldenleaf Tea,7677.0,34.6,38.9
+POS-003304,2024-07-15,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20898.0,Sunrise Tea,20140.0,36.11,48.22
+POS-003307,2024-07-15,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9900.0,PowerBlast Energy,9616.0,29.12,21.37
+POS-003319,2024-07-15,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13376.0,PowerBlast Energy,12514.0,17.98,44.1
+POS-003322,2024-07-15,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6246.0,Sunrise Tea,6472.0,29.37,22.33
+POS-003336,2024-07-15,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7030.0,Sunrise Tea,6452.0,32.86,42.22
+POS-003339,2024-07-15,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20272.0,PowerBlast Energy,20700.0,16.86,30.43
+POS-003316,2024-07-15,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6010.0,PowerBlast Energy,5200.0,22.97,47.08
+POS-003320,2024-07-15,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13410.0,Tropic Fizz,13383.0,31.32,34.6
+POS-003330,2024-07-15,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9196.0,PowerBlast Energy,8800.0,35.1,33.43
+POS-003341,2024-07-15,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20575.0,Tropic Fizz,20531.0,19.6,62.09
+POS-003306,2024-07-15,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19875.0,Sunrise Tea,21423.0,24.31,57.88
+POS-003317,2024-07-15,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5836.0,Tropic Fizz,5960.0,30.05,20.43
+POS-003335,2024-07-15,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9388.0,Goldenleaf Tea,8577.0,32.14,45.76
+POS-003308,2024-07-15,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10660.0,AquaFresh Cola,9770.0,41.39,40.33
+POS-003332,2024-07-15,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15003.0,Goldenleaf Tea,15258.0,28.19,50.07
+POS-003348,2024-07-22,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20354.0,Tropic Fizz,17742.0,18.7,27.72
+POS-003365,2024-07-22,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6081.0,Tropic Fizz,6183.0,29.26,48.77
+POS-003376,2024-07-22,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9123.0,PowerBlast Energy,8801.0,15.31,33.77
+POS-003350,2024-07-22,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6981.0,Tropic Fizz,7268.0,34.2,35.96
+POS-003366,2024-07-22,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6456.0,Goldenleaf Tea,6987.0,25.14,41.05
+POS-003347,2024-07-22,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7130.0,Sunrise Tea,6600.0,27.05,52.06
+POS-003352,2024-07-22,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7147.0,Sunrise Tea,6850.0,28.19,40.63
+POS-003353,2024-07-22,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7111.0,Sunrise Tea,7080.0,18.2,40.45
+POS-003356,2024-07-22,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20458.0,Tropic Fizz,20050.0,23.72,47.7
+POS-003371,2024-07-22,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,16302.0,Tropic Fizz,15389.0,29.02,52.5
+POS-003380,2024-07-29,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6940.0,Goldenleaf Tea,6710.0,22.16,41.88
+POS-003389,2024-07-29,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20436.0,Sunrise Tea,20783.0,42.68,41.54
+POS-003401,2024-07-29,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6583.0,Tropic Fizz,6824.0,38.03,31.98
+POS-003417,2024-07-29,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7473.0,Sunrise Tea,7548.0,24.41,12.52
+POS-003403,2024-07-29,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9166.0,PowerBlast Energy,8775.0,18.91,51.94
+POS-003407,2024-07-29,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15196.0,PowerBlast Energy,15248.0,17.44,32.89
+POS-003384,2024-07-29,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10680.0,Goldenleaf Tea,10235.0,30.55,54.84
+POS-003387,2024-07-29,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6829.0,Tropic Fizz,6359.0,32.64,42.56
+POS-003391,2024-07-29,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6044.0,Goldenleaf Tea,5388.0,26.62,28.29
+POS-003423,2024-07-29,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6559.0,PowerBlast Energy,5780.0,20.61,39.31
+POS-003396,2024-07-29,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13525.0,Goldenleaf Tea,12687.0,32.12,63.81
+POS-003402,2024-07-29,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6537.0,PowerBlast Energy,6424.0,23.25,59.72
+POS-003405,2024-07-29,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9313.0,Sunrise Tea,9075.0,50.78,76.16
+POS-003410,2024-07-29,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15384.0,Goldenleaf Tea,13269.0,18.04,55.66
+POS-003424,2024-07-29,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6955.0,Tropic Fizz,7383.0,17.98,58.16
+POS-003394,2024-07-29,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13795.0,Goldenleaf Tea,13926.0,35.31,42.59
+POS-003408,2024-07-29,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14634.0,Goldenleaf Tea,13081.0,19.09,54.17
+POS-003435,2024-08-05,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6755.0,AquaFresh Cola,6818.0,32.16,41.25
+POS-003438,2024-08-05,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18963.0,Tropic Fizz,41324.32894111262,39.2,24.11
+POS-003428,2024-08-05,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19222.0,Goldenleaf Tea,18870.0,36.52,39.15
+POS-003442,2024-08-05,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13514.0,Tropic Fizz,14370.0,15.65,41.7
+POS-003429,2024-08-05,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,18630.0,Sunrise Tea,17866.0,19.31,48.37
+POS-003433,2024-08-05,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6873.0,PowerBlast Energy,6211.0,27.28,44.77
+POS-003436,2024-08-05,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19271.0,AquaFresh Cola,18529.0,28.08,31.33
+POS-003452,2024-08-05,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15484.0,Goldenleaf Tea,15494.0,16.14,51.72
+POS-003457,2024-08-05,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7705.0,AquaFresh Cola,6905.0,16.53,58.93
+POS-003430,2024-08-05,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20626.0,Tropic Fizz,21172.0,25.25,50.16
+POS-003451,2024-08-05,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9113.0,PowerBlast Energy,9630.0,32.03,48.62
+POS-003455,2024-08-05,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9236.0,Sunrise Tea,9190.0,31.51,50.05
+POS-003461,2024-08-05,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20602.0,Tropic Fizz,18026.0,28.43,48.61
+POS-003443,2024-08-05,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13814.0,Goldenleaf Tea,13785.0,31.55,7.45
+POS-003460,2024-08-05,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20437.0,PowerBlast Energy,20540.0,38.74,27.91
+POS-003478,2024-08-12,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7481.0,Sunrise Tea,7449.0,18.67,36.06
+POS-003484,2024-08-12,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5860.0,Tropic Fizz,6033.0,25.06,42.11
+POS-003479,2024-08-12,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20589.0,Sunrise Tea,19808.0,43.2,36.68
+POS-003501,2024-08-12,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20656.0,Sunrise Tea,20362.0,26.17,26.98
+POS-003506,2024-08-12,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6556.0,PowerBlast Energy,6771.0,33.43,47.08
+POS-003473,2024-08-12,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9995.0,Tropic Fizz,9931.0,26.91,33.98
+POS-003476,2024-08-12,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7260.0,Goldenleaf Tea,6542.0,27.12,42.4
+POS-003482,2024-08-12,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5746.0,Tropic Fizz,5430.0,34.88,27.51
+POS-003467,2024-08-12,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6925.0,AquaFresh Cola,6484.0,21.74,25.38
+POS-003495,2024-08-12,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9309.0,AquaFresh Cola,8552.0,27.65,66.52
+POS-003504,2024-08-12,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20936.0,Goldenleaf Tea,21225.0,22.88,34.9
+POS-003497,2024-08-12,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9306.0,Sunrise Tea,9847.0,39.47,46.04
+POS-003502,2024-08-12,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20724.0,AquaFresh Cola,19902.0,26.7,53.57
+POS-003515,2024-08-19,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10342.0,Goldenleaf Tea,10048.0,30.66,47.36
+POS-003540,2024-08-19,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15255.0,Goldenleaf Tea,13955.0,30.78,42.32
+POS-003544,2024-08-19,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9483.0,AquaFresh Cola,8609.0,23.25,68.65
+POS-003531,2024-08-19,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6480.0,AquaFresh Cola,5879.0,22.88,38.52
+POS-003535,2024-08-19,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8970.0,AquaFresh Cola,8982.0,29.46,31.24
+POS-003541,2024-08-19,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9455.0,Sunrise Tea,9045.0,23.66,50.91
+POS-003520,2024-08-19,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20040.0,Goldenleaf Tea,20639.0,26.91,49.43
+POS-003551,2024-08-19,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6241.0,PowerBlast Energy,5688.0,35.2,42.19
+POS-003514,2024-08-19,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10353.0,Goldenleaf Tea,11308.0,13.69,33.66
+POS-003530,2024-08-19,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6453.0,Goldenleaf Tea,6625.0,14.45,39.75
+POS-003536,2024-08-19,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9679.0,PowerBlast Energy,10272.0,19.65,27.75
+POS-003539,2024-08-19,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15003.0,Tropic Fizz,14543.0,30.99,54.71
+POS-003543,2024-08-19,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9817.0,Goldenleaf Tea,9108.0,32.74,42.88
+POS-003512,2024-08-19,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10649.0,Sunrise Tea,10476.0,36.88,66.19
+POS-003542,2024-08-19,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9628.0,Sunrise Tea,9460.0,41.62,57.25
+POS-003561,2024-08-26,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6848.0,Goldenleaf Tea,6702.0,34.94,78.15
+POS-003570,2024-08-26,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13753.0,PowerBlast Energy,13853.0,21.64,59.16
+POS-003575,2024-08-26,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6250.0,Tropic Fizz,6212.0,21.93,64.37
+POS-003581,2024-08-26,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8886.0,AquaFresh Cola,8300.0,40.42,23.91
+POS-003597,2024-08-26,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6617.0,AquaFresh Cola,6958.0,30.05,37.62
+POS-003566,2024-08-26,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5990.0,Tropic Fizz,5944.0,44.91,40.09
+POS-003579,2024-08-26,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9427.0,Tropic Fizz,8766.0,29.03,48.31
+POS-003591,2024-08-26,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20486.0,PowerBlast Energy,18853.0,24.04,43.67
+POS-003580,2024-08-26,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9258.0,Tropic Fizz,8609.0,19.19,39.19
+POS-003559,2024-08-26,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10514.0,PowerBlast Energy,9147.0,15.85,41.72
+POS-003560,2024-08-26,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7211.0,Sunrise Tea,6946.0,29.13,32.37
+POS-003565,2024-08-26,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,18755.0,Tropic Fizz,18882.0,36.16,
+POS-003555,2024-08-26,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20415.0,PowerBlast Energy,20987.0,30.95,52.78
+POS-003567,2024-08-26,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5730.0,Sunrise Tea,5802.0,29.46,47.7
+POS-003572,2024-08-26,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5907.0,AquaFresh Cola,6334.0,29.84,43.01
+POS-003586,2024-08-26,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8859.0,AquaFresh Cola,7945.0,6.53,
+POS-003614,2024-09-02,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12942.0,Tropic Fizz,12795.0,23.01,66.33
+POS-003602,2024-09-02,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10694.0,Goldenleaf Tea,10646.0,44.69,51.93
+POS-003607,2024-09-02,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6101.0,PowerBlast Energy,6415.0,30.79,51.72
+POS-003619,2024-09-02,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6907.0,AquaFresh Cola,7296.0,14.33,45.59
+POS-003623,2024-09-02,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9314.0,PowerBlast Energy,8942.0,40.11,35.8
+POS-003605,2024-09-02,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6629.0,Sunrise Tea,6010.0,31.48,33.64
+POS-003609,2024-09-02,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6029.0,Tropic Fizz,6153.0,33.19,37.73
+POS-003617,2024-09-02,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6299.0,Tropic Fizz,6213.0,35.05,31.47
+POS-003601,2024-09-02,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20182.0,Goldenleaf Tea,20619.0,28.25,29.38
+POS-003618,2024-09-02,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6089.0,Tropic Fizz,5780.0,39.1,43.5
+POS-003621,2024-09-02,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6740.0,PowerBlast Energy,6676.0,36.88,43.03
+POS-003633,2024-09-02,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7150.0,PowerBlast Energy,6026.0,27.84,68.01
+POS-003638,2024-09-02,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6610.0,Sunrise Tea,6360.0,33.85,64.89
+POS-003598,2024-09-02,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7010.0,PowerBlast Energy,6565.0,25.04,54.19
+POS-003608,2024-09-02,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5879.0,Tropic Fizz,5888.0,15.41,48.94
+POS-003611,2024-09-02,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13217.0,Sunrise Tea,12191.0,28.24,26.65
+POS-003626,2024-09-02,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15355.0,AquaFresh Cola,15291.0,23.8,50.09
+POS-003671,2024-09-09,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9830.0,Sunrise Tea,8946.0,19.28,33.46
+POS-003677,2024-09-09,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20924.0,Sunrise Tea,20818.0,32.44,37.61
+POS-003654,2024-09-09,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6284.0,Tropic Fizz,5759.0,16.13,29.65
+POS-003662,2024-09-09,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6756.0,AquaFresh Cola,7430.0,24.96,40.09
+POS-003664,2024-09-09,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8885.0,AquaFresh Cola,8019.0,30.87,47.06
+POS-003668,2024-09-09,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15459.0,Tropic Fizz,14482.0,39.86,41.87
+POS-003642,2024-09-09,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6894.0,Sunrise Tea,6988.0,10.39,25.37
+POS-003650,2024-09-09,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6951.0,AquaFresh Cola,6694.0,34.5,26.88
+POS-003655,2024-09-09,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6103.0,PowerBlast Energy,6077.0,28.34,32.94
+POS-003670,2024-09-09,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9236.0,Sunrise Tea,9513.0,27.69,47.49
+POS-003674,2024-09-09,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7466.0,Goldenleaf Tea,7124.0,27.49,38.58
+POS-003640,2024-09-09,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7081.0,Goldenleaf Tea,6597.0,21.42,42.38
+POS-003657,2024-09-09,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13012.0,Goldenleaf Tea,12457.0,36.3,37.08
+POS-003689,2024-09-16,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10064.0,AquaFresh Cola,10896.0,32.51,63.28
+POS-003718,2024-09-16,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20234.0,Goldenleaf Tea,21469.0,29.15,40.15
+POS-003682,2024-09-16,Jawa,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20020.0,AquaFresh Cola,15528.0,26.54,40.0
+POS-003686,2024-09-16,Jawa,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10289.0,AquaFresh Cola,9635.0,24.91,46.9
+POS-003699,2024-09-16,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13885.0,Goldenleaf Tea,13304.0,13.74,34.3
+POS-003719,2024-09-16,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6409.0,Goldenleaf Tea,6690.0,46.58,52.03
+POS-003680,2024-09-16,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7167.0,Sunrise Tea,6299.0,23.17,45.11
+POS-003687,2024-09-16,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10930.0,AquaFresh Cola,11923.0,30.36,27.01
+POS-003713,2024-09-16,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9277.0,Sunrise Tea,9189.0,12.94,35.0
+POS-003717,2024-09-16,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20538.0,Goldenleaf Tea,21533.0,33.57,50.18
+POS-003714,2024-09-16,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9556.0,PowerBlast Energy,9480.0,25.02,49.16
+POS-003679,2024-09-16,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7472.0,Goldenleaf Tea,7181.0,26.99,
+POS-003683,2024-09-16,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,21379.0,Tropic Fizz,17115.0,23.76,44.3
+POS-003696,2024-09-16,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5846.0,Goldenleaf Tea,13289.388363595668,36.01,23.02
+POS-003705,2024-09-16,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6673.0,PowerBlast Energy,6271.0,23.62,56.64
+POS-003708,2024-09-16,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8962.0,PowerBlast Energy,9113.0,37.48,44.34
+POS-003720,2024-09-16,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6408.0,AquaFresh Cola,5860.0,18.27,13.98
+POS-003727,2024-09-23,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,7307.0,Sunrise Tea,7430.0,37.25,
+POS-003730,2024-09-23,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20331.0,Sunrise Tea,20664.0,25.24,48.31
+POS-003758,2024-09-23,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20300.0,Goldenleaf Tea,21653.0,30.08,43.76
+POS-003759,2024-09-23,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6407.0,AquaFresh Cola,6686.0,19.31,64.61
+POS-003738,2024-09-23,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13517.0,AquaFresh Cola,12896.0,31.11,42.36
+POS-003740,2024-09-23,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13768.0,AquaFresh Cola,29620.925870665043,20.76,44.94
+POS-003742,2024-09-23,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6426.0,AquaFresh Cola,6657.0,22.53,16.61
+POS-003726,2024-09-23,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6991.0,PowerBlast Energy,7021.0,24.59,30.48
+POS-003753,2024-09-23,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9866.0,Goldenleaf Tea,9664.0,40.42,
+POS-003739,2024-09-23,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13033.0,Sunrise Tea,11965.0,20.68,42.63
+POS-003741,2024-09-23,Sumatera,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6565.0,Tropic Fizz,5978.0,23.13,56.25
+POS-003751,2024-09-23,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8969.0,Goldenleaf Tea,9019.0,16.86,45.5
+POS-003763,2024-09-30,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6903.0,AquaFresh Cola,6689.0,35.07,56.81
+POS-003774,2024-09-30,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7008.0,PowerBlast Energy,6496.0,26.68,51.11
+POS-003788,2024-09-30,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6570.0,Tropic Fizz,6305.0,33.39,58.85
+POS-003801,2024-09-30,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20833.0,AquaFresh Cola,20972.0,25.17,17.54
+POS-003791,2024-09-30,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15295.0,PowerBlast Energy,16100.0,27.66,55.62
+POS-003786,2024-09-30,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6708.0,PowerBlast Energy,7156.0,21.73,36.91
+POS-003762,2024-09-30,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6942.0,Sunrise Tea,5916.0,32.5,67.81
+POS-003766,2024-09-30,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20107.0,Tropic Fizz,19686.0,25.67,39.11
+POS-003769,2024-09-30,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10772.0,Tropic Fizz,10030.0,43.18,52.11
+POS-003787,2024-09-30,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6768.0,Tropic Fizz,6082.0,42.19,35.31
+POS-003800,2024-09-30,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20170.0,Goldenleaf Tea,18784.0,41.46,30.22
+POS-003760,2024-09-30,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,6890.0,Tropic Fizz,6249.0,29.61,48.32
+POS-003781,2024-09-30,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13777.0,Tropic Fizz,13922.0,24.48,51.69
+POS-003794,2024-09-30,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9445.0,Sunrise Tea,8748.0,38.39,54.28
+POS-003820,2024-10-07,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6092.0,Tropic Fizz,6401.0,24.52,52.95
+POS-003825,2024-10-07,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15139.0,Sunrise Tea,13253.0,39.66,34.57
+POS-003816,2024-10-07,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13569.0,PowerBlast Energy,13580.0,24.94,31.74
+POS-003821,2024-10-07,Jawa,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6713.0,Goldenleaf Tea,6514.0,18.82,35.19
+POS-003810,2024-10-07,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6979.0,Sunrise Tea,6215.0,28.47,34.51
+POS-003815,2024-10-07,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6086.0,AquaFresh Cola,5701.0,36.0,42.73
+POS-003836,2024-10-07,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20717.0,Tropic Fizz,19349.0,24.18,32.45
+POS-003806,2024-10-07,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10252.0,Goldenleaf Tea,9729.0,27.75,52.08
+POS-003843,2024-10-14,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6991.0,Goldenleaf Tea,6822.0,32.7,41.44
+POS-003851,2024-10-14,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10397.0,Goldenleaf Tea,10496.0,27.36,34.96
+POS-003856,2024-10-14,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20164.0,Goldenleaf Tea,19500.0,27.14,53.11
+POS-003866,2024-10-14,Bali-Nusra,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6672.0,Goldenleaf Tea,6075.0,37.97,45.15
+POS-003870,2024-10-14,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9504.0,AquaFresh Cola,8309.0,25.54,37.72
+POS-003852,2024-10-14,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6859.0,AquaFresh Cola,6480.0,42.95,57.19
+POS-003854,2024-10-14,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20051.0,Sunrise Tea,18885.0,11.59,35.33
+POS-003859,2024-10-14,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13337.0,Goldenleaf Tea,11949.0,27.69,25.4
+POS-003862,2024-10-14,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5991.0,Sunrise Tea,5618.0,32.12,44.09
+POS-003867,2024-10-14,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8961.0,PowerBlast Energy,8149.0,18.79,31.95
+POS-003872,2024-10-14,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9505.0,AquaFresh Cola,8973.0,25.2,40.67
+POS-003845,2024-10-14,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20488.0,PowerBlast Energy,20405.0,30.37,43.41
+POS-003842,2024-10-14,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6982.0,AquaFresh Cola,6432.0,26.57,44.32
+POS-003860,2024-10-14,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13116.0,Goldenleaf Tea,12559.0,21.53,31.04
+POS-003877,2024-10-14,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,18418.0,PowerBlast Energy,16819.0,46.86,55.64
+POS-003879,2024-10-14,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6439.0,PowerBlast Energy,6253.0,27.3,39.7
+POS-003857,2024-10-14,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6301.0,PowerBlast Energy,5995.0,38.31,34.91
+POS-003868,2024-10-14,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9288.0,Tropic Fizz,9321.0,34.76,54.23
+POS-003910,2024-10-21,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15608.0,Sunrise Tea,15466.0,28.26,34.16
+POS-003918,2024-10-21,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19856.0,AquaFresh Cola,20004.0,41.52,52.6
+POS-003921,2024-10-21,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6302.0,Tropic Fizz,6035.0,36.18,46.95
+POS-003889,2024-10-21,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7229.0,Tropic Fizz,6449.0,21.12,42.11
+POS-003905,2024-10-21,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9446.0,PowerBlast Energy,9061.0,18.8,26.82
+POS-003908,2024-10-21,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15377.0,PowerBlast Energy,15213.0,29.53,36.42
+POS-003914,2024-10-21,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,6807.0,Sunrise Tea,6839.0,52.07,48.12
+POS-003917,2024-10-21,Jawa,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20511.0,Sunrise Tea,19804.0,28.93,39.08
+POS-003882,2024-10-21,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,6552.0,AquaFresh Cola,6240.0,45.77,41.42
+POS-003899,2024-10-21,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13181.0,Sunrise Tea,11755.0,35.98,31.09
+POS-003907,2024-10-21,Kalimantan,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9160.0,Sunrise Tea,9311.0,43.06,59.73
+POS-003915,2024-10-21,Kalimantan,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7452.0,Tropic Fizz,7331.0,25.81,46.65
+POS-003888,2024-10-21,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10514.0,Sunrise Tea,9305.0,20.22,64.89
+POS-003893,2024-10-21,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19694.0,Tropic Fizz,20484.0,27.74,44.86
+POS-003912,2024-10-21,Sulawesi,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9069.0,AquaFresh Cola,9165.0,30.07,31.01
+POS-003887,2024-10-21,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10248.0,AquaFresh Cola,10437.0,23.94,42.05
+POS-003920,2024-10-21,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6188.0,Tropic Fizz,5882.0,24.42,56.71
+POS-003930,2024-10-28,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19946.0,Tropic Fizz,21221.0,30.38,40.73
+POS-003938,2024-10-28,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20368.0,Goldenleaf Tea,20147.0,31.59,36.62
+POS-003947,2024-10-28,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9797.0,AquaFresh Cola,8746.0,29.5,41.53
+POS-003948,2024-10-28,Jawa,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15639.0,AquaFresh Cola,16631.0,27.0,
+POS-003963,2024-10-28,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6528.0,Goldenleaf Tea,6556.0,16.97,44.45
+POS-003932,2024-10-28,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10569.0,PowerBlast Energy,10254.0,35.29,40.95
+POS-003937,2024-10-28,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19957.0,AquaFresh Cola,19397.0,29.2,58.16
+POS-003943,2024-10-28,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13688.0,Tropic Fizz,13086.0,29.86,29.34
+POS-003950,2024-10-28,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15204.0,Tropic Fizz,14386.0,38.74,33.41
+POS-003961,2024-10-28,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21269.0,AquaFresh Cola,21557.0,11.91,48.47
+POS-003965,2024-10-28,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6486.0,Sunrise Tea,6448.0,26.68,54.47
+POS-003931,2024-10-28,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10283.0,Tropic Fizz,8158.0,19.9,41.47
+POS-003936,2024-10-28,Sumatera,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19825.0,Goldenleaf Tea,20970.0,20.81,55.05
+POS-003952,2024-10-28,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9380.0,AquaFresh Cola,9553.0,16.58,37.39
+POS-003979,2024-11-04,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19307.0,Tropic Fizz,17787.0,26.81,48.08
+POS-003983,2024-11-04,Bali-Nusra,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6087.0,PowerBlast Energy,6199.0,38.25,29.91
+POS-003980,2024-11-04,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5689.0,Goldenleaf Tea,6052.0,26.38,57.27
+POS-003984,2024-11-04,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13864.0,PowerBlast Energy,14346.0,22.25,53.66
+POS-003967,2024-11-04,Kalimantan,SKU-001,Kencana Cola 250ml Can,Carbonated,7102.0,AquaFresh Cola,7048.0,36.04,60.84
+POS-003969,2024-11-04,Kalimantan,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19879.0,Goldenleaf Tea,19809.0,46.07,49.91
+POS-003982,2024-11-04,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6023.0,Tropic Fizz,5410.0,30.3,51.04
+POS-004000,2024-11-04,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7377.0,AquaFresh Cola,8224.0,18.0,42.78
+POS-003968,2024-11-04,Sumatera,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20525.0,Goldenleaf Tea,19278.0,27.74,34.71
+POS-003990,2024-11-04,Sumatera,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9345.0,Goldenleaf Tea,8779.0,38.73,23.35
+POS-003996,2024-11-04,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9789.0,Goldenleaf Tea,9387.0,13.17,48.63
+POS-003998,2024-11-04,Sumatera,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7467.0,PowerBlast Energy,6675.0,36.82,39.65
+POS-004016,2024-11-11,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10367.0,Goldenleaf Tea,10895.0,24.22,22.0
+POS-004039,2024-11-11,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14798.0,Sunrise Tea,14720.0,27.66,46.42
+POS-004005,2024-11-11,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7135.0,Goldenleaf Tea,6594.0,18.1,42.83
+POS-004023,2024-11-11,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13311.0,PowerBlast Energy,12046.0,26.01,46.73
+POS-004027,2024-11-11,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6369.0,Goldenleaf Tea,5995.0,47.28,40.97
+POS-004040,2024-11-11,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9112.0,Sunrise Tea,8981.0,34.34,19.84
+POS-004046,2024-11-11,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6088.0,AquaFresh Cola,5520.0,26.56,19.29
+POS-004014,2024-11-11,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10532.0,AquaFresh Cola,11357.0,19.05,32.6
+POS-004018,2024-11-11,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6636.0,Goldenleaf Tea,7073.0,35.98,52.57
+POS-004025,2024-11-11,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12855.0,Tropic Fizz,10614.0,31.51,34.8
+POS-004028,2024-11-11,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6512.0,AquaFresh Cola,7258.0,27.73,37.59
+POS-004047,2024-11-11,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6246.0,Sunrise Tea,6075.0,20.33,54.96
+POS-004011,2024-11-11,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20447.0,PowerBlast Energy,19303.0,19.44,44.43
+POS-004045,2024-11-11,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7296.0,AquaFresh Cola,7140.0,20.46,60.44
+POS-004006,2024-11-11,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7328.0,AquaFresh Cola,7371.0,25.55,30.68
+POS-004013,2024-11-11,Sumatera,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10585.0,PowerBlast Energy,10204.0,19.43,44.02
+POS-004041,2024-11-11,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9391.0,Goldenleaf Tea,8153.0,18.37,55.31
+POS-004056,2024-11-18,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19476.0,Tropic Fizz,17491.0,35.72,45.76
+POS-004063,2024-11-18,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7350.0,PowerBlast Energy,6919.0,35.13,29.13
+POS-004071,2024-11-18,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13339.0,PowerBlast Energy,12866.0,20.7,22.46
+POS-004085,2024-11-18,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7382.0,Sunrise Tea,6722.0,42.09,54.36
+POS-004050,2024-11-18,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6946.0,Tropic Fizz,6901.0,22.66,46.59
+POS-004072,2024-11-18,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6002.0,Tropic Fizz,6092.0,33.09,54.2
+POS-004075,2024-11-18,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9420.0,PowerBlast Energy,8718.0,31.01,53.75
+POS-004083,2024-11-18,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7191.0,Sunrise Tea,6941.0,42.09,38.4
+POS-004058,2024-11-18,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9967.0,PowerBlast Energy,9686.0,24.73,24.27
+POS-004074,2024-11-18,Kalimantan,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6942.0,PowerBlast Energy,5837.0,25.97,32.59
+POS-004090,2024-11-18,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6254.0,Goldenleaf Tea,5834.0,40.38,51.29
+POS-004055,2024-11-18,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19972.0,Tropic Fizz,17976.0,27.09,49.18
+POS-004070,2024-11-18,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13524.0,Goldenleaf Tea,12529.0,26.26,29.75
+POS-004080,2024-11-18,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15745.0,Goldenleaf Tea,14621.0,26.78,38.48
+POS-004087,2024-11-18,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19285.0,PowerBlast Energy,20029.0,34.34,25.63
+POS-004067,2024-11-18,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6064.0,Goldenleaf Tea,6057.0,18.66,39.48
+POS-004086,2024-11-18,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20201.0,Goldenleaf Tea,19151.0,27.46,
+POS-004109,2024-11-25,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13645.0,AquaFresh Cola,13340.0,35.33,62.42
+POS-004121,2024-11-25,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15210.0,AquaFresh Cola,13725.0,50.29,46.47
+POS-004125,2024-11-25,Bali-Nusra,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7089.0,Tropic Fizz,7003.0,34.06,45.31
+POS-004092,2024-11-25,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7130.0,AquaFresh Cola,6266.0,30.45,49.81
+POS-004103,2024-11-25,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5986.0,PowerBlast Energy,6168.0,27.18,42.3
+POS-004122,2024-11-25,Jawa,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9353.0,Sunrise Tea,8638.0,18.94,31.11
+POS-004123,2024-11-25,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7792.0,PowerBlast Energy,7816.0,42.15,28.23
+POS-004101,2024-11-25,Kalimantan,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19433.0,Sunrise Tea,17738.0,31.19,46.11
+POS-004104,2024-11-25,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5634.0,Sunrise Tea,5419.0,25.83,17.45
+POS-004112,2024-11-25,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6288.0,Goldenleaf Tea,6422.0,30.33,46.43
+POS-004127,2024-11-25,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19456.0,Tropic Fizz,18563.0,21.93,27.75
+POS-004093,2024-11-25,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7139.0,AquaFresh Cola,7196.0,22.58,47.53
+POS-004113,2024-11-25,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6644.0,AquaFresh Cola,6474.0,37.93,39.81
+POS-004119,2024-11-25,Sumatera,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15692.0,Goldenleaf Tea,15070.0,32.09,44.46
+POS-004129,2024-11-25,Sumatera,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6446.0,Tropic Fizz,6405.0,37.98,41.26
+POS-004149,2024-12-02,Bali-Nusra,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6309.0,Sunrise Tea,6086.0,19.85,35.03
+POS-004153,2024-12-02,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9286.0,Goldenleaf Tea,8622.0,34.59,47.06
+POS-004131,2024-12-02,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,7095.0,PowerBlast Energy,6756.0,41.54,40.46
+POS-004137,2024-12-02,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10360.0,Tropic Fizz,10236.0,27.4,51.6
+POS-004139,2024-12-02,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6988.0,AquaFresh Cola,7239.0,16.46,49.85
+POS-004162,2024-12-02,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19824.0,AquaFresh Cola,19959.0,24.43,53.91
+POS-004148,2024-12-02,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6535.0,Tropic Fizz,6460.0,37.57,39.97
+POS-004150,2024-12-02,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6720.0,Tropic Fizz,6519.0,23.7,45.54
+POS-004152,2024-12-02,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9215.0,Sunrise Tea,9640.0,36.22,66.17
+POS-004155,2024-12-02,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15276.0,Sunrise Tea,15857.0,36.03,34.09
+POS-004160,2024-12-02,Sulawesi,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7199.0,AquaFresh Cola,6966.0,38.65,37.84
+POS-004163,2024-12-02,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,19993.0,AquaFresh Cola,20355.0,26.9,48.29
+POS-004144,2024-12-02,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,12683.0,AquaFresh Cola,26446.79159365514,36.74,48.59
+POS-004161,2024-12-02,Sumatera,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20468.0,AquaFresh Cola,18720.0,46.56,37.64
+POS-004168,2024-12-09,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,20712.0,Tropic Fizz,19218.0,31.19,32.12
+POS-004177,2024-12-09,Bali-Nusra,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19729.0,Goldenleaf Tea,19285.0,36.45,57.97
+POS-004194,2024-12-09,Bali-Nusra,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9421.0,PowerBlast Energy,9120.0,31.09,52.79
+POS-004205,2024-12-09,Bali-Nusra,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20290.0,Sunrise Tea,20249.0,18.96,51.46
+POS-004201,2024-12-09,Jawa,SKU-013,Kencana Cola Zero 250ml Can,Carbonated,7142.0,PowerBlast Energy,7688.0,34.35,48.03
+POS-004173,2024-12-09,Kalimantan,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7038.0,PowerBlast Energy,6887.0,33.11,53.88
+POS-004182,2024-12-09,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13926.0,Tropic Fizz,15383.0,32.64,37.99
+POS-004195,2024-12-09,Kalimantan,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15719.0,PowerBlast Energy,16797.0,38.69,45.61
+POS-004199,2024-12-09,Kalimantan,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,8818.0,PowerBlast Energy,8330.0,9.42,45.42
+POS-004180,2024-12-09,Sulawesi,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,6023.0,Tropic Fizz,5231.0,34.77,67.91
+POS-004189,2024-12-09,Sulawesi,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6902.0,Tropic Fizz,6656.0,27.83,34.17
+POS-004204,2024-12-09,Sulawesi,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,21392.0,PowerBlast Energy,21247.0,23.23,70.85
+POS-004178,2024-12-09,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5926.0,AquaFresh Cola,5258.0,20.7,37.35
+POS-004188,2024-12-09,Sumatera,SKU-009,Teh Kencana Less Sugar 450ml Bottle,RTD Tea,6663.0,Tropic Fizz,6279.0,39.62,
+POS-004211,2024-12-16,Bali-Nusra,SKU-001,Kencana Cola 250ml Can,Carbonated,6975.0,PowerBlast Energy,7301.0,27.74,55.5
+POS-004217,2024-12-16,Bali-Nusra,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10185.0,Tropic Fizz,9238.0,21.37,50.67
+POS-004219,2024-12-16,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6980.0,Sunrise Tea,6990.0,28.06,75.65
+POS-004243,2024-12-16,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9230.0,Tropic Fizz,9230.0,31.98,43.88
+POS-004250,2024-12-16,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6036.0,Sunrise Tea,5790.0,37.13,45.98
+POS-004220,2024-12-16,Jawa,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19542.0,AquaFresh Cola,18479.0,37.45,24.78
+POS-004223,2024-12-16,Jawa,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5953.0,Goldenleaf Tea,5446.0,19.68,37.66
+POS-004226,2024-12-16,Jawa,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13691.0,Tropic Fizz,13475.0,22.81,
+POS-004228,2024-12-16,Jawa,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6270.0,Goldenleaf Tea,6670.0,23.57,49.47
+POS-004249,2024-12-16,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6565.0,AquaFresh Cola,6403.0,21.75,43.7
+POS-004230,2024-12-16,Kalimantan,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,6481.0,Tropic Fizz,6407.0,35.31,34.4
+POS-004247,2024-12-16,Kalimantan,SKU-014,Kencana Cola Zero 1.5L Bottle,Carbonated,20297.0,Sunrise Tea,19976.0,18.36,39.99
+POS-004216,2024-12-16,Sulawesi,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10395.0,AquaFresh Cola,11500.0,29.22,40.7
+POS-004221,2024-12-16,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,20207.0,Sunrise Tea,19049.0,32.94,51.96
+POS-004231,2024-12-16,Sulawesi,SKU-008,Teh Kencana Melati 350ml Bottle,RTD Tea,5975.0,Goldenleaf Tea,6001.0,16.9,46.38
+POS-004237,2024-12-16,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9100.0,PowerBlast Energy,9120.0,25.73,27.38
+POS-004209,2024-12-16,Sumatera,SKU-001,Kencana Cola 250ml Can,Carbonated,7054.0,Tropic Fizz,6219.0,23.62,58.15
+POS-004227,2024-12-16,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13368.0,AquaFresh Cola,12456.0,42.02,38.45
+POS-004241,2024-12-16,Sumatera,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9439.0,Sunrise Tea,9005.0,29.41,44.05
+POS-004257,2024-12-23,Bali-Nusra,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19089.0,Sunrise Tea,39487.35552517437,35.05,54.92
+POS-004263,2024-12-23,Bali-Nusra,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7279.0,Tropic Fizz,7742.0,33.72,33.33
+POS-004273,2024-12-23,Bali-Nusra,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13145.0,Sunrise Tea,13697.0,23.72,27.58
+POS-004282,2024-12-23,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15019.0,Goldenleaf Tea,15032.0,22.88,26.41
+POS-004251,2024-12-23,Jawa,SKU-001,Kencana Cola 250ml Can,Carbonated,6998.0,Tropic Fizz,6797.0,37.85,23.77
+POS-004288,2024-12-23,Jawa,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6880.0,Sunrise Tea,6782.0,30.72,38.96
+POS-004259,2024-12-23,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,9834.0,Sunrise Tea,8323.0,23.69,39.4
+POS-004271,2024-12-23,Kalimantan,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13271.0,Goldenleaf Tea,11031.0,27.83,32.25
+POS-004289,2024-12-23,Kalimantan,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6392.0,PowerBlast Energy,6773.0,26.3,47.0
+POS-004253,2024-12-23,Sulawesi,SKU-001,Kencana Cola 250ml Can,Carbonated,6872.0,Tropic Fizz,6723.0,22.88,40.04
+POS-004256,2024-12-23,Sulawesi,SKU-002,Kencana Cola 1.5L Bottle,Carbonated,19812.0,Sunrise Tea,20265.0,20.31,58.39
+POS-004262,2024-12-23,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,6646.0,AquaFresh Cola,6711.0,31.61,38.59
+POS-004265,2024-12-23,Sulawesi,SKU-005,Kencana Orange Fizz 1.5L Bottle,Carbonated,19798.0,Sunrise Tea,19850.0,29.09,33.25
+POS-004281,2024-12-23,Sulawesi,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,15134.0,Goldenleaf Tea,14933.0,32.34,51.65
+POS-004267,2024-12-23,Sumatera,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5790.0,AquaFresh Cola,6164.0,28.67,24.01
+POS-004315,2024-12-30,Bali-Nusra,SKU-011,Kencana Energy Boost 500ml Can,Energy Drink,14827.0,Goldenleaf Tea,14419.0,14.76,49.29
+POS-004317,2024-12-30,Bali-Nusra,SKU-012,Kencana Energy Citrus 250ml Can,Energy Drink,9227.0,Tropic Fizz,9526.0,32.15,45.48
+POS-004325,2024-12-30,Bali-Nusra,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6083.0,Tropic Fizz,4855.0,23.77,63.01
+POS-004298,2024-12-30,Jawa,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7170.0,Sunrise Tea,7324.0,43.7,36.26
+POS-004310,2024-12-30,Jawa,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,8721.0,AquaFresh Cola,7569.0,32.26,30.9
+POS-004296,2024-12-30,Kalimantan,SKU-003,Kencana Cola 390ml Bottle,Carbonated,10580.0,PowerBlast Energy,10046.0,28.68,38.44
+POS-004304,2024-12-30,Kalimantan,SKU-006,Teh Kencana Original 350ml Bottle,RTD Tea,5964.0,AquaFresh Cola,6125.0,31.87,58.36
+POS-004299,2024-12-30,Sulawesi,SKU-004,Kencana Orange Fizz 250ml Can,Carbonated,7347.0,Tropic Fizz,6811.0,25.36,39.04
+POS-004307,2024-12-30,Sulawesi,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,14072.0,Sunrise Tea,13544.0,23.04,61.28
+POS-004312,2024-12-30,Sulawesi,SKU-010,Kencana Energy Boost 250ml Can,Energy Drink,9311.0,AquaFresh Cola,8809.0,21.17,31.74
+POS-004324,2024-12-30,Sulawesi,SKU-015,Teh Kencana Lemon 350ml Bottle,RTD Tea,6659.0,Tropic Fizz,6173.0,31.72,75.77
+POS-004306,2024-12-30,Sumatera,SKU-007,Teh Kencana Original 1L Carton,RTD Tea,13719.0,Tropic Fizz,14110.0,29.55,34.49
